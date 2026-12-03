@@ -1,0 +1,13 @@
+{
+	"name": "pantano_invocador_v4",
+	"label": "Pântano: Invocador — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_invocador",
+	"seed": 1144,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

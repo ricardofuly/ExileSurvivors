@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Corrente de Raios",
+	"name": "gem_chain_lightning",
+	"palette": {
+		"glow": "#fff07a",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 8,
+		"height": 1.03,
+		"motif": "chain_lightning"
+	},
+	"ref": {
+		"id": "chain_lightning",
+		"type": "gem"
+	},
+	"seed": 5859
+}

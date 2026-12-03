@@ -1,0 +1,17 @@
+{
+	"name": "deserto_atirador_v2",
+	"label": "Deserto: Atirador — Veterano",
+	"body": "humanoide",
+	"base": "deserto_atirador",
+	"seed": 1272,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 0.82,
+		"belt": true,
+		"cape": 0.7,
+		"tatter": 0.89
+	},
+	"palette": {
+		"accent": "#c7a95d"
+	}
+}

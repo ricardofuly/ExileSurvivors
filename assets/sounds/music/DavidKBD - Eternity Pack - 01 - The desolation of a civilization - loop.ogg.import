@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://glv00erq3tef"
+path="res://.godot/imported/DavidKBD - Eternity Pack - 01 - The desolation of a civilization - loop.ogg-7937cc211f1973e579beea510892b369.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/music/DavidKBD - Eternity Pack - 01 - The desolation of a civilization - loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Eternity Pack - 01 - The desolation of a civilization - loop.ogg-7937cc211f1973e579beea510892b369.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

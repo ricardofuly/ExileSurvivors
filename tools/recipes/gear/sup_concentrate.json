@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Concentração",
+	"name": "sup_concentrate",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 3,
+		"motif": "concentrate"
+	},
+	"ref": {
+		"id": "concentrate",
+		"type": "support"
+	},
+	"seed": 5098
+}

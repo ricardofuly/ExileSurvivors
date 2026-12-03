@@ -1,0 +1,21 @@
+{
+	"name": "abismo_bruto_v5",
+	"label": "Abismo: Brutamontes — Corrompido",
+	"body": "humanoide",
+	"base": "abismo_bruto",
+	"seed": 1345,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.89,
+		"jitter": 0.75,
+		"face": "brilho"
+	},
+	"palette": {
+		"skin": "#281f36",
+		"primary": "#1a1424",
+		"secondary": "#46214a",
+		"dark": "#08060b",
+		"glow": "#7845ff"
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"name": "catacumbas_bruto_v5",
+	"label": "Catacumbas: Brutamontes — Corrompido",
+	"body": "humanoide",
+	"base": "catacumbas_bruto",
+	"seed": 1185,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "osso",
+		"tatter": 0.79,
+		"jitter": 0.6,
+		"horns": 0.58
+	},
+	"palette": {
+		"skin": "#a99f8c",
+		"primary": "#27212c",
+		"secondary": "#453b4c",
+		"dark": "#161318",
+		"glow": "#ffd9da"
+	}
+}

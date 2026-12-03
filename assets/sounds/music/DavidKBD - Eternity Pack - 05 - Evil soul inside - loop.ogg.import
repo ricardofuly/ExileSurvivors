@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://chhsskqwcleg"
+path="res://.godot/imported/DavidKBD - Eternity Pack - 05 - Evil soul inside - loop.ogg-415ffd583cbaaca8e25cfd7a9cfbcebe.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/music/DavidKBD - Eternity Pack - 05 - Evil soul inside - loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Eternity Pack - 05 - Evil soul inside - loop.ogg-415ffd583cbaaca8e25cfd7a9cfbcebe.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

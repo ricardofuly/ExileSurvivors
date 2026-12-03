@@ -1,0 +1,35 @@
+{
+	"name": "ruinas_raro",
+	"label": "Ruínas: Raro",
+	"body": "humanoide",
+	"base": "",
+	"seed": 107,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "visor",
+		"headgear": "elmo",
+		"leg_style": "botas",
+		"hand_style": "luva",
+		"jitter": 0.4,
+		"torso_w": 1.25,
+		"torso_style": "armadura",
+		"pauldrons": 1.2,
+		"cape": 0.8,
+		"tatter": 0.5,
+		"hand_size": 1.3,
+		"belt": true,
+		"horns": 0.7,
+		"horn_style": "curvos"
+	},
+	"palette": {
+		"skin": "#6e7378",
+		"hair": "#4a4c52",
+		"primary": "#4a4f5c",
+		"secondary": "#7d8088",
+		"accent": "#8b9096",
+		"dark": "#26282d",
+		"bone": "#b9b3a3",
+		"glow": "#a8d8ff"
+	}
+}

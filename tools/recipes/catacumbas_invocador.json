@@ -1,0 +1,32 @@
+{
+	"name": "catacumbas_invocador",
+	"label": "Catacumbas: Invocador",
+	"body": "humanoide",
+	"base": "",
+	"seed": 122,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "caveira",
+		"face": "caveira",
+		"torso_style": "tunica",
+		"leg_style": "finas",
+		"hand_style": "osso",
+		"jitter": 0.35,
+		"head_size": 1.0,
+		"skirt": 1.5,
+		"cape": 0.9,
+		"tatter": 0.8,
+		"hand_size": 1.2,
+		"headgear": "capuz"
+	},
+	"palette": {
+		"skin": "#bdb5a6",
+		"hair": "#3a3340",
+		"primary": "#3a3340",
+		"secondary": "#5a5060",
+		"accent": "#6b5a48",
+		"dark": "#2a252c",
+		"bone": "#d6cfbd",
+		"glow": "#e7e7e7"
+	}
+}

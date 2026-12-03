@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Abalo Secundário",
+	"name": "sup_aftershock",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 1,
+		"motif": "aftershock"
+	},
+	"ref": {
+		"id": "aftershock",
+		"type": "support"
+	},
+	"seed": 8796
+}

@@ -1,0 +1,14 @@
+{
+	"name": "pantano_invocador_v3",
+	"label": "Pântano: Invocador — Robusto",
+	"body": "humanoide",
+	"base": "pantano_invocador",
+	"seed": 1143,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 0.78,
+		"head_size": 1.2,
+		"hand_size": 1.02
+	},
+	"palette": {}
+}

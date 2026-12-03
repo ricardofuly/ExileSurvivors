@@ -1,0 +1,19 @@
+{
+	"name": "lacaio_golem_caos",
+	"label": "Lacaio: Golem de Caos",
+	"base": "lacaio_golem",
+	"seed": 314,
+	"params": {
+		"horns": 0.9,
+		"horn_style": "carneiro"
+	},
+	"palette": {
+		"skin": "#3a2f4a",
+		"primary": "#2a2238",
+		"accent": "#6a4a8a",
+		"secondary": "#5a2f5e",
+		"glow": "#c86bff"
+	},
+	"body": "humanoide",
+	"clip": "walk_a"
+}

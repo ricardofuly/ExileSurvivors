@@ -1,0 +1,16 @@
+{
+	"name": "abismo_explosivo_v1",
+	"label": "Abismo: Explosivo — Tingido",
+	"body": "humanoide",
+	"base": "abismo_explosivo",
+	"seed": 1371,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#212845",
+		"secondary": "#3b2363",
+		"accent": "#484867",
+		"skin": "#49345c",
+		"glow": "#ff6bc0"
+	}
+}

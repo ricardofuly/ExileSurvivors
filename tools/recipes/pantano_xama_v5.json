@@ -1,0 +1,20 @@
+{
+	"name": "pantano_xama_v5",
+	"label": "Pântano: Xamã — Corrompido",
+	"body": "humanoide",
+	"base": "pantano_xama",
+	"seed": 1125,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.96,
+		"jitter": 0.85
+	},
+	"palette": {
+		"skin": "#47563a",
+		"primary": "#2b3624",
+		"secondary": "#574834",
+		"dark": "#0e120d",
+		"glow": "#c9ff4e"
+	}
+}

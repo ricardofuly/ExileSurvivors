@@ -1,0 +1,14 @@
+{
+	"kind": "aljava",
+	"label": "Aljava",
+	"name": "item_quiver",
+	"palette": {
+		"cloth": "#a33b2f"
+	},
+	"params": {},
+	"ref": {
+		"id": "quiver",
+		"type": "base"
+	},
+	"seed": 4917
+}

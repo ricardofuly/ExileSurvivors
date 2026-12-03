@@ -1,0 +1,14 @@
+{
+	"kind": "adaga",
+	"label": "Adaga",
+	"name": "item_dagger",
+	"palette": {
+		"metal": "#b8bec2"
+	},
+	"params": {},
+	"ref": {
+		"id": "dagger",
+		"type": "base"
+	},
+	"seed": 1468
+}

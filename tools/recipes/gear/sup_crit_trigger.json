@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Gatilho em Crítico",
+	"name": "sup_crit_trigger",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 3,
+		"motif": "crit_trigger"
+	},
+	"ref": {
+		"id": "crit_trigger",
+		"type": "support"
+	},
+	"seed": 7582
+}

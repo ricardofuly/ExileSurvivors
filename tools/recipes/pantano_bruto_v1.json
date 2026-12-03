@@ -1,0 +1,16 @@
+{
+	"name": "pantano_bruto_v1",
+	"label": "Pântano: Brutamontes — Tingido",
+	"body": "humanoide",
+	"base": "pantano_bruto",
+	"seed": 1101,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#294c27",
+		"secondary": "#716e39",
+		"accent": "#89823f",
+		"skin": "#3d5033",
+		"glow": "#e8ad6a"
+	}
+}

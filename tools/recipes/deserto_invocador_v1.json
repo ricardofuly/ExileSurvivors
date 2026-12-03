@@ -1,0 +1,16 @@
+{
+	"name": "deserto_invocador_v1",
+	"label": "Deserto: Invocador — Tingido",
+	"body": "humanoide",
+	"base": "deserto_invocador",
+	"seed": 1301,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#8d4844",
+		"secondary": "#602735",
+		"accent": "#c28454",
+		"skin": "#9c7d4e",
+		"glow": "#ff9f4a"
+	}
+}

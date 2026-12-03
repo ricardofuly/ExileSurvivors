@@ -1,0 +1,21 @@
+{
+	"name": "catacumbas_chefe_v5",
+	"label": "Catacumbas: Arquivista Morto (chefe) — Corrompido",
+	"body": "humanoide",
+	"base": "catacumbas_chefe",
+	"seed": 1245,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "osso",
+		"tatter": 0.94,
+		"jitter": 0.65,
+		"horns": 0.53
+	},
+	"palette": {
+		"skin": "#a99f8c",
+		"primary": "#281f31",
+		"secondary": "#453b4c",
+		"dark": "#161318",
+		"glow": "#83feff"
+	}
+}

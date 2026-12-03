@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Bomba de Gelo",
+	"name": "gem_frost_bomb",
+	"palette": {
+		"glow": "#a8f2ff",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 8,
+		"height": 0.89,
+		"motif": "frost_bomb"
+	},
+	"ref": {
+		"id": "frost_bomb",
+		"type": "gem"
+	},
+	"seed": 2023
+}

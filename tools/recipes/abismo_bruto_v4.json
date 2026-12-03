@@ -1,0 +1,14 @@
+{
+	"name": "abismo_bruto_v4",
+	"label": "Abismo: Brutamontes — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_bruto",
+	"seed": 1344,
+	"clip": "walk_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "capuz",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

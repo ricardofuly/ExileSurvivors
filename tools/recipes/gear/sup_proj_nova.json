@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Nova de Projéteis",
+	"name": "sup_proj_nova",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 3,
+		"motif": "proj_nova"
+	},
+	"ref": {
+		"id": "proj_nova",
+		"type": "support"
+	},
+	"seed": 6898
+}

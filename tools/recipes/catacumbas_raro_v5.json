@@ -1,0 +1,21 @@
+{
+	"name": "catacumbas_raro_v5",
+	"label": "Catacumbas: Raro — Corrompido",
+	"body": "humanoide",
+	"base": "catacumbas_raro",
+	"seed": 1235,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "osso",
+		"tatter": 0.9,
+		"jitter": 0.6,
+		"horns": 0.71
+	},
+	"palette": {
+		"skin": "#a99f8c",
+		"primary": "#27212c",
+		"secondary": "#453b4c",
+		"dark": "#161318",
+		"glow": "#ffd9e8"
+	}
+}

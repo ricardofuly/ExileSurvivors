@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Granada de Gás",
+	"name": "gem_gas_grenade",
+	"palette": {
+		"glow": "#d07bff",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 5,
+		"height": 0.96,
+		"motif": "gas_grenade"
+	},
+	"ref": {
+		"id": "gas_grenade",
+		"type": "gem"
+	},
+	"seed": 8336
+}

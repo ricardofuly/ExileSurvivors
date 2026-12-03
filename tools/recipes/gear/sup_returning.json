@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Retorno",
+	"name": "sup_returning",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 1,
+		"motif": "returning"
+	},
+	"ref": {
+		"id": "returning",
+		"type": "support"
+	},
+	"seed": 4024
+}

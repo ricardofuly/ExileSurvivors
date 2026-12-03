@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_xama_v1",
+	"label": "Catacumbas: Xamã — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_xama",
+	"seed": 1201,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#4c324d",
+		"secondary": "#5f435e",
+		"accent": "#7a6d49",
+		"skin": "#cfc6a8",
+		"glow": "#e7e7e7"
+	}
+}

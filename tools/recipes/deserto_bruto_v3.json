@@ -1,0 +1,14 @@
+{
+	"name": "deserto_bruto_v3",
+	"label": "Deserto: Brutamontes — Robusto",
+	"body": "humanoide",
+	"base": "deserto_bruto",
+	"seed": 1263,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.95,
+		"head_size": 0.77,
+		"hand_size": 2.0
+	},
+	"palette": {}
+}

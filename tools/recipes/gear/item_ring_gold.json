@@ -1,0 +1,18 @@
+{
+	"kind": "anel",
+	"label": "Anel de Ouro",
+	"name": "item_ring_gold",
+	"palette": {
+		"metal": "#d4b45e",
+		"metal_dark": "#8e7436"
+	},
+	"params": {
+		"band_w": 1.4,
+		"stone_shape": "nenhum"
+	},
+	"ref": {
+		"id": "ring_gold",
+		"type": "base"
+	},
+	"seed": 8100
+}

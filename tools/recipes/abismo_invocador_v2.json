@@ -1,0 +1,17 @@
+{
+	"name": "abismo_invocador_v2",
+	"label": "Abismo: Invocador — Veterano",
+	"body": "humanoide",
+	"base": "abismo_invocador",
+	"seed": 1382,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.08,
+		"belt": true,
+		"cape": 0.9,
+		"tatter": 0.61
+	},
+	"palette": {
+		"accent": "#574e6c"
+	}
+}

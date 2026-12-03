@@ -1,0 +1,13 @@
+{
+	"name": "ruinas_explosivo_v4",
+	"label": "Ruínas: Explosivo — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_explosivo",
+	"seed": 1054,
+	"clip": "run_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

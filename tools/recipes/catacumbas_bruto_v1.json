@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_bruto_v1",
+	"label": "Catacumbas: Brutamontes — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_bruto",
+	"seed": 1181,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#1a1928",
+		"secondary": "#3c3955",
+		"accent": "#7a5549",
+		"skin": "#cfc6a8",
+		"glow": "#e7e7e7"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"name": "ruinas_chefe_v1",
+	"label": "Ruínas: Guardião das Ruínas (chefe) — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_chefe",
+	"seed": 1081,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#39535b",
+		"secondary": "#246b6e",
+		"accent": "#a2b6bc",
+		"skin": "#51565e",
+		"glow": "#a8eeff"
+	}
+}

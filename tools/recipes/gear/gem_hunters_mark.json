@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Marca da Caça",
+	"name": "gem_hunters_mark",
+	"palette": {
+		"glow": "#d07bff",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "octaedro",
+		"facets": 6,
+		"height": 0.89,
+		"motif": "hunters_mark"
+	},
+	"ref": {
+		"id": "hunters_mark",
+		"type": "gem"
+	},
+	"seed": 6337
+}

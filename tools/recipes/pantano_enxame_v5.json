@@ -1,0 +1,21 @@
+{
+	"name": "pantano_enxame_v5",
+	"label": "Pântano: Enxame — Corrompido",
+	"body": "humanoide",
+	"base": "pantano_enxame",
+	"seed": 1095,
+	"clip": "run_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.95,
+		"jitter": 0.85,
+		"face": "brilho"
+	},
+	"palette": {
+		"skin": "#47563a",
+		"primary": "#2b3624",
+		"secondary": "#574834",
+		"dark": "#0e120d",
+		"glow": "#bbff4e"
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"name": "abismo_invocador_v3",
+	"label": "Abismo: Invocador — Robusto",
+	"body": "humanoide",
+	"base": "abismo_invocador",
+	"seed": 1383,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 0.78,
+		"head_size": 1.2,
+		"hand_size": 1.02,
+		"leg_w": 1.04
+	},
+	"palette": {}
+}

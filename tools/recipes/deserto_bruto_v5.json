@@ -1,0 +1,21 @@
+{
+	"name": "deserto_bruto_v5",
+	"label": "Deserto: Brutamontes — Corrompido",
+	"body": "humanoide",
+	"base": "deserto_bruto",
+	"seed": 1265,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.9,
+		"jitter": 0.65,
+		"horns": 0.52
+	},
+	"palette": {
+		"skin": "#765c43",
+		"primary": "#8c7654",
+		"secondary": "#5a392b",
+		"dark": "#1a1411",
+		"glow": "#ff8b24"
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"name": "catacumbas_explosivo",
+	"label": "Catacumbas: Explosivo",
+	"body": "humanoide",
+	"base": "",
+	"seed": 121,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "caveira",
+		"face": "caveira",
+		"torso_style": "costelas",
+		"leg_style": "finas",
+		"hand_style": "osso",
+		"jitter": 0.35,
+		"head_size": 1.4,
+		"torso_w": 0.8,
+		"leg_w": 0.8,
+		"hand_size": 0.8
+	},
+	"palette": {
+		"skin": "#bdb5a6",
+		"hair": "#3a3340",
+		"primary": "#3a3340",
+		"secondary": "#5a5060",
+		"accent": "#6b5a48",
+		"dark": "#2a252c",
+		"bone": "#d6cfbd",
+		"glow": "#e7e7e7"
+	}
+}

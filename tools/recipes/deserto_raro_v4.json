@@ -1,0 +1,14 @@
+{
+	"name": "deserto_raro_v4",
+	"label": "Deserto: Raro — Outro rosto",
+	"body": "humanoide",
+	"base": "deserto_raro",
+	"seed": 1314,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "coroa",
+		"horn_style": "curvos"
+	},
+	"palette": {}
+}

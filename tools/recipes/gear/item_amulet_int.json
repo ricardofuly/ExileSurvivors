@@ -1,0 +1,16 @@
+{
+	"kind": "amuleto",
+	"label": "Amuleto de Lápis-lazúli",
+	"name": "item_amulet_int",
+	"palette": {
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"stone_shape": "redondo"
+	},
+	"ref": {
+		"id": "amulet_int",
+		"type": "base"
+	},
+	"seed": 1996
+}

@@ -1,0 +1,16 @@
+{
+	"name": "deserto_raro_v1",
+	"label": "Deserto: Raro — Tingido",
+	"body": "humanoide",
+	"base": "deserto_raro",
+	"seed": 1311,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#aa595b",
+		"secondary": "#792742",
+		"accent": "#c28054",
+		"skin": "#705d3e",
+		"glow": "#cbff4a"
+	}
+}

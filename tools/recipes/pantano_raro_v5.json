@@ -1,0 +1,22 @@
+{
+	"name": "pantano_raro_v5",
+	"label": "Pântano: Raro — Corrompido",
+	"body": "humanoide",
+	"base": "pantano_raro",
+	"seed": 1155,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.98,
+		"jitter": 0.85,
+		"face": "brilho",
+		"horns": 0.8
+	},
+	"palette": {
+		"skin": "#47563a",
+		"primary": "#2b3624",
+		"secondary": "#574834",
+		"dark": "#0e120d",
+		"glow": "#e1ff4e"
+	}
+}

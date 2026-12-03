@@ -1,0 +1,17 @@
+{
+	"name": "deserto_bruto_v2",
+	"label": "Deserto: Brutamontes — Veterano",
+	"body": "humanoide",
+	"base": "deserto_bruto",
+	"seed": 1262,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.0,
+		"belt": true,
+		"cape": 0.46,
+		"tatter": 0.61
+	},
+	"palette": {
+		"accent": "#c7a95d"
+	}
+}

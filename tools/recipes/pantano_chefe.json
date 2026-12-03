@@ -1,0 +1,37 @@
+{
+	"name": "pantano_chefe",
+	"label": "Pântano: Mãe do Lodo (chefe)",
+	"body": "humanoide",
+	"base": "",
+	"seed": 116,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "quadrada",
+		"head_size": 1.3,
+		"face": "brilho",
+		"hair": "longo",
+		"headgear": "coroa",
+		"ears": 1.3,
+		"tusks": 1.4,
+		"torso_w": 1.6,
+		"skirt": 1.7,
+		"tatter": 1.0,
+		"belt": true,
+		"leg_style": "grossas",
+		"leg_w": 1.0,
+		"hand_style": "garra",
+		"hand_size": 1.6,
+		"pauldrons": 0.0,
+		"jitter": 0.8
+	},
+	"palette": {
+		"skin": "#5b6a4d",
+		"hair": "#3d4a2c",
+		"primary": "#3e4a35",
+		"secondary": "#6b5b45",
+		"accent": "#8e7a4e",
+		"dark": "#20261d",
+		"bone": "#cfc7a4",
+		"glow": "#c9e86a"
+	}
+}

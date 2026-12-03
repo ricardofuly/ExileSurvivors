@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Proliferação",
+	"name": "sup_proliferation",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 4,
+		"motif": "proliferation"
+	},
+	"ref": {
+		"id": "proliferation",
+		"type": "support"
+	},
+	"seed": 2799
+}

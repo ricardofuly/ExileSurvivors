@@ -1,0 +1,36 @@
+{
+	"name": "catacumbas_chefe",
+	"label": "Catacumbas: Arquivista Morto (chefe)",
+	"body": "humanoide",
+	"base": "",
+	"seed": 124,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "caveira",
+		"head_size": 1.15,
+		"face": "caveira",
+		"headgear": "capuz",
+		"torso_w": 1.2,
+		"torso_style": "tunica",
+		"skirt": 1.75,
+		"tatter": 0.9,
+		"cape": 1.1,
+		"belt": true,
+		"leg_style": "finas",
+		"leg_w": 1.4,
+		"hand_style": "osso",
+		"hand_size": 1.7,
+		"pauldrons": 0.7,
+		"jitter": 0.4
+	},
+	"palette": {
+		"skin": "#bdb5a6",
+		"hair": "#3a3340",
+		"primary": "#3b2f45",
+		"secondary": "#5a5060",
+		"accent": "#b39a5c",
+		"dark": "#2a252c",
+		"bone": "#d6cfbd",
+		"glow": "#9ff0d8"
+	}
+}

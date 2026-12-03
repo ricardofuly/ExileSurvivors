@@ -1,0 +1,17 @@
+{
+	"name": "abismo_xama_v2",
+	"label": "Abismo: Xamã — Veterano",
+	"body": "humanoide",
+	"base": "abismo_xama",
+	"seed": 1362,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 0.91,
+		"belt": true,
+		"cape": 0.62,
+		"tatter": 0.74
+	},
+	"palette": {
+		"accent": "#574e6c"
+	}
+}

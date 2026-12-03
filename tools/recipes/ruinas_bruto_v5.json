@@ -1,0 +1,21 @@
+{
+	"name": "ruinas_bruto_v5",
+	"label": "Ruínas: Brutamontes — Corrompido",
+	"body": "humanoide",
+	"base": "ruinas_bruto",
+	"seed": 1025,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.95,
+		"jitter": 0.65,
+		"horns": 0.63
+	},
+	"palette": {
+		"skin": "#565d64",
+		"primary": "#363b48",
+		"secondary": "#646974",
+		"dark": "#141519",
+		"glow": "#8293ff"
+	}
+}

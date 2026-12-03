@@ -1,0 +1,21 @@
+{
+	"name": "catacumbas_atirador_v5",
+	"label": "Catacumbas: Atirador — Corrompido",
+	"body": "humanoide",
+	"base": "catacumbas_atirador",
+	"seed": 1195,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "osso",
+		"tatter": 0.86,
+		"jitter": 0.6,
+		"horns": 0.7
+	},
+	"palette": {
+		"skin": "#a99f8c",
+		"primary": "#27212c",
+		"secondary": "#453b4c",
+		"dark": "#161318",
+		"glow": "#ffe4d9"
+	}
+}

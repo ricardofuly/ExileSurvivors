@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Escudo Ricochete",
+	"name": "gem_shield_throw",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 8,
+		"height": 1.03,
+		"motif": "shield_throw"
+	},
+	"ref": {
+		"id": "shield_throw",
+		"type": "gem"
+	},
+	"seed": 2991
+}

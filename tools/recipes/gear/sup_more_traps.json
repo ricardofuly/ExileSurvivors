@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Mais Armadilhas",
+	"name": "sup_more_traps",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 3,
+		"motif": "more_traps"
+	},
+	"ref": {
+		"id": "more_traps",
+		"type": "support"
+	},
+	"seed": 574
+}

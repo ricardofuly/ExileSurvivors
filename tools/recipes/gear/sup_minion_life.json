@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Lacaios Robustos",
+	"name": "sup_minion_life",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 4,
+		"motif": "minion_life"
+	},
+	"ref": {
+		"id": "minion_life",
+		"type": "support"
+	},
+	"seed": 2435
+}

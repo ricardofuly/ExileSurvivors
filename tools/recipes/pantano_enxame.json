@@ -1,0 +1,31 @@
+{
+	"name": "pantano_enxame",
+	"label": "Pântano: Enxame",
+	"body": "humanoide",
+	"base": "",
+	"seed": 109,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "quadrada",
+		"face": "olhos",
+		"ears": 0.9,
+		"tusks": 0.4,
+		"leg_style": "grossas",
+		"hand_style": "luva",
+		"jitter": 0.6,
+		"head_size": 1.1,
+		"torso_w": 0.85,
+		"hand_size": 0.9,
+		"leg_w": 0.85
+	},
+	"palette": {
+		"skin": "#5b6a4d",
+		"hair": "#2f3a2a",
+		"primary": "#3e4a35",
+		"secondary": "#6b5b45",
+		"accent": "#7a6a42",
+		"dark": "#20261d",
+		"bone": "#cfc7a4",
+		"glow": "#c9e86a"
+	}
+}

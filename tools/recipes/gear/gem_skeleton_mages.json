@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Magos Esqueleto",
+	"name": "gem_skeleton_mages",
+	"palette": {
+		"glow": "#fff07a",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "bruta",
+		"facets": 8,
+		"height": 1.17,
+		"motif": "skeleton_mages"
+	},
+	"ref": {
+		"id": "skeleton_mages",
+		"type": "gem"
+	},
+	"seed": 2855
+}

@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Eco",
+	"name": "sup_echo",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 3,
+		"motif": "echo"
+	},
+	"ref": {
+		"id": "echo",
+		"type": "support"
+	},
+	"seed": 3446
+}

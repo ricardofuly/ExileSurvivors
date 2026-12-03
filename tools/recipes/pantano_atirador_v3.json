@@ -1,0 +1,14 @@
+{
+	"name": "pantano_atirador_v3",
+	"label": "Pântano: Atirador — Robusto",
+	"body": "humanoide",
+	"base": "pantano_atirador",
+	"seed": 1113,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 0.66,
+		"head_size": 1.2,
+		"hand_size": 0.85
+	},
+	"palette": {}
+}

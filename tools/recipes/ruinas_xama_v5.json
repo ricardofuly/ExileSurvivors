@@ -1,0 +1,20 @@
+{
+	"name": "ruinas_xama_v5",
+	"label": "Ruínas: Xamã — Corrompido",
+	"body": "humanoide",
+	"base": "ruinas_xama",
+	"seed": 1045,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.88,
+		"jitter": 0.65
+	},
+	"palette": {
+		"skin": "#565d64",
+		"primary": "#363b48",
+		"secondary": "#646974",
+		"dark": "#141519",
+		"glow": "#82c6ff"
+	}
+}

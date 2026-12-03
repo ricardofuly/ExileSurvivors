@@ -1,0 +1,21 @@
+{
+	"name": "ruinas_explosivo_v5",
+	"label": "Ruínas: Explosivo — Corrompido",
+	"body": "humanoide",
+	"base": "ruinas_explosivo",
+	"seed": 1055,
+	"clip": "run_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.85,
+		"jitter": 0.65,
+		"face": "brilho"
+	},
+	"palette": {
+		"skin": "#565d64",
+		"primary": "#363b48",
+		"secondary": "#646974",
+		"dark": "#141519",
+		"glow": "#82e9ff"
+	}
+}

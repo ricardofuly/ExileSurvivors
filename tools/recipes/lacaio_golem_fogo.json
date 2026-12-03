@@ -1,0 +1,19 @@
+{
+	"name": "lacaio_golem_fogo",
+	"label": "Lacaio: Golem de Fogo",
+	"base": "lacaio_golem",
+	"seed": 314,
+	"params": {
+		"horns": 0.7,
+		"horn_style": "frente"
+	},
+	"palette": {
+		"skin": "#4a3a34",
+		"primary": "#3a2a26",
+		"accent": "#c0502a",
+		"secondary": "#7a3a26",
+		"glow": "#ffa040"
+	},
+	"body": "humanoide",
+	"clip": "walk_a"
+}

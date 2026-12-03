@@ -1,0 +1,31 @@
+{
+	"name": "deserto_enxame",
+	"label": "Deserto: Enxame",
+	"body": "humanoide",
+	"base": "",
+	"seed": 125,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "olhos",
+		"headgear": "capuz",
+		"leg_style": "botas",
+		"hand_style": "luva",
+		"jitter": 0.4,
+		"head_size": 1.1,
+		"torso_w": 0.85,
+		"hand_size": 0.9,
+		"skirt": 0.5,
+		"tatter": 0.8
+	},
+	"palette": {
+		"skin": "#8a6f55",
+		"hair": "#4a3a2e",
+		"primary": "#a08a68",
+		"secondary": "#6e4a3a",
+		"accent": "#b39a5c",
+		"dark": "#2e2620",
+		"bone": "#d9cdb0",
+		"glow": "#ffb04a"
+	}
+}

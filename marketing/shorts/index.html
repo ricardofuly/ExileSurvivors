@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+@font-face { font-family: Cinzel; src: url(assets/fonts/Cinzel.ttf); font-weight: 400 900; }
+@font-face { font-family: BarlowC; src: url(assets/fonts/BarlowCondensed-SemiBold.ttf); }
+@font-face { font-family: Barlow; src: url(assets/fonts/Barlow-SemiBold.ttf); }
+:root { --ember: #f2a33c; --ember-hi: #ffd08a; --soul: #63e0d0; --ink: #fff7ea; --night: #0b0a0d; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--night); }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--night); }
+#cam { position: absolute; inset: 0; }
+.shot { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.wide { object-fit: cover; }
+.vignette { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,.55) 100%),
+              linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 70%, rgba(0,0,0,.5) 100%); }
+.cap { position: absolute; left: 60px; right: 60px; top: 330px; text-align: center; font-family: BarlowC, sans-serif;
+  font-size: 118px; line-height: .98; letter-spacing: .01em; text-transform: uppercase; color: var(--ink);
+  -webkit-text-stroke: 10px #0b0a0d; paint-order: stroke fill; text-shadow: 0 10px 0 rgba(0,0,0,.35); }
+.cap.low { top: auto; bottom: 230px; }
+.cap .hl { color: var(--ember); }
+.cap .sm { display: block; font-size: 66px; margin-top: 14px; color: var(--ember-hi); -webkit-text-stroke: 7px #0b0a0d; }
+.stamp { position: absolute; left: 0; right: 0; top: 640px; text-align: center; font-family: Cinzel, serif; font-weight: 900;
+  color: var(--ember); font-size: 112px; line-height: 1.02; letter-spacing: .02em; -webkit-text-stroke: 8px #160b02; paint-order: stroke fill;
+  text-shadow: 0 0 40px rgba(242,163,60,.75), 0 0 90px rgba(242,163,60,.45); }
+.stamp .k { display: block; font-family: BarlowC, sans-serif; font-weight: 400; font-size: 58px; letter-spacing: .3em; color: var(--ink); text-shadow: none; -webkit-text-stroke: 6px #160b02; margin-bottom: 8px; }
+.stamp.soul { color: #c49bff; text-shadow: 0 0 40px rgba(196,155,255,.75), 0 0 90px rgba(150,90,255,.4); }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+.bars { position: absolute; left: 0; right: 0; height: 0; background: #000; }
+.logo { position: absolute; left: 0; right: 0; top: 700px; text-align: center; font-family: Cinzel, serif; font-weight: 900; color: var(--ember);
+  font-size: 128px; line-height: .95; letter-spacing: .04em; -webkit-text-stroke: 6px #160b02; paint-order: stroke fill;
+  text-shadow: 0 0 50px rgba(242,163,60,.6); }
+.tag { position: absolute; left: 80px; right: 80px; top: 1010px; text-align: center; font-family: Barlow, sans-serif; color: var(--ink); font-size: 46px; line-height: 1.25; }
+.cta { position: absolute; left: 190px; right: 190px; top: 1200px; height: 128px; border: 4px solid var(--ember); background: rgba(242,163,60,.14);
+  color: var(--ember-hi); font-family: BarlowC, sans-serif; font-size: 64px; letter-spacing: .12em; text-transform: uppercase;
+  display: flex; align-items: center; justify-content: center; }
+.gemgrid { position: absolute; left: 40px; right: 40px; top: 470px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.gemgrid img { width: 154px; height: 154px; }
+.panel { position: absolute; inset: 0; background: rgba(8,7,10,.55); }
+.chip { position: absolute; left: 50%; top: 1500px; transform: translateX(-50%); padding: 14px 34px; border: 3px solid var(--ember); background: rgba(10,8,6,.82);
+  font-family: BarlowC, sans-serif; color: var(--ember-hi); font-size: 54px; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="30.0" data-width="1080" data-height="1920">
+<div id="cam">
+<video id="v0" class="clip shot" src="assets/footage/hook_horda.mp4" muted playsinline data-start="0.000" data-duration="2.115" data-media-start="1.200" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v1" class="clip shot" src="assets/footage/bola_cresce.mp4" muted playsinline data-start="2.115" data-duration="2.643" data-media-start="0.200" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v2" class="clip shot" src="assets/footage/bola_cresce.mp4" muted playsinline data-start="4.758" data-duration="2.643" data-media-start="3.950" data-track-index="0" style="transform-origin: 50% 36%;"></video>
+<video id="v3" class="clip shot" src="assets/footage/evo_meteoro.mp4" muted playsinline data-start="7.401" data-duration="2.115" data-media-start="2.400" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v4" class="clip shot" src="assets/footage/evo_meteoro.mp4" muted playsinline data-start="9.515" data-duration="2.643" data-media-start="5.400" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v5" class="clip shot" src="assets/footage/evo_meteoro.mp4" muted playsinline data-start="12.159" data-duration="2.115" data-media-start="13.000" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v6" class="clip shot" src="assets/footage/evo_meteoro.mp4" muted playsinline data-start="14.273" data-duration="2.115" data-media-start="24.000" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v7" class="clip shot" src="assets/footage/hook_horda.mp4" muted playsinline data-start="16.388" data-duration="2.115" data-media-start="8.000" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v8" class="clip shot" src="assets/footage/chefe_vigia_morte.mp4" muted playsinline data-start="18.502" data-duration="2.643" data-media-start="16.200" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v9" class="clip shot" src="assets/footage/chefe_vigia_morte.mp4" muted playsinline data-start="21.145" data-duration="4.493" data-media-start="22.900" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+<video id="v10" class="clip shot" src="assets/footage/hook_horda.mp4" muted playsinline data-start="25.639" data-duration="4.361" data-media-start="1.200" data-track-index="0" style="transform-origin: 50% 46%;"></video>
+</div>
+<div class="vignette"></div>
+<div id="c0" class="clip cap" data-start="0.000" data-duration="2.115">1 contra <span class="hl">1.500</span></div>
+<div id="c1" class="clip cap" data-start="2.115" data-duration="2.643">Ela só tem <span class="hl">isso…</span></div>
+<div id="c2" class="clip cap" data-start="4.758" data-duration="2.643">Escolha <span class="hl">1 de 3</span></div>
+<div id="c3" class="clip cap" data-start="7.401" data-duration="2.115">Nível <span class="hl">8</span></div>
+<div id="c4" class="clip cap" data-start="12.159" data-duration="4.229">A tela <span class="hl">inteira</span></div>
+<div id="c5" class="clip cap" data-start="18.502" data-duration="2.643">O chefe chega<span class="sm">aos 10:00</span></div>
+<div id="c6" class="clip cap" data-start="25.639" data-duration="4.361">De <span class="hl">novo?</span></div>
+<div id="s0" class="clip stamp soul" data-start="10.044" data-duration="2.115"><span class="k">Evolução</span>Chuva de<br>Meteoros</div>
+<div id="s1" class="clip stamp" data-start="23.789" data-duration="1.850"><span class="k">Vigia das Cinzas</span>Chefe<br>derrotado</div>
+<div id="flash" class="flash"></div>
+<audio id="mu0" src="assets/audio/music_boss.ogg" data-start="0.000" data-duration="9.780" data-media-start="11.305" data-volume="0.85" data-fade-in="0" data-fade-out="0.15"></audio>
+<audio id="mu1" src="assets/audio/music_boss.ogg" data-start="10.044" data-duration="19.956" data-media-start="21.349" data-volume="0.85" data-fade-in="0" data-fade-out="0.6"></audio>
+<audio id="fx0" src="assets/audio/roar.wav" data-start="0.000" data-duration="3.00" data-volume="0.55"></audio>
+<audio id="fx1" src="assets/audio/whoosh.wav" data-start="2.115" data-duration="0.67" data-volume="0.6"></audio>
+<audio id="fx2" src="assets/audio/levelup.ogg" data-start="4.758" data-duration="0.67" data-volume="0.8"></audio>
+<audio id="fx3" src="assets/audio/boom.wav" data-start="7.401" data-duration="2.63" data-volume="0.55"></audio>
+<audio id="fx4" src="assets/audio/evolve.wav" data-start="9.833" data-duration="3.00" data-volume="1.0"></audio>
+<audio id="fx5" src="assets/audio/boom_big.wav" data-start="10.044" data-duration="3.00" data-volume="0.9"></audio>
+<audio id="fx6" src="assets/audio/boom_big.wav" data-start="12.159" data-duration="3.00" data-volume="0.7"></audio>
+<audio id="fx7" src="assets/audio/boom.wav" data-start="14.273" data-duration="2.63" data-volume="0.7"></audio>
+<audio id="fx8" src="assets/audio/roar.wav" data-start="18.502" data-duration="3.00" data-volume="0.8"></audio>
+<audio id="fx9" src="assets/audio/stamp.wav" data-start="23.789" data-duration="0.71" data-volume="1.0"></audio>
+<audio id="fx10" src="assets/audio/coins.wav" data-start="23.947" data-duration="1.37" data-volume="0.7"></audio>
+<audio id="fx11" src="assets/audio/whoosh.wav" data-start="25.639" data-duration="0.67" data-volume="0.6"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#v0", {scale: 1.18}, {scale: 1.05, duration: 2.115, ease: "none"}, 0.000);
+tl.fromTo("#v1", {scale: 1.25}, {scale: 1.32, duration: 2.643, ease: "none"}, 2.115);
+tl.fromTo("#v2", {scale: 1.5}, {scale: 1.58, duration: 2.643, ease: "none"}, 4.758);
+tl.fromTo("#v3", {scale: 1.12}, {scale: 1.04, duration: 2.115, ease: "none"}, 7.401);
+tl.fromTo("#v4", {scale: 1.0}, {scale: 1.06, duration: 2.643, ease: "none"}, 9.515);
+tl.fromTo("#v5", {scale: 1.12}, {scale: 1.0, duration: 2.115, ease: "none"}, 12.159);
+tl.fromTo("#v6", {scale: 1.0}, {scale: 1.1, duration: 2.115, ease: "none"}, 14.273);
+tl.fromTo("#v7", {scale: 1.1}, {scale: 1.0, duration: 2.115, ease: "none"}, 16.388);
+tl.fromTo("#v8", {scale: 1.0}, {scale: 1.06, duration: 2.643, ease: "none"}, 18.502);
+tl.fromTo("#v9", {scale: 1.06}, {scale: 1.16, duration: 4.493, ease: "none"}, 21.145);
+tl.fromTo("#v10", {scale: 1.18}, {scale: 1.05, duration: 4.361, ease: "none"}, 25.639);
+tl.fromTo("#c0", {scale: 1.35, opacity: 0, rotation: -2}, {scale: 1, opacity: 1, rotation: 0, duration: .22, ease: "back.out(2.6)"}, 0.000);
+tl.fromTo("#c1", {scale: 1.35, opacity: 0, rotation: -2}, {scale: 1, opacity: 1, rotation: 0, duration: .22, ease: "back.out(2.6)"}, 2.115);
+tl.fromTo("#c2", {scale: 1.35, opacity: 0, rotation: -2}, {scale: 1, opacity: 1, rotation: 0, duration: .22, ease: "back.out(2.6)"}, 4.758);
+tl.fromTo("#c3", {scale: 1.35, opacity: 0, rotation: -2}, {scale: 1, opacity: 1, rotation: 0, duration: .22, ease: "back.out(2.6)"}, 7.401);
+tl.fromTo("#c4", {scale: 1.35, opacity: 0, rotation: -2}, {scale: 1, opacity: 1, rotation: 0, duration: .22, ease: "back.out(2.6)"}, 12.159);
+tl.to("#c4", {scale: 1.06, duration: .12, yoyo: true, repeat: 1}, 14.274);
+tl.fromTo("#c5", {scale: 1.35, opacity: 0, rotation: -2}, {scale: 1, opacity: 1, rotation: 0, duration: .22, ease: "back.out(2.6)"}, 18.502);
+tl.fromTo("#c6", {scale: 1.35, opacity: 0, rotation: -2}, {scale: 1, opacity: 1, rotation: 0, duration: .22, ease: "back.out(2.6)"}, 25.639);
+tl.fromTo("#s0", {scale: 2.6, opacity: 0}, {scale: 1, opacity: 1, duration: .28, ease: "power4.out"}, 10.044);
+tl.to("#s0", {scale: 1.08, duration: 1.835, ease: "none"}, 10.324);
+tl.fromTo("#s1", {scale: 2.6, opacity: 0}, {scale: 1, opacity: 1, duration: .28, ease: "power4.out"}, 23.789);
+tl.to("#s1", {scale: 1.08, duration: 1.570, ease: "none"}, 24.069);
+tl.fromTo("#flash", {opacity: 0.9}, {opacity: 0, duration: .35, ease: "power2.out", immediateRender: false}, 10.044);
+tl.fromTo("#flash", {opacity: 0.5}, {opacity: 0, duration: .35, ease: "power2.out", immediateRender: false}, 12.159);
+tl.fromTo("#flash", {opacity: 0.8}, {opacity: 0, duration: .35, ease: "power2.out", immediateRender: false}, 23.789);
+tl.to("#cam", {x: 14.0, y: -8.4, duration: .04, ease: "none"}, 2.115);
+tl.to("#cam", {x: -11.2, y: 7.0, duration: .04, ease: "none"}, 2.155);
+tl.to("#cam", {x: 7.0, y: 5.6, duration: .04, ease: "none"}, 2.195);
+tl.to("#cam", {x: -4.2, y: -4.2, duration: .04, ease: "none"}, 2.235);
+tl.to("#cam", {x: 0.0, y: 0.0, duration: .04, ease: "none"}, 2.275);
+tl.to("#cam", {x: 26.0, y: -15.6, duration: .04, ease: "none"}, 10.044);
+tl.to("#cam", {x: -20.8, y: 13.0, duration: .04, ease: "none"}, 10.084);
+tl.to("#cam", {x: 13.0, y: 10.4, duration: .04, ease: "none"}, 10.124);
+tl.to("#cam", {x: -7.8, y: -7.8, duration: .04, ease: "none"}, 10.164);
+tl.to("#cam", {x: 0.0, y: 0.0, duration: .04, ease: "none"}, 10.204);
+tl.to("#cam", {x: 22.0, y: -13.2, duration: .04, ease: "none"}, 12.159);
+tl.to("#cam", {x: -17.6, y: 11.0, duration: .04, ease: "none"}, 12.199);
+tl.to("#cam", {x: 11.0, y: 8.8, duration: .04, ease: "none"}, 12.239);
+tl.to("#cam", {x: -6.6, y: -6.6, duration: .04, ease: "none"}, 12.279);
+tl.to("#cam", {x: 0.0, y: 0.0, duration: .04, ease: "none"}, 12.319);
+tl.to("#cam", {x: 18.0, y: -10.8, duration: .04, ease: "none"}, 14.273);
+tl.to("#cam", {x: -14.4, y: 9.0, duration: .04, ease: "none"}, 14.313);
+tl.to("#cam", {x: 9.0, y: 7.2, duration: .04, ease: "none"}, 14.353);
+tl.to("#cam", {x: -5.4, y: -5.4, duration: .04, ease: "none"}, 14.393);
+tl.to("#cam", {x: 0.0, y: 0.0, duration: .04, ease: "none"}, 14.433);
+tl.to("#cam", {x: 18.0, y: -10.8, duration: .04, ease: "none"}, 16.388);
+tl.to("#cam", {x: -14.4, y: 9.0, duration: .04, ease: "none"}, 16.428);
+tl.to("#cam", {x: 9.0, y: 7.2, duration: .04, ease: "none"}, 16.468);
+tl.to("#cam", {x: -5.4, y: -5.4, duration: .04, ease: "none"}, 16.508);
+tl.to("#cam", {x: 0.0, y: 0.0, duration: .04, ease: "none"}, 16.548);
+tl.to("#cam", {x: 14.0, y: -8.4, duration: .04, ease: "none"}, 18.502);
+tl.to("#cam", {x: -11.2, y: 7.0, duration: .04, ease: "none"}, 18.542);
+tl.to("#cam", {x: 7.0, y: 5.6, duration: .04, ease: "none"}, 18.582);
+tl.to("#cam", {x: -4.2, y: -4.2, duration: .04, ease: "none"}, 18.622);
+tl.to("#cam", {x: 0.0, y: 0.0, duration: .04, ease: "none"}, 18.662);
+tl.to("#cam", {x: 26.0, y: -15.6, duration: .04, ease: "none"}, 23.789);
+tl.to("#cam", {x: -20.8, y: 13.0, duration: .04, ease: "none"}, 23.829);
+tl.to("#cam", {x: 13.0, y: 10.4, duration: .04, ease: "none"}, 23.869);
+tl.to("#cam", {x: -7.8, y: -7.8, duration: .04, ease: "none"}, 23.909);
+tl.to("#cam", {x: 0.0, y: 0.0, duration: .04, ease: "none"}, 23.949);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

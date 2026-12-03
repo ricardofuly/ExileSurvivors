@@ -1,0 +1,17 @@
+{
+	"name": "ruinas_enxame_v2",
+	"label": "Ruínas: Enxame — Veterano",
+	"body": "humanoide",
+	"base": "ruinas_enxame",
+	"seed": 1012,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 1.13,
+		"belt": true,
+		"cape": 0.77,
+		"tatter": 0.89
+	},
+	"palette": {
+		"accent": "#959faa"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"name": "abismo_chefe_v1",
+	"label": "Abismo: O Sem-Rosto (chefe) — Tingido",
+	"body": "humanoide",
+	"base": "abismo_chefe",
+	"seed": 1401,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#1f2343",
+		"secondary": "#331576",
+		"accent": "#4a4867",
+		"skin": "#22192e",
+		"glow": "#ff6bff"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"name": "deserto_bruto_v1",
+	"label": "Deserto: Brutamontes — Tingido",
+	"body": "humanoide",
+	"base": "deserto_bruto",
+	"seed": 1261,
+	"clip": "walk_a",
+	"params": {
+		"hair": "curto"
+	},
+	"palette": {
+		"primary": "#924447",
+		"secondary": "#62283c",
+		"accent": "#c27f54",
+		"skin": "#705b38",
+		"glow": "#ff694a"
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Armadilha de Espinhos",
+	"name": "gem_spike_trap",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "bruta",
+		"facets": 7,
+		"height": 0.82,
+		"motif": "spike_trap"
+	},
+	"ref": {
+		"id": "spike_trap",
+		"type": "gem"
+	},
+	"seed": 6342
+}

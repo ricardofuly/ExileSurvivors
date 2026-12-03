@@ -1,0 +1,16 @@
+{
+	"name": "ruinas_atirador_v1",
+	"label": "Ruínas: Atirador — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_atirador",
+	"seed": 1031,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#3b5a62",
+		"secondary": "#63787d",
+		"accent": "#8c9ea5",
+		"skin": "#6f798a",
+		"glow": "#a8fffb"
+	}
+}

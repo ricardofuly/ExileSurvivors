@@ -1,0 +1,13 @@
+{
+	"name": "ruinas_atirador_v4",
+	"label": "Ruínas: Atirador — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_atirador",
+	"seed": 1034,
+	"clip": "walk_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

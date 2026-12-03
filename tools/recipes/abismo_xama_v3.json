@@ -1,0 +1,16 @@
+{
+	"name": "abismo_xama_v3",
+	"label": "Abismo: Xamã — Robusto",
+	"body": "humanoide",
+	"base": "abismo_xama",
+	"seed": 1363,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.3,
+		"head_size": 0.9,
+		"hand_size": 1.38,
+		"leg_w": 1.62,
+		"pauldrons": 0.7
+	},
+	"palette": {}
+}

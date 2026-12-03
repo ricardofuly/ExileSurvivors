@@ -1,0 +1,14 @@
+{
+	"name": "pantano_xama_v4",
+	"label": "Pântano: Xamã — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_xama",
+	"seed": 1124,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "capuz",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

@@ -1,0 +1,12 @@
+{
+	"kind": "espada",
+	"label": "Espada",
+	"name": "item_sword",
+	"palette": {},
+	"params": {},
+	"ref": {
+		"id": "sword",
+		"type": "base"
+	},
+	"seed": 8698
+}

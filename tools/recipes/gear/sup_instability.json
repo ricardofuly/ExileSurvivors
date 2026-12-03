@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Instabilidade",
+	"name": "sup_instability",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 3,
+		"motif": "instability"
+	},
+	"ref": {
+		"id": "instability",
+		"type": "support"
+	},
+	"seed": 8378
+}

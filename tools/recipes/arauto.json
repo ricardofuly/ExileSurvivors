@@ -1,0 +1,12 @@
+{
+	"name": "arauto",
+	"label": "Arauto do Abismo (chefe)",
+	"body": "humanoide",
+	"base": "",
+	"seed": 21,
+	"clip": "walk_a",
+	"params": {"head_shape": "quadrada", "head_size": 0.95, "face": "visor", "headgear": "elmo", "horns": 1.45, "horn_style": "carneiro",
+		"torso_w": 1.55, "torso_style": "armadura", "pauldrons": 1.5, "cape": 1.0, "tatter": 0.9, "belt": true, "skirt": 0.0,
+		"leg_style": "grossas", "leg_w": 1.0, "hand_style": "garra", "hand_size": 1.7, "jitter": 0.45},
+	"palette": {"skin": "#4b4453", "hair": "#2b2730", "primary": "#2f2b3a", "secondary": "#5e2f3a", "accent": "#6f6a78", "dark": "#1e1c24", "bone": "#c9bfa6", "glow": "#ff7a3c"}
+}

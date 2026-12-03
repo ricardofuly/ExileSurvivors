@@ -1,0 +1,13 @@
+{
+	"name": "pantano_enxame_v4",
+	"label": "Pântano: Enxame — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_enxame",
+	"seed": 1094,
+	"clip": "run_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

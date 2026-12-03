@@ -1,0 +1,11 @@
+{
+	"name": "cultista",
+	"label": "Cultista (inimigo comum)",
+	"body": "humanoide",
+	"base": "",
+	"seed": 3,
+	"clip": "run_a",
+	"params": {"head_size": 1.0, "face": "brilho", "headgear": "capuz", "torso_w": 0.95, "skirt": 0.8, "tatter": 0.7, "belt": true,
+		"leg_style": "finas", "leg_w": 1.2, "hand_style": "luva", "hand_size": 0.95, "jitter": 0.4},
+	"palette": {"skin": "#2a2630", "hair": "#2a2630", "primary": "#4a3f5c", "secondary": "#6b5b45", "accent": "#8e7a4e", "dark": "#232027", "bone": "#beb295", "glow": "#9ff0d8"}
+}

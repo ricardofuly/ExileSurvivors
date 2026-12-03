@@ -1,0 +1,16 @@
+{
+	"name": "pantano_atirador_v1",
+	"label": "Pântano: Atirador — Tingido",
+	"body": "humanoide",
+	"base": "pantano_atirador",
+	"seed": 1111,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#1b3521",
+		"secondary": "#64723b",
+		"accent": "#86893f",
+		"skin": "#617c51",
+		"glow": "#6ae86b"
+	}
+}

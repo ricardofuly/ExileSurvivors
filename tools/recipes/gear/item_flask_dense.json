@@ -1,0 +1,23 @@
+{
+	"kind": "frasco",
+	"label": "Frasco Concentrado",
+	"name": "item_flask_dense",
+	"palette": {
+		"glow": "#ff5a6e",
+		"metal_dark": "#4a4e52",
+		"stone": "#8e1630"
+	},
+	"params": {
+		"cage": true,
+		"cap": "cera",
+		"fill": 0.8,
+		"glow_top": true,
+		"neck": 1.2,
+		"shape": "gota"
+	},
+	"ref": {
+		"id": "flask_dense",
+		"type": "base"
+	},
+	"seed": 3560
+}

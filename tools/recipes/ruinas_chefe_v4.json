@@ -1,0 +1,13 @@
+{
+	"name": "ruinas_chefe_v4",
+	"label": "Ruínas: Guardião das Ruínas (chefe) — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_chefe",
+	"seed": 1084,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

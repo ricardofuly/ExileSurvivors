@@ -1,0 +1,8 @@
+{
+	"name": "cultista_brasa",
+	"label": "Cultista da Brasa (variação do Cultista)",
+	"base": "cultista",
+	"seed": 4,
+	"params": {"horns": 0.8, "horn_style": "curvos", "pauldrons": 0.95, "cape": 0.6, "face": "mascara", "hand_style": "garra", "hand_size": 1.15},
+	"palette": {"primary": "#6a3328", "secondary": "#3a2a26", "accent": "#55595e", "glow": "#ffb04a", "bone": "#d6c7a2"}
+}

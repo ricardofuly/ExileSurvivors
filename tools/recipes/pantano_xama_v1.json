@@ -1,0 +1,16 @@
+{
+	"name": "pantano_xama_v1",
+	"label": "Pântano: Xamã — Tingido",
+	"body": "humanoide",
+	"base": "pantano_xama",
+	"seed": 1121,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#2e5333",
+		"secondary": "#4c5328",
+		"accent": "#89893f",
+		"skin": "#5e7c4e",
+		"glow": "#9be86a"
+	}
+}

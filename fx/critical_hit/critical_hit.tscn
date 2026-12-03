@@ -1,0 +1,226 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://fx/shared/fx.gd" id="1_fx"]
+[ext_resource type="Shader" path="res://fx/shared/flash.gdshader" id="2_flash"]
+[ext_resource type="Shader" path="res://fx/shared/ring.gdshader" id="3_ring"]
+[ext_resource type="Shader" path="res://fx/shared/spark.gdshader" id="4_spark"]
+[ext_resource type="Shader" path="res://fx/shared/star.gdshader" id="5_star"]
+[ext_resource type="Shader" path="res://fx/shared/speed_lines.gdshader" id="6_lines"]
+[ext_resource type="Shader" path="res://fx/shared/shard.gdshader" id="7_shard"]
+[ext_resource type="Shader" path="res://fx/shared/twinkle.gdshader" id="8_twinkle"]
+[ext_resource type="AudioStream" path="res://fx/critical_hit/sfx/critical_hit_01.wav" id="10_s1"]
+[ext_resource type="AudioStream" path="res://fx/critical_hit/sfx/critical_hit_02.wav" id="11_s2"]
+[ext_resource type="AudioStream" path="res://fx/critical_hit/sfx/critical_hit_03.wav" id="12_s3"]
+[ext_resource type="AudioStream" path="res://fx/critical_hit/sfx/critical_hit_04.wav" id="13_s4"]
+[ext_resource type="AudioStream" path="res://fx/critical_hit/sfx/critical_hit_05.wav" id="14_s5"]
+
+[sub_resource type="ShaderMaterial" id="mat_glow"]
+render_priority = -1
+shader = ExtResource("2_flash")
+shader_parameter/soft_distance = null
+shader_parameter/color = Color(1, 0.72, 0.2, 0.85)
+shader_parameter/ray_count = 0.0
+shader_parameter/core_size = 0.5
+
+[sub_resource type="QuadMesh" id="mesh_glow"]
+material = SubResource("mat_glow")
+size = Vector2(3.4, 3.4)
+
+[sub_resource type="ShaderMaterial" id="mat_lines"]
+render_priority = 0
+shader = ExtResource("6_lines")
+shader_parameter/soft_distance = null
+shader_parameter/color = Color(1, 0.72, 0.22, 1)
+shader_parameter/count = 44.0
+shader_parameter/width = 0.022
+shader_parameter/start_radius = null
+
+[sub_resource type="QuadMesh" id="mesh_lines"]
+material = SubResource("mat_lines")
+size = Vector2(3.8, 3.8)
+
+[sub_resource type="ShaderMaterial" id="mat_ring"]
+render_priority = 0
+shader = ExtResource("3_ring")
+shader_parameter/soft_distance = null
+shader_parameter/color = Color(1, 0.85, 0.45, 1)
+shader_parameter/thickness = 0.06
+shader_parameter/start_radius = 0.3
+
+[sub_resource type="QuadMesh" id="mesh_ring"]
+material = SubResource("mat_ring")
+size = Vector2(3, 3)
+
+[sub_resource type="ShaderMaterial" id="mat_star"]
+render_priority = 1
+shader = ExtResource("5_star")
+shader_parameter/soft_distance = null
+shader_parameter/core = null
+shader_parameter/body = null
+shader_parameter/rim = null
+shader_parameter/points = null
+shader_parameter/short_points = null
+
+[sub_resource type="QuadMesh" id="mesh_star"]
+material = SubResource("mat_star")
+size = Vector2(2.9, 2.9)
+
+[sub_resource type="ShaderMaterial" id="mat_shards"]
+render_priority = 2
+shader = ExtResource("7_shard")
+shader_parameter/soft_distance = null
+shader_parameter/light = null
+shader_parameter/dark = null
+
+[sub_resource type="QuadMesh" id="mesh_shards"]
+material = SubResource("mat_shards")
+size = Vector2(0.13, 0.4)
+
+[sub_resource type="ShaderMaterial" id="mat_sparks"]
+render_priority = 0
+shader = ExtResource("4_spark")
+shader_parameter/soft_distance = null
+shader_parameter/hot = Color(1, 1, 0.85, 1)
+shader_parameter/cool = Color(1, 0.6, 0.1, 1)
+shader_parameter/appear_at = null
+
+[sub_resource type="QuadMesh" id="mesh_sparks"]
+material = SubResource("mat_sparks")
+size = Vector2(0.04, 0.5)
+
+[sub_resource type="ShaderMaterial" id="mat_twinkles"]
+render_priority = 3
+shader = ExtResource("8_twinkle")
+shader_parameter/soft_distance = null
+shader_parameter/color = null
+
+[sub_resource type="QuadMesh" id="mesh_twinkles"]
+material = SubResource("mat_twinkles")
+size = Vector2(0.34, 0.34)
+
+[sub_resource type="AudioStreamRandomizer" id="snd"]
+random_pitch = 1.05
+random_volume_offset_db = 1.0
+streams_count = 5
+stream_0/stream = ExtResource("10_s1")
+stream_1/stream = ExtResource("11_s2")
+stream_2/stream = ExtResource("12_s3")
+stream_3/stream = ExtResource("13_s4")
+stream_4/stream = ExtResource("14_s5")
+
+[node name="CriticalHit" type="Node3D"]
+script = ExtResource("1_fx")
+
+[node name="Glow" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 1
+lifetime = 0.25
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_glow")
+gravity = Vector3(0, 0, 0)
+
+[node name="Lines" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 1
+lifetime = 0.3
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_lines")
+gravity = Vector3(0, 0, 0)
+angle_max = 360.0
+
+[node name="Ring" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 1
+lifetime = 0.3
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_ring")
+gravity = Vector3(0, 0, 0)
+
+[node name="Star" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 1
+lifetime = 0.4
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_star")
+gravity = Vector3(0, 0, 0)
+angle_min = 80.0
+angle_max = 100.0
+
+[node name="Shards" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 16
+lifetime = 0.6
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+lifetime_randomness = 0.35
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_shards")
+particle_flag_align_y = true
+direction = Vector3(0, 1, 0)
+spread = 180.0
+gravity = Vector3(0, -9, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 9.0
+damping_min = 4.0
+damping_max = 7.0
+scale_amount_min = 0.6
+scale_amount_max = 1.4
+
+[node name="Sparks" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 24
+lifetime = 0.4
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_sparks")
+particle_flag_align_y = true
+direction = Vector3(0, 1, 0)
+spread = 180.0
+gravity = Vector3(0, -5, 0)
+initial_velocity_min = 6.0
+initial_velocity_max = 12.0
+damping_min = 6.0
+damping_max = 10.0
+scale_amount_min = 0.6
+scale_amount_max = 1.2
+
+[node name="Twinkles" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 12
+lifetime = 0.75
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+lifetime_randomness = 0.5
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_twinkles")
+emission_shape = 1
+emission_sphere_radius = 0.5
+direction = Vector3(0, 1, 0)
+spread = 180.0
+gravity = Vector3(0, 0.5, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 4.0
+damping_min = 3.0
+damping_max = 5.0
+angle_max = 45.0
+scale_amount_min = 0.5
+scale_amount_max = 1.3
+
+[node name="Sound" type="AudioStreamPlayer3D" parent="."]
+stream = SubResource("snd")

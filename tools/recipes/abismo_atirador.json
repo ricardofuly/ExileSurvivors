@@ -1,0 +1,35 @@
+{
+	"name": "abismo_atirador",
+	"label": "Abismo: Atirador",
+	"body": "humanoide",
+	"base": "",
+	"seed": 135,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "brilho",
+		"horns": 0.0,
+		"horn_style": "curvos",
+		"leg_style": "finas",
+		"leg_w": 1.3,
+		"hand_style": "garra",
+		"jitter": 0.5,
+		"head_size": 1.0,
+		"torso_w": 0.85,
+		"cape": 0.4,
+		"tatter": 0.6,
+		"hand_size": 1.0,
+		"headgear": "capuz",
+		"ears": 1.0
+	},
+	"palette": {
+		"skin": "#3a2f4a",
+		"hair": "#1f1a28",
+		"primary": "#2a2238",
+		"secondary": "#5a2f5e",
+		"accent": "#4a4458",
+		"dark": "#18141f",
+		"bone": "#cfc3d6",
+		"glow": "#c86bff"
+	}
+}

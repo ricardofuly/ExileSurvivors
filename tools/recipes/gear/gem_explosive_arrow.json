@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Flecha Explosiva",
+	"name": "gem_explosive_arrow",
+	"palette": {
+		"glow": "#ffb04a",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 6,
+		"height": 0.89,
+		"motif": "explosive_arrow"
+	},
+	"ref": {
+		"id": "explosive_arrow",
+		"type": "gem"
+	},
+	"seed": 2761
+}

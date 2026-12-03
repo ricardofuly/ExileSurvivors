@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Projéteis Múltiplos",
+	"name": "sup_multi",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 4,
+		"motif": "multi"
+	},
+	"ref": {
+		"id": "multi",
+		"type": "support"
+	},
+	"seed": 8635
+}

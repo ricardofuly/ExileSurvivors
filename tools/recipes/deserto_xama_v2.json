@@ -1,0 +1,17 @@
+{
+	"name": "deserto_xama_v2",
+	"label": "Deserto: Xamã — Veterano",
+	"body": "humanoide",
+	"base": "deserto_xama",
+	"seed": 1282,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 0.96,
+		"belt": true,
+		"cape": 0.62,
+		"tatter": 0.69
+	},
+	"palette": {
+		"accent": "#c7a95d"
+	}
+}

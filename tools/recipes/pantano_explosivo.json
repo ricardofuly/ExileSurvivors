@@ -1,0 +1,31 @@
+{
+	"name": "pantano_explosivo",
+	"label": "Pântano: Explosivo",
+	"body": "humanoide",
+	"base": "",
+	"seed": 113,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "quadrada",
+		"face": "brilho",
+		"ears": 1.4,
+		"tusks": 0.0,
+		"leg_style": "grossas",
+		"hand_style": "luva",
+		"jitter": 0.6,
+		"head_size": 1.4,
+		"torso_w": 0.8,
+		"leg_w": 0.8,
+		"hand_size": 0.8
+	},
+	"palette": {
+		"skin": "#5b6a4d",
+		"hair": "#2f3a2a",
+		"primary": "#3e4a35",
+		"secondary": "#6b5b45",
+		"accent": "#7a6a42",
+		"dark": "#20261d",
+		"bone": "#cfc7a4",
+		"glow": "#c9e86a"
+	}
+}

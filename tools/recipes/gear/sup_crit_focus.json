@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Foco Crítico",
+	"name": "sup_crit_focus",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 4,
+		"motif": "crit_focus"
+	},
+	"ref": {
+		"id": "crit_focus",
+		"type": "support"
+	},
+	"seed": 8127
+}

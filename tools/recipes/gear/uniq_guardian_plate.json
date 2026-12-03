@@ -1,0 +1,26 @@
+{
+	"name": "uniq_guardian_plate",
+	"label": "Couraça do Guardião",
+	"kind": "peitoral",
+	"ref": {
+		"type": "unique",
+		"id": "guardian_plate"
+	},
+	"seed": 61,
+	"params": {
+		"style": "placas",
+		"bulk": 1.2,
+		"pauldrons": 1.5,
+		"skirt": 0.6,
+		"cape": 0.7,
+		"tatter": 0.6,
+		"belt": true
+	},
+	"palette": {
+		"metal": "#8f8b82",
+		"metal_dark": "#56534d",
+		"gold": "#b9a46a",
+		"cloth": "#3f5a78",
+		"leather": "#5a4636"
+	}
+}

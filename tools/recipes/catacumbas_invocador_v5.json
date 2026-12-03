@@ -1,0 +1,21 @@
+{
+	"name": "catacumbas_invocador_v5",
+	"label": "Catacumbas: Invocador — Corrompido",
+	"body": "humanoide",
+	"base": "catacumbas_invocador",
+	"seed": 1225,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "osso",
+		"tatter": 0.98,
+		"jitter": 0.6,
+		"horns": 0.52
+	},
+	"palette": {
+		"skin": "#a99f8c",
+		"primary": "#27212c",
+		"secondary": "#453b4c",
+		"dark": "#161318",
+		"glow": "#ffd9d9"
+	}
+}

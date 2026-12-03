@@ -1,0 +1,17 @@
+{
+	"name": "abismo_chefe_v2",
+	"label": "Abismo: O Sem-Rosto (chefe) — Veterano",
+	"body": "humanoide",
+	"base": "abismo_chefe",
+	"seed": 1402,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.12,
+		"belt": true,
+		"cape": 1.2,
+		"tatter": 0.71
+	},
+	"palette": {
+		"accent": "#574e6c"
+	}
+}

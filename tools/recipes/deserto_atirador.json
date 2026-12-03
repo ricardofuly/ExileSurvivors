@@ -1,0 +1,31 @@
+{
+	"name": "deserto_atirador",
+	"label": "Deserto: Atirador",
+	"body": "humanoide",
+	"base": "",
+	"seed": 127,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "brilho",
+		"headgear": "capuz",
+		"leg_style": "botas",
+		"hand_style": "luva",
+		"jitter": 0.4,
+		"head_size": 1.0,
+		"torso_w": 0.85,
+		"cape": 0.7,
+		"tatter": 0.6,
+		"hand_size": 1.0
+	},
+	"palette": {
+		"skin": "#8a6f55",
+		"hair": "#4a3a2e",
+		"primary": "#a08a68",
+		"secondary": "#6e4a3a",
+		"accent": "#b39a5c",
+		"dark": "#2e2620",
+		"bone": "#d9cdb0",
+		"glow": "#ffb04a"
+	}
+}

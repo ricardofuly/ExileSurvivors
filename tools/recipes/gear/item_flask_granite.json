@@ -1,0 +1,24 @@
+{
+	"kind": "frasco",
+	"label": "Frasco de Granito",
+	"name": "item_flask_granite",
+	"palette": {
+		"glow": "#e8dcc0",
+		"metal": "#8f8a80",
+		"metal_dark": "#55524c",
+		"stone": "#9a8466"
+	},
+	"params": {
+		"cage": true,
+		"cap": "metal",
+		"fill": 0.75,
+		"glow_top": true,
+		"neck": 0.7,
+		"shape": "jarro"
+	},
+	"ref": {
+		"id": "flask_granite",
+		"type": "base"
+	},
+	"seed": 270
+}

@@ -1,0 +1,14 @@
+{
+	"name": "pantano_bruto_v3",
+	"label": "Pântano: Brutamontes — Robusto",
+	"body": "humanoide",
+	"base": "pantano_bruto",
+	"seed": 1103,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.95,
+		"head_size": 0.77,
+		"hand_size": 2.0
+	},
+	"palette": {}
+}

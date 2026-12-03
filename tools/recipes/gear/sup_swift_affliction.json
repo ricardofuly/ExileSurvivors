@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Aflição Rápida",
+	"name": "sup_swift_affliction",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 4,
+		"motif": "swift_affliction"
+	},
+	"ref": {
+		"id": "swift_affliction",
+		"type": "support"
+	},
+	"seed": 4079
+}

@@ -1,0 +1,176 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://fx/shared/fx.gd" id="fx"]
+[ext_resource type="AudioStream" path="res://fx/shield_block/sfx/shield_block_01.wav" id="s1"]
+[ext_resource type="AudioStream" path="res://fx/shield_block/sfx/shield_block_02.wav" id="s2"]
+[ext_resource type="AudioStream" path="res://fx/shield_block/sfx/shield_block_03.wav" id="s3"]
+[ext_resource type="AudioStream" path="res://fx/shield_block/sfx/shield_block_04.wav" id="s4"]
+[ext_resource type="AudioStream" path="res://fx/shield_block/sfx/shield_block_05.wav" id="s5"]
+[ext_resource type="Shader" path="res://fx/shared/flash.gdshader" id="sh_flash"]
+[ext_resource type="Shader" path="res://fx/shared/hex_bit.gdshader" id="sh_hex_bit"]
+[ext_resource type="Shader" path="res://fx/shared/hex_shield.gdshader" id="sh_hex_shield"]
+[ext_resource type="Shader" path="res://fx/shared/ring.gdshader" id="sh_ring"]
+[ext_resource type="Shader" path="res://fx/shared/spark.gdshader" id="sh_spark"]
+
+[sub_resource type="ShaderMaterial" id="mat_shield"]
+render_priority = 0
+shader = ExtResource("sh_hex_shield")
+shader_parameter/soft_distance = null
+shader_parameter/color = null
+shader_parameter/hot = null
+shader_parameter/cells = null
+shader_parameter/crack_count = null
+shader_parameter/fill = null
+
+[sub_resource type="QuadMesh" id="mesh_shield"]
+material = SubResource("mat_shield")
+size = Vector2(2.45, 2.45)
+
+[sub_resource type="ShaderMaterial" id="mat_ring"]
+render_priority = 1
+shader = ExtResource("sh_ring")
+shader_parameter/soft_distance = null
+shader_parameter/color = Color(0.4, 0.75, 1, 1)
+shader_parameter/thickness = 0.07
+shader_parameter/start_radius = 0.2
+
+[sub_resource type="QuadMesh" id="mesh_ring"]
+material = SubResource("mat_ring")
+size = Vector2(2.9, 2.9)
+
+[sub_resource type="ShaderMaterial" id="mat_bits"]
+render_priority = 1
+shader = ExtResource("sh_hex_bit")
+shader_parameter/soft_distance = null
+shader_parameter/color = null
+shader_parameter/edge = null
+shader_parameter/appear_at = null
+
+[sub_resource type="QuadMesh" id="mesh_bits"]
+material = SubResource("mat_bits")
+size = Vector2(0.3, 0.3)
+
+[sub_resource type="ShaderMaterial" id="mat_sparks"]
+render_priority = 2
+shader = ExtResource("sh_spark")
+shader_parameter/soft_distance = null
+shader_parameter/hot = Color(1, 0.97, 0.8, 1)
+shader_parameter/cool = Color(1, 0.5, 0.1, 1)
+shader_parameter/appear_at = null
+
+[sub_resource type="QuadMesh" id="mesh_sparks"]
+material = SubResource("mat_sparks")
+size = Vector2(0.045, 0.5)
+
+[sub_resource type="ShaderMaterial" id="mat_flash"]
+render_priority = 3
+shader = ExtResource("sh_flash")
+shader_parameter/soft_distance = null
+shader_parameter/color = Color(1, 0.9, 0.7, 1)
+shader_parameter/ray_count = 2.0
+shader_parameter/core_size = 0.3
+
+[sub_resource type="QuadMesh" id="mesh_flash"]
+material = SubResource("mat_flash")
+size = Vector2(2.2, 2.2)
+
+[sub_resource type="AudioStreamRandomizer" id="snd"]
+random_pitch = 1.05
+random_volume_offset_db = 1.0
+streams_count = 5
+stream_0/stream = ExtResource("s1")
+stream_1/stream = ExtResource("s2")
+stream_2/stream = ExtResource("s3")
+stream_3/stream = ExtResource("s4")
+stream_4/stream = ExtResource("s5")
+
+[node name="ShieldBlock" type="Node3D"]
+script = ExtResource("fx")
+
+[node name="Shield" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 1
+lifetime = 0.6
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+local_coords = true
+mesh = SubResource("mesh_shield")
+gravity = Vector3(0, 0, 0)
+angle_max = 360.0
+
+[node name="Ring" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 1
+lifetime = 0.3
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_ring")
+gravity = Vector3(0, 0, 0)
+
+[node name="Bits" type="CPUParticles3D" parent="."]
+emitting = false
+amount = 18
+lifetime = 0.85
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+lifetime_randomness = 0.25
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+local_coords = true
+mesh = SubResource("mesh_bits")
+emission_shape = 6
+emission_ring_axis = Vector3(0, 0, 1)
+emission_ring_height = 0.02
+emission_ring_radius = 1.0
+emission_ring_inner_radius = 0.15
+emission_ring_cone_angle = 90.0
+direction = Vector3(0, 0, 1)
+spread = 60.0
+gravity = Vector3(0, -2.5, 0)
+initial_velocity_min = 0.2
+initial_velocity_max = 0.9
+scale_amount_min = 0.6
+scale_amount_max = 1.3
+
+[node name="Sparks" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.05)
+emitting = false
+amount = 24
+lifetime = 0.45
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+local_coords = true
+mesh = SubResource("mesh_sparks")
+particle_flag_align_y = true
+direction = Vector3(0, 0.25, 1)
+spread = 80.0
+gravity = Vector3(0, -7, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 11.0
+damping_min = 4.0
+damping_max = 8.0
+scale_amount_min = 0.6
+scale_amount_max = 1.3
+
+[node name="Flash" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.06)
+emitting = false
+amount = 1
+lifetime = 0.14
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_flash")
+gravity = Vector3(0, 0, 0)
+angle_min = 35.0
+angle_max = 55.0
+
+[node name="Sound" type="AudioStreamPlayer3D" parent="."]
+stream = SubResource("snd")

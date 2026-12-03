@@ -1,0 +1,15 @@
+{
+	"name": "ruinas_bruto_v3",
+	"label": "Ruínas: Brutamontes — Robusto",
+	"body": "humanoide",
+	"base": "ruinas_bruto",
+	"seed": 1023,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.95,
+		"head_size": 0.77,
+		"hand_size": 2.0,
+		"leg_w": 1.62
+	},
+	"palette": {}
+}

@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Veneno",
+	"name": "sup_poison",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 4,
+		"motif": "poison"
+	},
+	"ref": {
+		"id": "poison",
+		"type": "support"
+	},
+	"seed": 5831
+}

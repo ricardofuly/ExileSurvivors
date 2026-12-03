@@ -1,0 +1,15 @@
+{
+	"kind": "orbe",
+	"label": "Orbe Focal",
+	"name": "item_orb",
+	"palette": {
+		"glow": "#e2d4ff",
+		"stone": "#8a6bd6"
+	},
+	"params": {},
+	"ref": {
+		"id": "orb",
+		"type": "base"
+	},
+	"seed": 5591
+}

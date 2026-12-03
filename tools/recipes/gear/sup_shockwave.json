@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Onda de Choque",
+	"name": "sup_shockwave",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 2,
+		"motif": "shockwave"
+	},
+	"ref": {
+		"id": "shockwave",
+		"type": "support"
+	},
+	"seed": 3281
+}

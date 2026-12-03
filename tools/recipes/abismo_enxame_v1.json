@@ -1,0 +1,16 @@
+{
+	"name": "abismo_enxame_v1",
+	"label": "Abismo: Enxame — Tingido",
+	"body": "humanoide",
+	"base": "abismo_enxame",
+	"seed": 1331,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#2f142c",
+		"secondary": "#69213c",
+		"accent": "#5c4867",
+		"skin": "#271c31",
+		"glow": "#f86bff"
+	}
+}

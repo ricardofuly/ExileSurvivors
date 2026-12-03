@@ -1,0 +1,15 @@
+{
+	"name": "deserto_chefe_v3",
+	"label": "Deserto: Vigia das Cinzas (chefe) — Robusto",
+	"body": "humanoide",
+	"base": "deserto_chefe",
+	"seed": 1323,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.95,
+		"head_size": 0.86,
+		"hand_size": 1.88,
+		"leg_w": 1.38
+	},
+	"palette": {}
+}

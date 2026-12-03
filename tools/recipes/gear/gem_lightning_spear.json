@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Lança Relampejante",
+	"name": "gem_lightning_spear",
+	"palette": {
+		"glow": "#fff07a",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 5,
+		"height": 0.96,
+		"motif": "lightning_spear"
+	},
+	"ref": {
+		"id": "lightning_spear",
+		"type": "gem"
+	},
+	"seed": 5168
+}

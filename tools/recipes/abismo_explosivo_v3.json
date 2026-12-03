@@ -1,0 +1,15 @@
+{
+	"name": "abismo_explosivo_v3",
+	"label": "Abismo: Explosivo — Robusto",
+	"body": "humanoide",
+	"base": "abismo_explosivo",
+	"seed": 1373,
+	"clip": "run_a",
+	"params": {
+		"torso_w": 0.62,
+		"head_size": 1.68,
+		"hand_size": 0.68,
+		"leg_w": 0.64
+	},
+	"palette": {}
+}

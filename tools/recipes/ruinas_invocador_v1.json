@@ -1,0 +1,16 @@
+{
+	"name": "ruinas_invocador_v1",
+	"label": "Ruínas: Invocador — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_invocador",
+	"seed": 1061,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#4a3961",
+		"secondary": "#72628a",
+		"accent": "#8c8fa5",
+		"skin": "#51565e",
+		"glow": "#c0a8ff"
+	}
+}

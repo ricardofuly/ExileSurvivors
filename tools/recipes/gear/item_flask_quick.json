@@ -1,0 +1,23 @@
+{
+	"kind": "frasco",
+	"label": "Frasco de Mercúrio",
+	"name": "item_flask_quick",
+	"palette": {
+		"glow": "#f2fbff",
+		"metal": "#c9cfd3",
+		"stone": "#7f8fa0"
+	},
+	"params": {
+		"cap": "metal",
+		"collar": "metal",
+		"fill": 0.85,
+		"glow_top": true,
+		"neck": 0.7,
+		"shape": "ampola"
+	},
+	"ref": {
+		"id": "flask_quick",
+		"type": "base"
+	},
+	"seed": 2839
+}

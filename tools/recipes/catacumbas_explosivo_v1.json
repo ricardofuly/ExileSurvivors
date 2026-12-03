@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_explosivo_v1",
+	"label": "Catacumbas: Explosivo — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_explosivo",
+	"seed": 1211,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#191827",
+		"secondary": "#413d56",
+		"accent": "#7a5749",
+		"skin": "#a49b7d",
+		"glow": "#e7e7e7"
+	}
+}

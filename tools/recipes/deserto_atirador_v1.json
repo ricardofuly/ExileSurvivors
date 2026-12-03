@@ -1,0 +1,16 @@
+{
+	"name": "deserto_atirador_v1",
+	"label": "Deserto: Atirador — Tingido",
+	"body": "humanoide",
+	"base": "deserto_atirador",
+	"seed": 1271,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#87984e",
+		"secondary": "#6f6b2d",
+		"accent": "#c0c254",
+		"skin": "#9c8055",
+		"glow": "#baff4a"
+	}
+}

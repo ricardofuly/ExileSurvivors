@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Lâmina Bumerangue",
+	"name": "gem_boomerang",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 6,
+		"height": 1.03,
+		"motif": "boomerang"
+	},
+	"ref": {
+		"id": "boomerang",
+		"type": "gem"
+	},
+	"seed": 7809
+}

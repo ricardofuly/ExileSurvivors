@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Mais Totens",
+	"name": "sup_more_totems",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 2,
+		"motif": "more_totems"
+	},
+	"ref": {
+		"id": "more_totems",
+		"type": "support"
+	},
+	"seed": 1037
+}

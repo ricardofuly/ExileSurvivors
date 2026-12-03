@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Bifurcação",
+	"name": "sup_fork",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 1,
+		"motif": "fork"
+	},
+	"ref": {
+		"id": "fork",
+		"type": "support"
+	},
+	"seed": 2912
+}

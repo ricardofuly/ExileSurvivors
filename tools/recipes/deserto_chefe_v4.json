@@ -1,0 +1,14 @@
+{
+	"name": "deserto_chefe_v4",
+	"label": "Deserto: Vigia das Cinzas (chefe) — Outro rosto",
+	"body": "humanoide",
+	"base": "deserto_chefe",
+	"seed": 1324,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "elmo",
+		"horn_style": "carneiro"
+	},
+	"palette": {}
+}

@@ -1,0 +1,14 @@
+{
+	"name": "abismo_bruto_v3",
+	"label": "Abismo: Brutamontes — Robusto",
+	"body": "humanoide",
+	"base": "abismo_bruto",
+	"seed": 1343,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.95,
+		"head_size": 0.77,
+		"hand_size": 2.0
+	},
+	"palette": {}
+}

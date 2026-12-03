@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Ricochete",
+	"name": "sup_ricochet",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 2,
+		"motif": "ricochet"
+	},
+	"ref": {
+		"id": "ricochet",
+		"type": "support"
+	},
+	"seed": 7209
+}

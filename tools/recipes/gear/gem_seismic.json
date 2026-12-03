@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Golpe Sísmico",
+	"name": "gem_seismic",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "octaedro",
+		"facets": 5,
+		"height": 0.96,
+		"motif": "seismic"
+	},
+	"ref": {
+		"id": "seismic",
+		"type": "gem"
+	},
+	"seed": 5012
+}

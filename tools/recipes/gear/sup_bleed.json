@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Sangramento",
+	"name": "sup_bleed",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 2,
+		"motif": "bleed"
+	},
+	"ref": {
+		"id": "bleed",
+		"type": "support"
+	},
+	"seed": 5741
+}

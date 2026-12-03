@@ -1,0 +1,17 @@
+{
+	"name": "deserto_chefe_v2",
+	"label": "Deserto: Vigia das Cinzas (chefe) — Veterano",
+	"body": "humanoide",
+	"base": "deserto_chefe",
+	"seed": 1322,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.3,
+		"belt": true,
+		"cape": 1.25,
+		"tatter": 0.76
+	},
+	"palette": {
+		"accent": "#dcb758"
+	}
+}

@@ -1,0 +1,34 @@
+{
+	"name": "abismo_bruto",
+	"label": "Abismo: Brutamontes",
+	"body": "humanoide",
+	"base": "",
+	"seed": 134,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "brilho",
+		"horns": 1.0,
+		"horn_style": "frente",
+		"leg_style": "grossas",
+		"leg_w": 1.0,
+		"hand_style": "garra",
+		"jitter": 0.5,
+		"head_size": 0.9,
+		"torso_w": 1.5,
+		"hand_size": 1.6,
+		"pauldrons": 1.0,
+		"belt": true,
+		"tusks": 0.8
+	},
+	"palette": {
+		"skin": "#3a2f4a",
+		"hair": "#1f1a28",
+		"primary": "#2a2238",
+		"secondary": "#5a2f5e",
+		"accent": "#4a4458",
+		"dark": "#18141f",
+		"bone": "#cfc3d6",
+		"glow": "#c86bff"
+	}
+}

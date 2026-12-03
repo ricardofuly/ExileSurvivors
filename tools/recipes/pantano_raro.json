@@ -1,0 +1,35 @@
+{
+	"name": "pantano_raro",
+	"label": "Pântano: Raro",
+	"body": "humanoide",
+	"base": "",
+	"seed": 115,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "quadrada",
+		"face": "olhos",
+		"ears": 0.9,
+		"tusks": 1.1,
+		"leg_style": "grossas",
+		"hand_style": "luva",
+		"jitter": 0.6,
+		"torso_w": 1.25,
+		"torso_style": "armadura",
+		"pauldrons": 1.2,
+		"cape": 0.8,
+		"tatter": 0.5,
+		"hand_size": 1.3,
+		"belt": true,
+		"headgear": "elmo"
+	},
+	"palette": {
+		"skin": "#5b6a4d",
+		"hair": "#2f3a2a",
+		"primary": "#3e4a35",
+		"secondary": "#6b5b45",
+		"accent": "#7a6a42",
+		"dark": "#20261d",
+		"bone": "#cfc7a4",
+		"glow": "#c9e86a"
+	}
+}

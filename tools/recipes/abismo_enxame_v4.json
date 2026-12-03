@@ -1,0 +1,14 @@
+{
+	"name": "abismo_enxame_v4",
+	"label": "Abismo: Enxame — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_enxame",
+	"seed": 1334,
+	"clip": "run_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "capuz",
+		"horn_style": "curvos"
+	},
+	"palette": {}
+}

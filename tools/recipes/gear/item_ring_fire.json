@@ -1,0 +1,16 @@
+{
+	"kind": "anel",
+	"label": "Anel de Rubi",
+	"name": "item_ring_fire",
+	"palette": {
+		"stone": "#e0552f"
+	},
+	"params": {
+		"stone_shape": "redondo"
+	},
+	"ref": {
+		"id": "ring_fire",
+		"type": "base"
+	},
+	"seed": 5720
+}

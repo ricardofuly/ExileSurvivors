@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Conversão Elemental",
+	"name": "sup_conversion",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 2,
+		"motif": "conversion"
+	},
+	"ref": {
+		"id": "conversion",
+		"type": "support"
+	},
+	"seed": 6353
+}

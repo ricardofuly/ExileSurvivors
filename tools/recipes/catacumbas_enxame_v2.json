@@ -1,0 +1,17 @@
+{
+	"name": "catacumbas_enxame_v2",
+	"label": "Catacumbas: Enxame — Veterano",
+	"body": "humanoide",
+	"base": "catacumbas_enxame",
+	"seed": 1172,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 0.88,
+		"belt": true,
+		"cape": 0.76,
+		"tatter": 0.77
+	},
+	"palette": {
+		"accent": "#7f684f"
+	}
+}

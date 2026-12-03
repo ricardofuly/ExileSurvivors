@@ -1,0 +1,14 @@
+{
+	"name": "abismo_raro_v4",
+	"label": "Abismo: Raro — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_raro",
+	"seed": 1394,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "coroa",
+		"horn_style": "curvos"
+	},
+	"palette": {}
+}

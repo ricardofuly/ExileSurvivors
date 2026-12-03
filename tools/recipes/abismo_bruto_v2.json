@@ -1,0 +1,17 @@
+{
+	"name": "abismo_bruto_v2",
+	"label": "Abismo: Brutamontes — Veterano",
+	"body": "humanoide",
+	"base": "abismo_bruto",
+	"seed": 1342,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.18,
+		"belt": true,
+		"cape": 0.55,
+		"tatter": 0.73
+	},
+	"palette": {
+		"accent": "#574e6c"
+	}
+}

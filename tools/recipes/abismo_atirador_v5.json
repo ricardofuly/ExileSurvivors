@@ -1,0 +1,22 @@
+{
+	"name": "abismo_atirador_v5",
+	"label": "Abismo: Atirador — Corrompido",
+	"body": "humanoide",
+	"base": "abismo_atirador",
+	"seed": 1355,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.81,
+		"jitter": 0.75,
+		"face": "brilho",
+		"horns": 0.64
+	},
+	"palette": {
+		"skin": "#281f36",
+		"primary": "#1a1424",
+		"secondary": "#46214a",
+		"dark": "#08060b",
+		"glow": "#cc45ff"
+	}
+}

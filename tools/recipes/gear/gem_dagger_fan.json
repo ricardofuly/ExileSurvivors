@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Leque de Adagas",
+	"name": "gem_dagger_fan",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 8,
+		"height": 0.89,
+		"motif": "dagger_fan"
+	},
+	"ref": {
+		"id": "dagger_fan",
+		"type": "gem"
+	},
+	"seed": 7183
+}

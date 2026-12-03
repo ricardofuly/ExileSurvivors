@@ -1,0 +1,13 @@
+{
+	"name": "ruinas_enxame_v4",
+	"label": "Ruínas: Enxame — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_enxame",
+	"seed": 1014,
+	"clip": "run_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

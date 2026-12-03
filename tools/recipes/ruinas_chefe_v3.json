@@ -1,0 +1,15 @@
+{
+	"name": "ruinas_chefe_v3",
+	"label": "Ruínas: Guardião das Ruínas (chefe) — Robusto",
+	"body": "humanoide",
+	"base": "ruinas_chefe",
+	"seed": 1083,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 2.15,
+		"head_size": 0.82,
+		"hand_size": 2.12,
+		"leg_w": 1.44
+	},
+	"palette": {}
+}

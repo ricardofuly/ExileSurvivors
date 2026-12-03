@@ -1,0 +1,11 @@
+{
+	"name": "fera_estouro",
+	"label": "Fera do Estouro (quadrúpede)",
+	"body": "quadrupede",
+	"base": "",
+	"seed": 5,
+	"clip": "run_a",
+	"params": {"q_len": 1.0, "q_bulk": 1.1, "q_legs": 0.95, "q_head": 1.1, "q_snout": 1.0, "face": "brilho", "horns": 1.1, "horn_style": "frente",
+		"ears": 0.7, "tusks": 0.9, "q_tail": 0.9, "q_spikes": 0.8, "q_mane": 0.9, "jitter": 0.4},
+	"palette": {"skin": "#6a5644", "hair": "#3a2f2a", "primary": "#6a5644", "secondary": "#93826a", "accent": "#8e7a4e", "dark": "#2a2422", "bone": "#d2c6a8", "glow": "#ffd24a"}
+}

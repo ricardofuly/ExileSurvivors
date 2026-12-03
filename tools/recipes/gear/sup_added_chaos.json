@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Caos Adicionado",
+	"name": "sup_added_chaos",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 4,
+		"motif": "added_chaos"
+	},
+	"ref": {
+		"id": "added_chaos",
+		"type": "support"
+	},
+	"seed": 3219
+}

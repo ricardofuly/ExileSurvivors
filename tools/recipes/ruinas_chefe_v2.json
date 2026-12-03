@@ -1,0 +1,17 @@
+{
+	"name": "ruinas_chefe_v2",
+	"label": "Ruínas: Guardião das Ruínas (chefe) — Veterano",
+	"body": "humanoide",
+	"base": "ruinas_chefe",
+	"seed": 1082,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.6,
+		"belt": true,
+		"cape": 1.1,
+		"tatter": 0.73
+	},
+	"palette": {
+		"accent": "#adb7c1"
+	}
+}

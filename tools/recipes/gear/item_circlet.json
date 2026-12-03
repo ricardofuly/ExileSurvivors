@@ -1,0 +1,16 @@
+{
+	"kind": "elmo",
+	"label": "Tiara",
+	"name": "item_circlet",
+	"palette": {
+		"stone": "#6fb6ff"
+	},
+	"params": {
+		"style": "tiara"
+	},
+	"ref": {
+		"id": "circlet",
+		"type": "base"
+	},
+	"seed": 381
+}

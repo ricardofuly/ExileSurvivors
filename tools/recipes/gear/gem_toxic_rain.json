@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Chuva Tóxica",
+	"name": "gem_toxic_rain",
+	"palette": {
+		"glow": "#d07bff",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 8,
+		"height": 1.03,
+		"motif": "toxic_rain"
+	},
+	"ref": {
+		"id": "toxic_rain",
+		"type": "gem"
+	},
+	"seed": 543
+}

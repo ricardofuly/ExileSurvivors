@@ -1,0 +1,14 @@
+{
+	"name": "pantano_explosivo_v3",
+	"label": "Pântano: Explosivo — Robusto",
+	"body": "humanoide",
+	"base": "pantano_explosivo",
+	"seed": 1133,
+	"clip": "run_a",
+	"params": {
+		"torso_w": 0.62,
+		"head_size": 1.68,
+		"hand_size": 0.68
+	},
+	"palette": {}
+}

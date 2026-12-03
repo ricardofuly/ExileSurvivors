@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Chamado Ancestral",
+	"name": "sup_ancestral",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 3,
+		"motif": "ancestral"
+	},
+	"ref": {
+		"id": "ancestral",
+		"type": "support"
+	},
+	"seed": 6390
+}

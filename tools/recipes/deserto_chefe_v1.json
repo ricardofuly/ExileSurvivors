@@ -1,0 +1,16 @@
+{
+	"name": "deserto_chefe_v1",
+	"label": "Deserto: Vigia das Cinzas (chefe) — Tingido",
+	"body": "humanoide",
+	"base": "deserto_chefe",
+	"seed": 1321,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#888a40",
+		"secondary": "#865b1b",
+		"accent": "#d7cd50",
+		"skin": "#705c3c",
+		"glow": "#ff7c4a"
+	}
+}

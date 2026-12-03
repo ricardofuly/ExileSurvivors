@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Duração Prolongada",
+	"name": "sup_duration_long",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 2,
+		"motif": "duration_long"
+	},
+	"ref": {
+		"id": "duration_long",
+		"type": "support"
+	},
+	"seed": 6049
+}

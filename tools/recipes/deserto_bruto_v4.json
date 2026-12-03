@@ -1,0 +1,13 @@
+{
+	"name": "deserto_bruto_v4",
+	"label": "Deserto: Brutamontes — Outro rosto",
+	"body": "humanoide",
+	"base": "deserto_bruto",
+	"seed": 1264,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

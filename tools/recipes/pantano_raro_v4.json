@@ -1,0 +1,13 @@
+{
+	"name": "pantano_raro_v4",
+	"label": "Pântano: Raro — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_raro",
+	"seed": 1154,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "coroa"
+	},
+	"palette": {}
+}

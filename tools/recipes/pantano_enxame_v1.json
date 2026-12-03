@@ -1,0 +1,16 @@
+{
+	"name": "pantano_enxame_v1",
+	"label": "Pântano: Enxame — Tingido",
+	"body": "humanoide",
+	"base": "pantano_enxame",
+	"seed": 1091,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#284829",
+		"secondary": "#595b29",
+		"accent": "#89853f",
+		"skin": "#3d5032",
+		"glow": "#a8e86a"
+	}
+}

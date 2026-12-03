@@ -1,0 +1,18 @@
+{
+	"name": "pantano_invocador_v1",
+	"label": "Pântano: Invocador — Tingido",
+	"body": "humanoide",
+	"base": "pantano_invocador",
+	"seed": 1141,
+	"clip": "walk_a",
+	"params": {
+		"hair": "longo"
+	},
+	"palette": {
+		"primary": "#454123",
+		"secondary": "#74383e",
+		"accent": "#895b3f",
+		"skin": "#607c51",
+		"glow": "#e8bb6a"
+	}
+}

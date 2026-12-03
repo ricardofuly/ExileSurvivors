@@ -1,0 +1,33 @@
+{
+	"name": "lacaio_espectro",
+	"label": "Lacaio: Espectro",
+	"seed": 303,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "redonda",
+		"head_size": 1.1,
+		"face": "brilho",
+		"headgear": "capuz",
+		"torso_w": 0.9,
+		"skirt": 1.8,
+		"tatter": 1.0,
+		"cape": 0.9,
+		"leg_style": "finas",
+		"leg_w": 0.6,
+		"hand_style": "garra",
+		"hand_size": 1.2,
+		"jitter": 0.5
+	},
+	"palette": {
+		"skin": "#9fc6d6",
+		"hair": "#6f8fa8",
+		"primary": "#6f8fa8",
+		"secondary": "#c8e6f0",
+		"accent": "#bfe2ee",
+		"dark": "#2b3a46",
+		"bone": "#e6f6fb",
+		"glow": "#bff4ff"
+	},
+	"body": "humanoide",
+	"base": ""
+}

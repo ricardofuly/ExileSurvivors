@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Martelos do Céu",
+	"name": "gem_hammers",
+	"palette": {
+		"glow": "#fff07a",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "octaedro",
+		"facets": 7,
+		"height": 0.82,
+		"motif": "hammers"
+	},
+	"ref": {
+		"id": "hammers",
+		"type": "gem"
+	},
+	"seed": 8730
+}

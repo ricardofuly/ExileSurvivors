@@ -1,0 +1,34 @@
+{
+	"name": "pantano_xama",
+	"label": "Pântano: Xamã",
+	"body": "humanoide",
+	"base": "",
+	"seed": 112,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "quadrada",
+		"face": "mascara",
+		"ears": 0.9,
+		"tusks": 0.7,
+		"leg_style": "grossas",
+		"hand_style": "luva",
+		"jitter": 0.6,
+		"head_size": 1.05,
+		"skirt": 1.1,
+		"tatter": 0.5,
+		"belt": true,
+		"hand_size": 1.1,
+		"horns": 0.9,
+		"horn_style": "carneiro"
+	},
+	"palette": {
+		"skin": "#5b6a4d",
+		"hair": "#2f3a2a",
+		"primary": "#3e4a35",
+		"secondary": "#6b5b45",
+		"accent": "#7a6a42",
+		"dark": "#20261d",
+		"bone": "#cfc7a4",
+		"glow": "#c9e86a"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"kind": "varinha",
+	"label": "Foco",
+	"name": "item_focus",
+	"palette": {
+		"glow": "#cfeaff",
+		"stone": "#6fb6ff",
+		"wood": "#5b4636"
+	},
+	"params": {},
+	"ref": {
+		"id": "focus",
+		"type": "base"
+	},
+	"seed": 8723
+}

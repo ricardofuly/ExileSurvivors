@@ -1,0 +1,17 @@
+{
+	"name": "abismo_enxame_v2",
+	"label": "Abismo: Enxame — Veterano",
+	"body": "humanoide",
+	"base": "abismo_enxame",
+	"seed": 1332,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 1.1,
+		"belt": true,
+		"cape": 0.75,
+		"tatter": 0.85
+	},
+	"palette": {
+		"accent": "#574e6c"
+	}
+}

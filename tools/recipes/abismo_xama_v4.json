@@ -1,0 +1,14 @@
+{
+	"name": "abismo_xama_v4",
+	"label": "Abismo: Xamã — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_xama",
+	"seed": 1364,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "capuz",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

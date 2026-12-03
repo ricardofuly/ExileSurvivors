@@ -1,0 +1,17 @@
+{
+	"name": "ruinas_explosivo_v2",
+	"label": "Ruínas: Explosivo — Veterano",
+	"body": "humanoide",
+	"base": "ruinas_explosivo",
+	"seed": 1052,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 0.96,
+		"belt": true,
+		"cape": 0.65,
+		"tatter": 0.82
+	},
+	"palette": {
+		"accent": "#959faa"
+	}
+}

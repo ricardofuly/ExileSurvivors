@@ -1,0 +1,23 @@
+{
+	"kind": "frasco",
+	"label": "Frasco de Fúria",
+	"name": "item_flask_fury",
+	"palette": {
+		"glow": "#ffc06a",
+		"gold": "#c99a4a",
+		"stone": "#e0642a"
+	},
+	"params": {
+		"cap": "cera",
+		"collar": "ouro",
+		"fill": 0.75,
+		"glow_top": true,
+		"neck": 1.3,
+		"shape": "conico"
+	},
+	"ref": {
+		"id": "flask_fury",
+		"type": "base"
+	},
+	"seed": 9764
+}

@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Golem",
+	"name": "gem_golem",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "bruta",
+		"facets": 8,
+		"height": 1.17,
+		"motif": "golem"
+	},
+	"ref": {
+		"id": "golem",
+		"type": "gem"
+	},
+	"seed": 7151
+}

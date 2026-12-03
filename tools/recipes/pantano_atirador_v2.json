@@ -1,0 +1,17 @@
+{
+	"name": "pantano_atirador_v2",
+	"label": "Pântano: Atirador — Veterano",
+	"body": "humanoide",
+	"base": "pantano_atirador",
+	"seed": 1112,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 0.84,
+		"belt": true,
+		"cape": 0.54,
+		"tatter": 0.81
+	},
+	"palette": {
+		"accent": "#8e7a46"
+	}
+}

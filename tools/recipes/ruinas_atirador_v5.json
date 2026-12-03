@@ -1,0 +1,22 @@
+{
+	"name": "ruinas_atirador_v5",
+	"label": "Ruínas: Atirador — Corrompido",
+	"body": "humanoide",
+	"base": "ruinas_atirador",
+	"seed": 1035,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.94,
+		"jitter": 0.65,
+		"face": "brilho",
+		"horns": 0.77
+	},
+	"palette": {
+		"skin": "#565d64",
+		"primary": "#363b48",
+		"secondary": "#646974",
+		"dark": "#141519",
+		"glow": "#8291ff"
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"name": "ruinas_raro_v2",
+	"label": "Ruínas: Raro — Veterano",
+	"body": "humanoide",
+	"base": "ruinas_raro",
+	"seed": 1072,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.2,
+		"belt": true,
+		"cape": 0.8,
+		"tatter": 0.74
+	},
+	"palette": {
+		"accent": "#959faa"
+	}
+}

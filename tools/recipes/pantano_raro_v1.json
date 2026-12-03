@@ -1,0 +1,16 @@
+{
+	"name": "pantano_raro_v1",
+	"label": "Pântano: Raro — Tingido",
+	"body": "humanoide",
+	"base": "pantano_raro",
+	"seed": 1151,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#56542e",
+		"secondary": "#693435",
+		"accent": "#895e3f",
+		"skin": "#607c50",
+		"glow": "#d3e86a"
+	}
+}

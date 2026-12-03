@@ -1,0 +1,14 @@
+{
+	"kind": "botas",
+	"label": "Botas de Couro",
+	"name": "item_leather_boots",
+	"palette": {},
+	"params": {
+		"style": "couro"
+	},
+	"ref": {
+		"id": "leather_boots",
+		"type": "base"
+	},
+	"seed": 7667
+}

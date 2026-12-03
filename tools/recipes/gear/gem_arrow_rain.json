@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Chuva de Flechas",
+	"name": "gem_arrow_rain",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 8,
+		"height": 0.89,
+		"motif": "arrow_rain"
+	},
+	"ref": {
+		"id": "arrow_rain",
+		"type": "gem"
+	},
+	"seed": 9931
+}

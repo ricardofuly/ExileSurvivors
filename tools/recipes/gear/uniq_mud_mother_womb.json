@@ -1,0 +1,20 @@
+{
+	"name": "uniq_mud_mother_womb",
+	"label": "Ventre da Mãe do Lodo",
+	"kind": "amuleto",
+	"ref": {
+		"type": "unique",
+		"id": "mud_mother_womb"
+	},
+	"seed": 62,
+	"params": {
+		"stone_shape": "gota",
+		"size": 1.3,
+		"chain": true
+	},
+	"palette": {
+		"stone": "#5d8a2e",
+		"gold": "#6f6040",
+		"glow": "#c9e86a"
+	}
+}

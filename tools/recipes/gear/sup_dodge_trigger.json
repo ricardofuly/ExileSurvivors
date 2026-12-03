@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Gatilho na Esquiva",
+	"name": "sup_dodge_trigger",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 3,
+		"motif": "dodge_trigger"
+	},
+	"ref": {
+		"id": "dodge_trigger",
+		"type": "support"
+	},
+	"seed": 3886
+}

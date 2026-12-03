@@ -1,0 +1,20 @@
+{
+	"kind": "peitoral",
+	"label": "Manto",
+	"name": "item_robe",
+	"palette": {
+		"cloth": "#3d3a6a",
+		"gold": "#b39a5c"
+	},
+	"params": {
+		"belt": true,
+		"skirt": 1.4,
+		"style": "manto",
+		"tatter": 0.3
+	},
+	"ref": {
+		"id": "robe",
+		"type": "base"
+	},
+	"seed": 4783
+}

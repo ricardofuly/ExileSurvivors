@@ -1,0 +1,35 @@
+{
+	"name": "abismo_chefe",
+	"label": "Abismo: O Sem-Rosto (chefe)",
+	"body": "humanoide",
+	"base": "",
+	"seed": 140,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"head_size": 1.25,
+		"face": "nenhum",
+		"horns": 1.55,
+		"horn_style": "curvos",
+		"torso_w": 1.35,
+		"skirt": 1.5,
+		"tatter": 1.0,
+		"cape": 1.2,
+		"leg_style": "finas",
+		"leg_w": 1.5,
+		"hand_style": "garra",
+		"hand_size": 1.9,
+		"pauldrons": 1.1,
+		"jitter": 0.6
+	},
+	"palette": {
+		"skin": "#15121c",
+		"hair": "#1f1a28",
+		"primary": "#2a2238",
+		"secondary": "#6a2f7a",
+		"accent": "#4a4458",
+		"dark": "#18141f",
+		"bone": "#cfc3d6",
+		"glow": "#c86bff"
+	}
+}

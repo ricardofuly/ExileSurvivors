@@ -1,0 +1,14 @@
+{
+	"name": "ruinas_xama_v4",
+	"label": "Ruínas: Xamã — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_xama",
+	"seed": 1044,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "elmo",
+		"horn_style": "carneiro"
+	},
+	"palette": {}
+}

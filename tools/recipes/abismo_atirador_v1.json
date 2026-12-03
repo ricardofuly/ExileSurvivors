@@ -1,0 +1,16 @@
+{
+	"name": "abismo_atirador_v1",
+	"label": "Abismo: Atirador — Tingido",
+	"body": "humanoide",
+	"base": "abismo_atirador",
+	"seed": 1351,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#351d3c",
+		"secondary": "#682050",
+		"accent": "#584867",
+		"skin": "#271c31",
+		"glow": "#6b7aff"
+	}
+}

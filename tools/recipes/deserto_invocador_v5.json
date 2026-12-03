@@ -1,0 +1,21 @@
+{
+	"name": "deserto_invocador_v5",
+	"label": "Deserto: Invocador — Corrompido",
+	"body": "humanoide",
+	"base": "deserto_invocador",
+	"seed": 1305,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.94,
+		"jitter": 0.65,
+		"horns": 0.64
+	},
+	"palette": {
+		"skin": "#765c43",
+		"primary": "#8c7654",
+		"secondary": "#5a392b",
+		"dark": "#1a1411",
+		"glow": "#ffe724"
+	}
+}

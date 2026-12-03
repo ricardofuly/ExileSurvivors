@@ -1,0 +1,5 @@
+footage/
+*/assets/footage/
+*/renders/
+*/.hyperframes/
+node_modules/

@@ -1,0 +1,15 @@
+{
+	"name": "pantano_xama_v3",
+	"label": "Pântano: Xamã — Robusto",
+	"body": "humanoide",
+	"base": "pantano_xama",
+	"seed": 1123,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.3,
+		"head_size": 0.9,
+		"hand_size": 1.38,
+		"pauldrons": 0.7
+	},
+	"palette": {}
+}

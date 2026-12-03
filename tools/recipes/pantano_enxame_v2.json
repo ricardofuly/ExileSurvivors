@@ -1,0 +1,17 @@
+{
+	"name": "pantano_enxame_v2",
+	"label": "Pântano: Enxame — Veterano",
+	"body": "humanoide",
+	"base": "pantano_enxame",
+	"seed": 1092,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 1.04,
+		"belt": true,
+		"cape": 0.54,
+		"tatter": 0.86
+	},
+	"palette": {
+		"accent": "#8e7a46"
+	}
+}

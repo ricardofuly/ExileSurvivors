@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Sanguessuga",
+	"name": "sup_leech",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 3,
+		"motif": "leech"
+	},
+	"ref": {
+		"id": "leech",
+		"type": "support"
+	},
+	"seed": 4758
+}

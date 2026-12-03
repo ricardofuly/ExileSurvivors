@@ -1,0 +1,20 @@
+{
+	"name": "catacumbas_enxame_v5",
+	"label": "Catacumbas: Enxame — Corrompido",
+	"body": "humanoide",
+	"base": "catacumbas_enxame",
+	"seed": 1175,
+	"clip": "run_a",
+	"params": {
+		"hand_style": "osso",
+		"tatter": 0.83,
+		"jitter": 0.6
+	},
+	"palette": {
+		"skin": "#a99f8c",
+		"primary": "#27212c",
+		"secondary": "#453b4c",
+		"dark": "#161318",
+		"glow": "#ffd9eb"
+	}
+}

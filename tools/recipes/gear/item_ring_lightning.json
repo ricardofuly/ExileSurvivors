@@ -1,0 +1,16 @@
+{
+	"kind": "anel",
+	"label": "Anel de Topázio",
+	"name": "item_ring_lightning",
+	"palette": {
+		"stone": "#e8c53a"
+	},
+	"params": {
+		"stone_shape": "redondo"
+	},
+	"ref": {
+		"id": "ring_lightning",
+		"type": "base"
+	},
+	"seed": 1211
+}

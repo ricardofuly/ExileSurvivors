@@ -1,0 +1,21 @@
+{
+	"name": "abismo_chefe_v5",
+	"label": "Abismo: O Sem-Rosto (chefe) — Corrompido",
+	"body": "humanoide",
+	"base": "abismo_chefe",
+	"seed": 1405,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.76,
+		"jitter": 0.85,
+		"face": "brilho"
+	},
+	"palette": {
+		"skin": "#050508",
+		"primary": "#1a1424",
+		"secondary": "#572266",
+		"dark": "#08060b",
+		"glow": "#ff45ff"
+	}
+}

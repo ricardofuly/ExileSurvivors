@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Terremoto",
+	"name": "gem_quake",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "octaedro",
+		"facets": 5,
+		"height": 0.96,
+		"motif": "quake"
+	},
+	"ref": {
+		"id": "quake",
+		"type": "gem"
+	},
+	"seed": 2864
+}

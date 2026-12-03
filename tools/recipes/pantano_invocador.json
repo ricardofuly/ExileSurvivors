@@ -1,0 +1,34 @@
+{
+	"name": "pantano_invocador",
+	"label": "Pântano: Invocador",
+	"body": "humanoide",
+	"base": "",
+	"seed": 114,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "quadrada",
+		"face": "olhos",
+		"ears": 1.2,
+		"tusks": 0.7,
+		"leg_style": "grossas",
+		"hand_style": "luva",
+		"jitter": 0.6,
+		"head_size": 1.0,
+		"skirt": 1.5,
+		"cape": 0.9,
+		"tatter": 0.8,
+		"hand_size": 1.2,
+		"headgear": "coroa",
+		"hair": "longo"
+	},
+	"palette": {
+		"skin": "#5b6a4d",
+		"hair": "#2f3a2a",
+		"primary": "#3e4a35",
+		"secondary": "#6b5b45",
+		"accent": "#7a6a42",
+		"dark": "#20261d",
+		"bone": "#cfc7a4",
+		"glow": "#c9e86a"
+	}
+}

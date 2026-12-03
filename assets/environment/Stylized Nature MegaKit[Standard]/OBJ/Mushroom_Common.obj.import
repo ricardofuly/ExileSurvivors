@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dy106fdirld4n"
+path="res://.godot/imported/Mushroom_Common.obj-a204aea7e8ce137f0d01afe641202771.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Mushroom_Common.obj-a204aea7e8ce137f0d01afe641202771.mesh"]
+
+source_file="res://assets/environment/Stylized Nature MegaKit[Standard]/OBJ/Mushroom_Common.obj"
+dest_files=["res://.godot/imported/Mushroom_Common.obj-a204aea7e8ce137f0d01afe641202771.mesh", "res://.godot/imported/Mushroom_Common.obj-a204aea7e8ce137f0d01afe641202771.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

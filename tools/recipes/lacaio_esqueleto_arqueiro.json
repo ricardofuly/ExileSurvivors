@@ -1,0 +1,31 @@
+{
+	"name": "lacaio_esqueleto_arqueiro",
+	"label": "Lacaio: Esqueleto Arqueiro",
+	"seed": 301,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "caveira",
+		"face": "caveira",
+		"torso_style": "costelas",
+		"leg_style": "finas",
+		"hand_style": "osso",
+		"head_size": 1.0,
+		"headgear": "capuz",
+		"cape": 0.55,
+		"tatter": 0.7,
+		"belt": true,
+		"jitter": 0.3
+	},
+	"palette": {
+		"skin": "#d6cfbd",
+		"hair": "#2b3346",
+		"primary": "#2f3d5a",
+		"secondary": "#5a6e8f",
+		"accent": "#8fa4b8",
+		"dark": "#1f2633",
+		"bone": "#e8e2d0",
+		"glow": "#6fd0ff"
+	},
+	"body": "humanoide",
+	"base": ""
+}

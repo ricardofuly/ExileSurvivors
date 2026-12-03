@@ -1,0 +1,17 @@
+{
+	"name": "deserto_enxame_v2",
+	"label": "Deserto: Enxame — Veterano",
+	"body": "humanoide",
+	"base": "deserto_enxame",
+	"seed": 1252,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 1.11,
+		"belt": true,
+		"cape": 0.71,
+		"tatter": 0.78
+	},
+	"palette": {
+		"accent": "#c7a95d"
+	}
+}

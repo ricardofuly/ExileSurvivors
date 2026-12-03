@@ -1,0 +1,11 @@
+{
+	"name": "maga",
+	"label": "Maga (heroína da Arcanista)",
+	"body": "humanoide",
+	"base": "",
+	"seed": 7,
+	"clip": "run_a",
+	"params": {"head_size": 1.05, "hair": "longo", "headgear": "chapeu", "face": "olhos", "torso_w": 0.95, "skirt": 1.25, "tatter": 0.0,
+		"belt": true, "cape": 0.45, "leg_style": "botas", "leg_w": 0.85, "hand_size": 1.0, "jitter": 0.25},
+	"palette": {"skin": "#cdb193", "hair": "#a9a39a", "primary": "#3d3a55", "secondary": "#8d8798", "accent": "#b39a5c", "dark": "#2c2a33", "bone": "#beb295", "glow": "#e7e7e7"}
+}

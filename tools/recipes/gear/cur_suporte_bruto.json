@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Suporte Bruto",
+	"name": "cur_suporte_bruto",
+	"palette": {
+		"glow": "#d8fff0",
+		"stone": "#5fc79a"
+	},
+	"params": {
+		"cut": "hexagono",
+		"frame": false,
+		"pips": 0
+	},
+	"ref": {
+		"id": "suporte_bruto",
+		"type": "currency"
+	},
+	"seed": 43
+}

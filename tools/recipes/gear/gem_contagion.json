@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Contágio",
+	"name": "gem_contagion",
+	"palette": {
+		"glow": "#d07bff",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 7,
+		"height": 0.96,
+		"motif": "contagion"
+	},
+	"ref": {
+		"id": "contagion",
+		"type": "gem"
+	},
+	"seed": 2114
+}

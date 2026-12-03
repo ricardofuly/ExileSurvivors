@@ -1,0 +1,35 @@
+{
+	"name": "ruinas_chefe",
+	"label": "Ruínas: Guardião das Ruínas (chefe)",
+	"body": "humanoide",
+	"base": "",
+	"seed": 108,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "quadrada",
+		"head_size": 0.95,
+		"face": "visor",
+		"headgear": "elmo",
+		"torso_w": 1.65,
+		"torso_style": "armadura",
+		"pauldrons": 1.6,
+		"cape": 1.1,
+		"tatter": 0.7,
+		"belt": true,
+		"leg_style": "botas",
+		"leg_w": 1.15,
+		"hand_style": "luva",
+		"hand_size": 1.7,
+		"jitter": 0.45
+	},
+	"palette": {
+		"skin": "#6e7378",
+		"hair": "#4a4c52",
+		"primary": "#4a4f5c",
+		"secondary": "#3f5a78",
+		"accent": "#a3a8ad",
+		"dark": "#26282d",
+		"bone": "#b9b3a3",
+		"glow": "#a8d8ff"
+	}
+}

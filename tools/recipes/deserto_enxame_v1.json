@@ -1,0 +1,16 @@
+{
+	"name": "deserto_enxame_v1",
+	"label": "Deserto: Enxame — Tingido",
+	"body": "humanoide",
+	"base": "deserto_enxame",
+	"seed": 1251,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#a44d52",
+		"secondary": "#602037",
+		"accent": "#c27e54",
+		"skin": "#9c8054",
+		"glow": "#ff4a77"
+	}
+}

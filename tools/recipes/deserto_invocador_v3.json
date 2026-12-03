@@ -1,0 +1,15 @@
+{
+	"name": "deserto_invocador_v3",
+	"label": "Deserto: Invocador — Robusto",
+	"body": "humanoide",
+	"base": "deserto_invocador",
+	"seed": 1303,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 0.78,
+		"head_size": 1.2,
+		"hand_size": 1.02,
+		"leg_w": 0.8
+	},
+	"palette": {}
+}

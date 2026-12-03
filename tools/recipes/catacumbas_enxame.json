@@ -1,0 +1,29 @@
+{
+	"name": "catacumbas_enxame",
+	"label": "Catacumbas: Enxame",
+	"body": "humanoide",
+	"base": "",
+	"seed": 117,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "caveira",
+		"face": "caveira",
+		"torso_style": "costelas",
+		"leg_style": "finas",
+		"hand_style": "osso",
+		"jitter": 0.35,
+		"head_size": 1.1,
+		"torso_w": 0.85,
+		"hand_size": 0.9
+	},
+	"palette": {
+		"skin": "#bdb5a6",
+		"hair": "#3a3340",
+		"primary": "#3a3340",
+		"secondary": "#5a5060",
+		"accent": "#6b5a48",
+		"dark": "#2a252c",
+		"bone": "#d6cfbd",
+		"glow": "#e7e7e7"
+	}
+}

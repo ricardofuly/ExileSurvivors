@@ -1,0 +1,17 @@
+{
+	"name": "catacumbas_bruto_v2",
+	"label": "Catacumbas: Brutamontes — Veterano",
+	"body": "humanoide",
+	"base": "catacumbas_bruto",
+	"seed": 1182,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.19,
+		"belt": true,
+		"cape": 0.55,
+		"tatter": 0.7
+	},
+	"palette": {
+		"accent": "#7f684f"
+	}
+}

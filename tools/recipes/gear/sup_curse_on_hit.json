@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Maldição em Acerto",
+	"name": "sup_curse_on_hit",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 1,
+		"motif": "curse_on_hit"
+	},
+	"ref": {
+		"id": "curse_on_hit",
+		"type": "support"
+	},
+	"seed": 5244
+}

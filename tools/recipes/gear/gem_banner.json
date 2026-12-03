@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Estandarte",
+	"name": "gem_banner",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 8,
+		"height": 1.03,
+		"motif": "banner"
+	},
+	"ref": {
+		"id": "banner",
+		"type": "gem"
+	},
+	"seed": 8643
+}

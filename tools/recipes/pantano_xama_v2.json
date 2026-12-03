@@ -1,0 +1,17 @@
+{
+	"name": "pantano_xama_v2",
+	"label": "Pântano: Xamã — Veterano",
+	"body": "humanoide",
+	"base": "pantano_xama",
+	"seed": 1122,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.13,
+		"belt": true,
+		"cape": 0.7,
+		"tatter": 0.72
+	},
+	"palette": {
+		"accent": "#8e7a46"
+	}
+}

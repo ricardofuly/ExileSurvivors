@@ -1,0 +1,14 @@
+{
+	"name": "pantano_enxame_v3",
+	"label": "Pântano: Enxame — Robusto",
+	"body": "humanoide",
+	"base": "pantano_enxame",
+	"seed": 1093,
+	"clip": "run_a",
+	"params": {
+		"torso_w": 0.66,
+		"head_size": 1.32,
+		"hand_size": 0.77
+	},
+	"palette": {}
+}

@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Muralha de Chamas",
+	"name": "gem_flame_wall",
+	"palette": {
+		"glow": "#ffb04a",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 8,
+		"height": 1.03,
+		"motif": "flame_wall"
+	},
+	"ref": {
+		"id": "flame_wall",
+		"type": "gem"
+	},
+	"seed": 6207
+}

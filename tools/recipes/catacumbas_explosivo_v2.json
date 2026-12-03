@@ -1,0 +1,17 @@
+{
+	"name": "catacumbas_explosivo_v2",
+	"label": "Catacumbas: Explosivo — Veterano",
+	"body": "humanoide",
+	"base": "catacumbas_explosivo",
+	"seed": 1212,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 1.02,
+		"belt": true,
+		"cape": 0.47,
+		"tatter": 0.85
+	},
+	"palette": {
+		"accent": "#7f684f"
+	}
+}

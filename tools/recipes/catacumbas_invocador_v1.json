@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_invocador_v1",
+	"label": "Catacumbas: Invocador — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_invocador",
+	"seed": 1221,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#4e2f4e",
+		"secondary": "#6e476b",
+		"accent": "#7a6e49",
+		"skin": "#a49b7c",
+		"glow": "#e7e7e7"
+	}
+}

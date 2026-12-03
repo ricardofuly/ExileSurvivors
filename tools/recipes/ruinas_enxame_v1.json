@@ -1,0 +1,18 @@
+{
+	"name": "ruinas_enxame_v1",
+	"label": "Ruínas: Enxame — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_enxame",
+	"seed": 1011,
+	"clip": "run_a",
+	"params": {
+		"hair": "rabo"
+	},
+	"palette": {
+		"primary": "#3a515d",
+		"secondary": "#688390",
+		"accent": "#8c9ca5",
+		"skin": "#4b535e",
+		"glow": "#a8fff8"
+	}
+}

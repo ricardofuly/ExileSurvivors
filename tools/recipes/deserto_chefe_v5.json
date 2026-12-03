@@ -1,0 +1,20 @@
+{
+	"name": "deserto_chefe_v5",
+	"label": "Deserto: Vigia das Cinzas (chefe) — Corrompido",
+	"body": "humanoide",
+	"base": "deserto_chefe",
+	"seed": 1325,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.98,
+		"jitter": 0.7
+	},
+	"palette": {
+		"skin": "#765c43",
+		"primary": "#8c7654",
+		"secondary": "#662c20",
+		"dark": "#1a1411",
+		"glow": "#ffbc24"
+	}
+}

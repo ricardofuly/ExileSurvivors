@@ -1,0 +1,14 @@
+{
+	"name": "abismo_explosivo_v4",
+	"label": "Abismo: Explosivo — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_explosivo",
+	"seed": 1374,
+	"clip": "run_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "capuz",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

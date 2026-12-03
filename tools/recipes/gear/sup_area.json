@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Área Ampliada",
+	"name": "sup_area",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 2,
+		"motif": "area"
+	},
+	"ref": {
+		"id": "area",
+		"type": "support"
+	},
+	"seed": 5569
+}

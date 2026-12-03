@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Detonar Mortos",
+	"name": "gem_detonate_dead",
+	"palette": {
+		"glow": "#ffb04a",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 7,
+		"height": 0.82,
+		"motif": "detonate_dead"
+	},
+	"ref": {
+		"id": "detonate_dead",
+		"type": "gem"
+	},
+	"seed": 2214
+}

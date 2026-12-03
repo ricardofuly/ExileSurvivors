@@ -1,0 +1,22 @@
+{
+	"name": "pantano_chefe_v5",
+	"label": "Pântano: Mãe do Lodo (chefe) — Corrompido",
+	"body": "humanoide",
+	"base": "pantano_chefe",
+	"seed": 1165,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.77,
+		"jitter": 1.0,
+		"face": "brilho",
+		"horns": 0.65
+	},
+	"palette": {
+		"skin": "#47563a",
+		"primary": "#2b3624",
+		"secondary": "#574834",
+		"dark": "#0e120d",
+		"glow": "#9dff4e"
+	}
+}

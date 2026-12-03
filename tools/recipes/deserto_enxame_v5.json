@@ -1,0 +1,21 @@
+{
+	"name": "deserto_enxame_v5",
+	"label": "Deserto: Enxame — Corrompido",
+	"body": "humanoide",
+	"base": "deserto_enxame",
+	"seed": 1255,
+	"clip": "run_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.79,
+		"jitter": 0.65,
+		"face": "brilho"
+	},
+	"palette": {
+		"skin": "#765c43",
+		"primary": "#8c7654",
+		"secondary": "#5a392b",
+		"dark": "#1a1411",
+		"glow": "#fffd24"
+	}
+}

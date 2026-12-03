@@ -1,0 +1,16 @@
+{
+	"name": "abismo_raro_v1",
+	"label": "Abismo: Raro — Tingido",
+	"body": "humanoide",
+	"base": "abismo_raro",
+	"seed": 1391,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#2e1730",
+		"secondary": "#642044",
+		"accent": "#5a4867",
+		"skin": "#47305c",
+		"glow": "#c66bff"
+	}
+}

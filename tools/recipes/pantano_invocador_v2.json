@@ -1,0 +1,17 @@
+{
+	"name": "pantano_invocador_v2",
+	"label": "Pântano: Invocador — Veterano",
+	"body": "humanoide",
+	"base": "pantano_invocador",
+	"seed": 1142,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.06,
+		"belt": true,
+		"cape": 0.9,
+		"tatter": 0.74
+	},
+	"palette": {
+		"accent": "#8e7a46"
+	}
+}

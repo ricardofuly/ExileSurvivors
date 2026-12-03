@@ -1,0 +1,17 @@
+{
+	"name": "deserto_explosivo_v2",
+	"label": "Deserto: Explosivo — Veterano",
+	"body": "humanoide",
+	"base": "deserto_explosivo",
+	"seed": 1292,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 1.1,
+		"belt": true,
+		"cape": 0.62,
+		"tatter": 0.83
+	},
+	"palette": {
+		"accent": "#c7a95d"
+	}
+}

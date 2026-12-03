@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Gelo Adicionado",
+	"name": "sup_added_cold",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 2,
+		"motif": "added_cold"
+	},
+	"ref": {
+		"id": "added_cold",
+		"type": "support"
+	},
+	"seed": 8305
+}

@@ -1,0 +1,13 @@
+{
+	"name": "deserto_enxame_v4",
+	"label": "Deserto: Enxame — Outro rosto",
+	"body": "humanoide",
+	"base": "deserto_enxame",
+	"seed": 1254,
+	"clip": "run_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

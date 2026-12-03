@@ -1,0 +1,16 @@
+{
+	"name": "deserto_explosivo_v1",
+	"label": "Deserto: Explosivo — Tingido",
+	"body": "humanoide",
+	"base": "deserto_explosivo",
+	"seed": 1291,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#9fad59",
+		"secondary": "#786f2d",
+		"accent": "#c2c254",
+		"skin": "#9c7e50",
+		"glow": "#ffa84a"
+	}
+}

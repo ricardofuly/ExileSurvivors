@@ -1,0 +1,14 @@
+{
+	"name": "abismo_chefe_v4",
+	"label": "Abismo: O Sem-Rosto (chefe) — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_chefe",
+	"seed": 1404,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "capuz",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

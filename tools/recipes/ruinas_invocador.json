@@ -1,0 +1,31 @@
+{
+	"name": "ruinas_invocador",
+	"label": "Ruínas: Invocador",
+	"body": "humanoide",
+	"base": "",
+	"seed": 106,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "mascara",
+		"headgear": "coroa",
+		"leg_style": "botas",
+		"hand_style": "luva",
+		"jitter": 0.4,
+		"head_size": 1.0,
+		"skirt": 1.5,
+		"cape": 0.9,
+		"tatter": 0.8,
+		"hand_size": 1.2
+	},
+	"palette": {
+		"skin": "#6e7378",
+		"hair": "#4a4c52",
+		"primary": "#4a4f5c",
+		"secondary": "#7d8088",
+		"accent": "#8b9096",
+		"dark": "#26282d",
+		"bone": "#b9b3a3",
+		"glow": "#a8d8ff"
+	}
+}

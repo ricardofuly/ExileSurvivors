@@ -1,0 +1,16 @@
+{
+	"kind": "botas",
+	"label": "Grevas",
+	"name": "item_greaves",
+	"palette": {},
+	"params": {
+		"height": 0.7,
+		"spikes": 0.4,
+		"style": "grevas"
+	},
+	"ref": {
+		"id": "greaves",
+		"type": "base"
+	},
+	"seed": 9881
+}

@@ -1,0 +1,14 @@
+{
+	"name": "ruinas_raro_v4",
+	"label": "Ruínas: Raro — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_raro",
+	"seed": 1074,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "coroa",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

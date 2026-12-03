@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Ciclone",
+	"name": "gem_cyclone",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 6,
+		"height": 1.03,
+		"motif": "cyclone"
+	},
+	"ref": {
+		"id": "cyclone",
+		"type": "gem"
+	},
+	"seed": 2781
+}

@@ -1,0 +1,15 @@
+{
+	"name": "pantano_chefe_v3",
+	"label": "Pântano: Mãe do Lodo (chefe) — Robusto",
+	"body": "humanoide",
+	"base": "pantano_chefe",
+	"seed": 1163,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 2.08,
+		"head_size": 1.12,
+		"hand_size": 2.0,
+		"pauldrons": 0.7
+	},
+	"palette": {}
+}

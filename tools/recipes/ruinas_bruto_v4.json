@@ -1,0 +1,13 @@
+{
+	"name": "ruinas_bruto_v4",
+	"label": "Ruínas: Brutamontes — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_bruto",
+	"seed": 1024,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

@@ -1,0 +1,15 @@
+{
+	"name": "catacumbas_chefe_v3",
+	"label": "Catacumbas: Arquivista Morto (chefe) — Robusto",
+	"body": "humanoide",
+	"base": "catacumbas_chefe",
+	"seed": 1243,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.56,
+		"head_size": 0.99,
+		"hand_size": 2.12,
+		"leg_w": 1.75
+	},
+	"palette": {}
+}

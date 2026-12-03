@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Perfuração",
+	"name": "sup_pierce",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 4,
+		"motif": "pierce"
+	},
+	"ref": {
+		"id": "pierce",
+		"type": "support"
+	},
+	"seed": 5407
+}

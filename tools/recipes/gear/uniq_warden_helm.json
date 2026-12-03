@@ -1,0 +1,23 @@
+{
+	"name": "uniq_warden_helm",
+	"label": "Elmo do Vigia",
+	"kind": "elmo",
+	"ref": {
+		"type": "unique",
+		"id": "warden_helm"
+	},
+	"seed": 64,
+	"params": {
+		"style": "elmo",
+		"size": 1.1,
+		"crest": 1.0,
+		"horns": 0.0,
+		"visor": true
+	},
+	"palette": {
+		"metal": "#a88f62",
+		"metal_dark": "#5e4a30",
+		"gold": "#e0a040",
+		"cloth": "#c0602a"
+	}
+}

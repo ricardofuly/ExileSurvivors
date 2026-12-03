@@ -1,0 +1,13 @@
+{
+	"name": "ruinas_invocador_v4",
+	"label": "Ruínas: Invocador — Outro rosto",
+	"body": "humanoide",
+	"base": "ruinas_invocador",
+	"seed": 1064,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

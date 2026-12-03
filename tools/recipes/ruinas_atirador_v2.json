@@ -1,0 +1,17 @@
+{
+	"name": "ruinas_atirador_v2",
+	"label": "Ruínas: Atirador — Veterano",
+	"body": "humanoide",
+	"base": "ruinas_atirador",
+	"seed": 1032,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.13,
+		"belt": true,
+		"cape": 0.74,
+		"tatter": 0.64
+	},
+	"palette": {
+		"accent": "#959faa"
+	}
+}

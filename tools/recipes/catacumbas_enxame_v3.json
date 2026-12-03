@@ -1,0 +1,15 @@
+{
+	"name": "catacumbas_enxame_v3",
+	"label": "Catacumbas: Enxame — Robusto",
+	"body": "humanoide",
+	"base": "catacumbas_enxame",
+	"seed": 1173,
+	"clip": "run_a",
+	"params": {
+		"torso_w": 0.66,
+		"head_size": 1.32,
+		"hand_size": 0.77,
+		"leg_w": 0.8
+	},
+	"palette": {}
+}

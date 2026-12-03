@@ -1,0 +1,12 @@
+{
+	"kind": "arco",
+	"label": "Arco",
+	"name": "item_bow",
+	"palette": {},
+	"params": {},
+	"ref": {
+		"id": "bow",
+		"type": "base"
+	},
+	"seed": 1329
+}

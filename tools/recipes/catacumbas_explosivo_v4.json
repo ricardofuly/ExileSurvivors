@@ -1,0 +1,12 @@
+{
+	"name": "catacumbas_explosivo_v4",
+	"label": "Catacumbas: Explosivo — Outro rosto",
+	"body": "humanoide",
+	"base": "catacumbas_explosivo",
+	"seed": 1214,
+	"clip": "run_a",
+	"params": {
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

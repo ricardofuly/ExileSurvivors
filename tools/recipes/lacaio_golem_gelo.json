@@ -1,0 +1,19 @@
+{
+	"name": "lacaio_golem_gelo",
+	"label": "Lacaio: Golem de Gelo",
+	"base": "lacaio_golem",
+	"seed": 314,
+	"params": {
+		"pauldrons": 1.0,
+		"hand_style": "garra"
+	},
+	"palette": {
+		"skin": "#9ec4d8",
+		"primary": "#6f93ad",
+		"accent": "#d8f0ff",
+		"secondary": "#c8e6f0",
+		"glow": "#bff4ff"
+	},
+	"body": "humanoide",
+	"clip": "walk_a"
+}

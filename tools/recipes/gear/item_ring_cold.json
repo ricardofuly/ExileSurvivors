@@ -1,0 +1,16 @@
+{
+	"kind": "anel",
+	"label": "Anel de Safira",
+	"name": "item_ring_cold",
+	"palette": {
+		"stone": "#5ab8e6"
+	},
+	"params": {
+		"stone_shape": "losango"
+	},
+	"ref": {
+		"id": "ring_cold",
+		"type": "base"
+	},
+	"seed": 3974
+}

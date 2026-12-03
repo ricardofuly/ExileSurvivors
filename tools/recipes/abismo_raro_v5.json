@@ -1,0 +1,20 @@
+{
+	"name": "abismo_raro_v5",
+	"label": "Abismo: Raro — Corrompido",
+	"body": "humanoide",
+	"base": "abismo_raro",
+	"seed": 1395,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.94,
+		"jitter": 0.75
+	},
+	"palette": {
+		"skin": "#281f36",
+		"primary": "#1a1424",
+		"secondary": "#46214a",
+		"dark": "#08060b",
+		"glow": "#e545ff"
+	}
+}

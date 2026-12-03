@@ -1,0 +1,15 @@
+{
+	"kind": "botas",
+	"label": "Sandálias",
+	"name": "item_slippers",
+	"palette": {},
+	"params": {
+		"height": 0.35,
+		"style": "sandalia"
+	},
+	"ref": {
+		"id": "slippers",
+		"type": "base"
+	},
+	"seed": 1314
+}

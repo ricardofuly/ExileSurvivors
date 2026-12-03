@@ -1,0 +1,35 @@
+{
+	"name": "deserto_raro",
+	"label": "Deserto: Raro",
+	"body": "humanoide",
+	"base": "",
+	"seed": 131,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "visor",
+		"headgear": "elmo",
+		"leg_style": "botas",
+		"hand_style": "luva",
+		"jitter": 0.4,
+		"torso_w": 1.25,
+		"torso_style": "armadura",
+		"pauldrons": 1.2,
+		"cape": 0.8,
+		"tatter": 0.5,
+		"hand_size": 1.3,
+		"belt": true,
+		"horns": 0.6,
+		"horn_style": "frente"
+	},
+	"palette": {
+		"skin": "#8a6f55",
+		"hair": "#4a3a2e",
+		"primary": "#a08a68",
+		"secondary": "#6e4a3a",
+		"accent": "#b39a5c",
+		"dark": "#2e2620",
+		"bone": "#d9cdb0",
+		"glow": "#ffb04a"
+	}
+}

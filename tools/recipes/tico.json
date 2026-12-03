@@ -1,0 +1,11 @@
+{
+	"name": "tico",
+	"label": "Tico (herói de plataforma para o Unreal)",
+	"body": "plataforma",
+	"base": "",
+	"seed": 11,
+	"clip": "run",
+	"params": {"p_head": 1.0, "p_hands": 1.1, "jitter": 0.15},
+	"palette": {"skin": "#f0c09a", "hair": "#e8742c", "primary": "#2a9d8f", "secondary": "#c0392b",
+		"accent": "#f4c542", "dark": "#33395c", "bone": "#f6f1e3", "glow": "#8fdcea"}
+}

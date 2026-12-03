@@ -1,0 +1,12 @@
+{
+	"name": "catacumbas_raro_v4",
+	"label": "Catacumbas: Raro — Outro rosto",
+	"body": "humanoide",
+	"base": "catacumbas_raro",
+	"seed": 1234,
+	"clip": "walk_a",
+	"params": {
+		"headgear": "coroa"
+	},
+	"palette": {}
+}

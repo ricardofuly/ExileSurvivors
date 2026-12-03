@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_chefe_v1",
+	"label": "Catacumbas: Arquivista Morto (chefe) — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_chefe",
+	"seed": 1241,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#442746",
+		"secondary": "#6c426c",
+		"accent": "#c2b854",
+		"skin": "#cfc6a8",
+		"glow": "#9fc2f0"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Salva Paralela",
+	"name": "sup_volley",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 4,
+		"motif": "volley"
+	},
+	"ref": {
+		"id": "volley",
+		"type": "support"
+	},
+	"seed": 4043
+}

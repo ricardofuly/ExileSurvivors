@@ -1,0 +1,19 @@
+{
+	"kind": "escudo",
+	"label": "Escudo",
+	"name": "item_shield",
+	"palette": {
+		"cloth": "#7a2f2f",
+		"gold": "#d8c27a"
+	},
+	"params": {
+		"emblem": "cruz",
+		"shape": "heater",
+		"studs": 0
+	},
+	"ref": {
+		"id": "shield",
+		"type": "base"
+	},
+	"seed": 561
+}

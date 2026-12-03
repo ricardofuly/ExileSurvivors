@@ -1,0 +1,34 @@
+{
+	"name": "catacumbas_raro",
+	"label": "Catacumbas: Raro",
+	"body": "humanoide",
+	"base": "",
+	"seed": 123,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "caveira",
+		"face": "caveira",
+		"torso_style": "armadura",
+		"leg_style": "finas",
+		"hand_style": "osso",
+		"jitter": 0.35,
+		"torso_w": 1.25,
+		"pauldrons": 1.2,
+		"cape": 0.8,
+		"tatter": 0.5,
+		"hand_size": 1.3,
+		"belt": true,
+		"headgear": "elmo",
+		"leg_w": 1.5
+	},
+	"palette": {
+		"skin": "#bdb5a6",
+		"hair": "#3a3340",
+		"primary": "#3a3340",
+		"secondary": "#5a5060",
+		"accent": "#6b5a48",
+		"dark": "#2a252c",
+		"bone": "#d6cfbd",
+		"glow": "#e7e7e7"
+	}
+}

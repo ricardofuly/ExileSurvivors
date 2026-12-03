@@ -1,0 +1,13 @@
+{
+	"name": "pantano_explosivo_v4",
+	"label": "Pântano: Explosivo — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_explosivo",
+	"seed": 1134,
+	"clip": "run_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

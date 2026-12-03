@@ -1,0 +1,14 @@
+{
+	"name": "pantano_bruto_v4",
+	"label": "Pântano: Brutamontes — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_bruto",
+	"seed": 1104,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "capuz",
+		"horn_style": "curvos"
+	},
+	"palette": {}
+}

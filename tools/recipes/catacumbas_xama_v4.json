@@ -1,0 +1,13 @@
+{
+	"name": "catacumbas_xama_v4",
+	"label": "Catacumbas: Xamã — Outro rosto",
+	"body": "humanoide",
+	"base": "catacumbas_xama",
+	"seed": 1204,
+	"clip": "walk_a",
+	"params": {
+		"headgear": "elmo",
+		"horn_style": "curvos"
+	},
+	"palette": {}
+}

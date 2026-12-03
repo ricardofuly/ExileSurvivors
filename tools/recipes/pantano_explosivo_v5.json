@@ -1,0 +1,21 @@
+{
+	"name": "pantano_explosivo_v5",
+	"label": "Pântano: Explosivo — Corrompido",
+	"body": "humanoide",
+	"base": "pantano_explosivo",
+	"seed": 1135,
+	"clip": "run_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.81,
+		"jitter": 0.85,
+		"face": "brilho"
+	},
+	"palette": {
+		"skin": "#47563a",
+		"primary": "#2b3624",
+		"secondary": "#574834",
+		"dark": "#0e120d",
+		"glow": "#a9ff4e"
+	}
+}

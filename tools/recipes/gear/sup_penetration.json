@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Penetração Elemental",
+	"name": "sup_penetration",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 1,
+		"motif": "penetration"
+	},
+	"ref": {
+		"id": "penetration",
+		"type": "support"
+	},
+	"seed": 1964
+}

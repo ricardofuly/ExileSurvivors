@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Lentidão em Acerto",
+	"name": "sup_slow_on_hit",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 3,
+		"motif": "slow_on_hit"
+	},
+	"ref": {
+		"id": "slow_on_hit",
+		"type": "support"
+	},
+	"seed": 2998
+}

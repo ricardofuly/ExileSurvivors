@@ -1,0 +1,16 @@
+{
+	"name": "lacaio_golem_raio",
+	"label": "Lacaio: Golem de Raio",
+	"base": "lacaio_golem",
+	"seed": 314,
+	"params": {},
+	"palette": {
+		"skin": "#6c6a5e",
+		"primary": "#4f4d45",
+		"accent": "#d8c040",
+		"secondary": "#9a8a40",
+		"glow": "#fff07a"
+	},
+	"body": "humanoide",
+	"clip": "walk_a"
+}

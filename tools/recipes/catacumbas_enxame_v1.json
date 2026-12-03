@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_enxame_v1",
+	"label": "Catacumbas: Enxame — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_enxame",
+	"seed": 1171,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#3d2837",
+		"secondary": "#734d66",
+		"accent": "#7a7449",
+		"skin": "#cfc5a5",
+		"glow": "#e7e7e7"
+	}
+}

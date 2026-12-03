@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Lâminas Giratórias",
+	"name": "gem_blades",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "octaedro",
+		"facets": 5,
+		"height": 1.1,
+		"motif": "blades"
+	},
+	"ref": {
+		"id": "blades",
+		"type": "gem"
+	},
+	"seed": 9724
+}

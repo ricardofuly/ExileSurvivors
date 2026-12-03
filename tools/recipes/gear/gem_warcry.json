@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Grito de Guerra",
+	"name": "gem_warcry",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 5,
+		"height": 0.96,
+		"motif": "warcry"
+	},
+	"ref": {
+		"id": "warcry",
+		"type": "gem"
+	},
+	"seed": 4352
+}

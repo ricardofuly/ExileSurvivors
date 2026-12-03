@@ -1,0 +1,16 @@
+{
+	"name": "abismo_xama_v1",
+	"label": "Abismo: Xamã — Tingido",
+	"body": "humanoide",
+	"base": "abismo_xama",
+	"seed": 1361,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#1b2840",
+		"secondary": "#261a57",
+		"accent": "#484967",
+		"skin": "#49345c",
+		"glow": "#ff6bd1"
+	}
+}

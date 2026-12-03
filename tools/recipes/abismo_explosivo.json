@@ -1,0 +1,32 @@
+{
+	"name": "abismo_explosivo",
+	"label": "Abismo: Explosivo",
+	"body": "humanoide",
+	"base": "",
+	"seed": 137,
+	"clip": "run_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "brilho",
+		"horns": 0.4,
+		"horn_style": "curvos",
+		"leg_style": "finas",
+		"leg_w": 0.8,
+		"hand_style": "garra",
+		"jitter": 0.5,
+		"head_size": 1.4,
+		"torso_w": 0.8,
+		"hand_size": 0.8,
+		"ears": 1.0
+	},
+	"palette": {
+		"skin": "#3a2f4a",
+		"hair": "#1f1a28",
+		"primary": "#2a2238",
+		"secondary": "#5a2f5e",
+		"accent": "#4a4458",
+		"dark": "#18141f",
+		"bone": "#cfc3d6",
+		"glow": "#c86bff"
+	}
+}

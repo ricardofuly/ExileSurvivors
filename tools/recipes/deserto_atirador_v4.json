@@ -1,0 +1,13 @@
+{
+	"name": "deserto_atirador_v4",
+	"label": "Deserto: Atirador — Outro rosto",
+	"body": "humanoide",
+	"base": "deserto_atirador",
+	"seed": 1274,
+	"clip": "walk_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

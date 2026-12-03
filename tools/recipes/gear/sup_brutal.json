@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Potência Brutal",
+	"name": "sup_brutal",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 4,
+		"motif": "brutal"
+	},
+	"ref": {
+		"id": "brutal",
+		"type": "support"
+	},
+	"seed": 2551
+}

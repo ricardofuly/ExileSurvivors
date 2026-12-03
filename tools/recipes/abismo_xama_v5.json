@@ -1,0 +1,20 @@
+{
+	"name": "abismo_xama_v5",
+	"label": "Abismo: Xamã — Corrompido",
+	"body": "humanoide",
+	"base": "abismo_xama",
+	"seed": 1365,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.97,
+		"jitter": 0.75
+	},
+	"palette": {
+		"skin": "#281f36",
+		"primary": "#1a1424",
+		"secondary": "#46214a",
+		"dark": "#08060b",
+		"glow": "#bc45ff"
+	}
+}

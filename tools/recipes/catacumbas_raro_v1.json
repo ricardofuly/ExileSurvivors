@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_raro_v1",
+	"label": "Catacumbas: Raro — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_raro",
+	"seed": 1231,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#1b1e2f",
+		"secondary": "#333548",
+		"accent": "#7a5149",
+		"skin": "#a49c85",
+		"glow": "#e7e7e7"
+	}
+}

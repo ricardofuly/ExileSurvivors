@@ -1,0 +1,16 @@
+{
+	"name": "ruinas_raro_v1",
+	"label": "Ruínas: Raro — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_raro",
+	"seed": 1071,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#493d5a",
+		"secondary": "#695d7a",
+		"accent": "#8c8fa5",
+		"skin": "#757d8a",
+		"glow": "#a8dfff"
+	}
+}

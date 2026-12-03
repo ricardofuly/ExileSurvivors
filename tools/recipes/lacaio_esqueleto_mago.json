@@ -1,0 +1,32 @@
+{
+	"name": "lacaio_esqueleto_mago",
+	"label": "Lacaio: Esqueleto Mago",
+	"seed": 302,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "caveira",
+		"face": "caveira",
+		"torso_style": "costelas",
+		"leg_style": "finas",
+		"hand_style": "osso",
+		"head_size": 1.05,
+		"headgear": "chapeu",
+		"skirt": 0.9,
+		"tatter": 0.6,
+		"belt": true,
+		"cape": 0.4,
+		"jitter": 0.3
+	},
+	"palette": {
+		"skin": "#d6cfbd",
+		"hair": "#2b3346",
+		"primary": "#2a3560",
+		"secondary": "#4a5c9a",
+		"accent": "#7fb8e8",
+		"dark": "#1f2633",
+		"bone": "#e8e2d0",
+		"glow": "#6fd0ff"
+	},
+	"body": "humanoide",
+	"base": ""
+}

@@ -1,0 +1,17 @@
+{
+	"name": "pantano_raro_v2",
+	"label": "Pântano: Raro — Veterano",
+	"body": "humanoide",
+	"base": "pantano_raro",
+	"seed": 1152,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.2,
+		"belt": true,
+		"cape": 0.8,
+		"tatter": 0.73
+	},
+	"palette": {
+		"accent": "#8e7a46"
+	}
+}

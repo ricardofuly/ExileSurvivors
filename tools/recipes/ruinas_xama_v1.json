@@ -1,0 +1,16 @@
+{
+	"name": "ruinas_xama_v1",
+	"label": "Ruínas: Xamã — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_xama",
+	"seed": 1041,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#38515f",
+		"secondary": "#70848e",
+		"accent": "#8c9ca5",
+		"skin": "#6e798a",
+		"glow": "#a8f2ff"
+	}
+}

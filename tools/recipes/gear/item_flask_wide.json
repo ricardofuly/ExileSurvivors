@@ -1,0 +1,22 @@
+{
+	"kind": "frasco",
+	"label": "Cantil Largo",
+	"name": "item_flask_wide",
+	"palette": {
+		"glow": "#ff8a7a",
+		"leather": "#7a5236",
+		"stone": "#c8323a"
+	},
+	"params": {
+		"collar": "metal",
+		"fill": 0.85,
+		"neck": 0.8,
+		"shape": "cantil",
+		"strap": true
+	},
+	"ref": {
+		"id": "flask_wide",
+		"type": "base"
+	},
+	"seed": 8763
+}

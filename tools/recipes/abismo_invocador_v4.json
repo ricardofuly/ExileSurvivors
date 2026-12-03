@@ -1,0 +1,14 @@
+{
+	"name": "abismo_invocador_v4",
+	"label": "Abismo: Invocador — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_invocador",
+	"seed": 1384,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "elmo",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

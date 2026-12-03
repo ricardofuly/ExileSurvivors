@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bra55yakq3dq6"]
+
+[ext_resource type="Script" uid="uid://bxbo8a7bnrbkr" path="res://tools/weapon_fit_editor.gd" id="1"]
+
+[sub_resource type="Environment" id="Env_1"]
+background_mode = 1
+background_color = Color(0.16, 0.17, 0.2, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6, 0.6, 0.66, 1)
+ambient_light_energy = 0.8
+
+[sub_resource type="BoxMesh" id="Floor_1"]
+size = Vector3(5.5, 0.02, 4)
+
+[node name="WeaponFitEditor" type="Node3D" unique_id=119334845]
+script = ExtResource("1")
+character = "arcanista"
+weapon = "staff"
+pose = "idle_a"
+pose_time = 0.3
+
+[node name="Ambiente" type="WorldEnvironment" parent="." unique_id=1108221455]
+environment = SubResource("Env_1")
+
+[node name="Luz" type="DirectionalLight3D" parent="." unique_id=41089199]
+transform = Transform3D(0.866, -0.287, 0.41, 0, 0.819, 0.574, -0.5, -0.497, 0.71, 0, 3, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1942553647]
+transform = Transform3D(1, 0, 0, 0, 0.966, 0.259, 0, -0.259, 0.966, 0.7, 1.6, 4.8)
+fov = 35.0
+
+[node name="Chao" type="MeshInstance3D" parent="." unique_id=74801210]
+mesh = SubResource("Floor_1")

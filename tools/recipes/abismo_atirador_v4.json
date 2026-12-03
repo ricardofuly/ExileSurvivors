@@ -1,0 +1,13 @@
+{
+	"name": "abismo_atirador_v4",
+	"label": "Abismo: Atirador — Outro rosto",
+	"body": "humanoide",
+	"base": "abismo_atirador",
+	"seed": 1354,
+	"clip": "walk_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

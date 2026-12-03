@@ -1,0 +1,32 @@
+{
+	"name": "catacumbas_atirador",
+	"label": "Catacumbas: Atirador",
+	"body": "humanoide",
+	"base": "",
+	"seed": 119,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "caveira",
+		"face": "caveira",
+		"torso_style": "costelas",
+		"leg_style": "finas",
+		"hand_style": "osso",
+		"jitter": 0.35,
+		"head_size": 1.0,
+		"torso_w": 0.85,
+		"cape": 0.4,
+		"tatter": 0.6,
+		"hand_size": 1.0,
+		"headgear": "chapeu"
+	},
+	"palette": {
+		"skin": "#bdb5a6",
+		"hair": "#3a3340",
+		"primary": "#3a3340",
+		"secondary": "#5a5060",
+		"accent": "#6b5a48",
+		"dark": "#2a252c",
+		"bone": "#d6cfbd",
+		"glow": "#e7e7e7"
+	}
+}

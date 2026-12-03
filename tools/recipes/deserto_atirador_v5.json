@@ -1,0 +1,22 @@
+{
+	"name": "deserto_atirador_v5",
+	"label": "Deserto: Atirador — Corrompido",
+	"body": "humanoide",
+	"base": "deserto_atirador",
+	"seed": 1275,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.82,
+		"jitter": 0.65,
+		"face": "brilho",
+		"horns": 0.6
+	},
+	"palette": {
+		"skin": "#765c43",
+		"primary": "#8c7654",
+		"secondary": "#5a392b",
+		"dark": "#1a1411",
+		"glow": "#ffb724"
+	}
+}

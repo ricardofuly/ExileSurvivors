@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Lança de Gelo",
+	"name": "gem_ice_lance",
+	"palette": {
+		"glow": "#a8f2ff",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 6,
+		"height": 1.17,
+		"motif": "ice_lance"
+	},
+	"ref": {
+		"id": "ice_lance",
+		"type": "gem"
+	},
+	"seed": 9665
+}

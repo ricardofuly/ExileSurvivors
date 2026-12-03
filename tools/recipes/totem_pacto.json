@@ -1,0 +1,10 @@
+{
+	"name": "totem_pacto",
+	"label": "Totem do Pacto",
+	"body": "totem",
+	"base": "",
+	"seed": 11,
+	"clip": "idle_a",
+	"params": {"t_tiers": 3, "t_width": 1.0, "t_wings": 1.0, "t_top": "cristal", "jitter": 0.5},
+	"palette": {"primary": "#4c5257", "secondary": "#6a6f6c", "accent": "#3fb8ad", "dark": "#1d2023", "bone": "#b8ad92", "glow": "#58e6d6"}
+}

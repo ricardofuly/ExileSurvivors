@@ -1,0 +1,22 @@
+{
+	"name": "pantano_atirador_v5",
+	"label": "Pântano: Atirador — Corrompido",
+	"body": "humanoide",
+	"base": "pantano_atirador",
+	"seed": 1115,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.79,
+		"jitter": 0.85,
+		"face": "brilho",
+		"horns": 0.66
+	},
+	"palette": {
+		"skin": "#47563a",
+		"primary": "#2b3624",
+		"secondary": "#574834",
+		"dark": "#0e120d",
+		"glow": "#fff04e"
+	}
+}

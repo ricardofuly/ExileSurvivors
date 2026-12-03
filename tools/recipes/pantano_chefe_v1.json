@@ -1,0 +1,18 @@
+{
+	"name": "pantano_chefe_v1",
+	"label": "Pântano: Mãe do Lodo (chefe) — Tingido",
+	"body": "humanoide",
+	"base": "pantano_chefe",
+	"seed": 1161,
+	"clip": "walk_a",
+	"params": {
+		"hair": "longo"
+	},
+	"palette": {
+		"primary": "#1c371e",
+		"secondary": "#636732",
+		"accent": "#9d984a",
+		"skin": "#3d5032",
+		"glow": "#73e86a"
+	}
+}

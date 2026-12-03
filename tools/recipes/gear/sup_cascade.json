@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Cascata",
+	"name": "sup_cascade",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 4,
+		"motif": "cascade"
+	},
+	"ref": {
+		"id": "cascade",
+		"type": "support"
+	},
+	"seed": 6679
+}

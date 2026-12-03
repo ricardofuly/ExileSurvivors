@@ -1,0 +1,16 @@
+{
+	"name": "abismo_invocador_v1",
+	"label": "Abismo: Invocador — Tingido",
+	"body": "humanoide",
+	"base": "abismo_invocador",
+	"seed": 1381,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#24254a",
+		"secondary": "#4b246f",
+		"accent": "#4b4867",
+		"skin": "#261931",
+		"glow": "#fc6bff"
+	}
+}

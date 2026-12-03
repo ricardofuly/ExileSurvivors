@@ -1,0 +1,36 @@
+{
+	"name": "abismo_raro",
+	"label": "Abismo: Raro",
+	"body": "humanoide",
+	"base": "",
+	"seed": 139,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "visor",
+		"horns": 1.2,
+		"horn_style": "carneiro",
+		"leg_style": "grossas",
+		"leg_w": 1.0,
+		"hand_style": "garra",
+		"jitter": 0.5,
+		"torso_w": 1.25,
+		"torso_style": "armadura",
+		"pauldrons": 1.2,
+		"cape": 0.8,
+		"tatter": 0.5,
+		"hand_size": 1.3,
+		"belt": true,
+		"headgear": "elmo"
+	},
+	"palette": {
+		"skin": "#3a2f4a",
+		"hair": "#1f1a28",
+		"primary": "#2a2238",
+		"secondary": "#5a2f5e",
+		"accent": "#4a4458",
+		"dark": "#18141f",
+		"bone": "#cfc3d6",
+		"glow": "#c86bff"
+	}
+}

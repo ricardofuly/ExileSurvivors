@@ -1,0 +1,12 @@
+{
+	"name": "catacumbas_chefe_v4",
+	"label": "Catacumbas: Arquivista Morto (chefe) — Outro rosto",
+	"body": "humanoide",
+	"base": "catacumbas_chefe",
+	"seed": 1244,
+	"clip": "walk_a",
+	"params": {
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

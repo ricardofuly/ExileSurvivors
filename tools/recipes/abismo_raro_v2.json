@@ -1,0 +1,17 @@
+{
+	"name": "abismo_raro_v2",
+	"label": "Abismo: Raro — Veterano",
+	"body": "humanoide",
+	"base": "abismo_raro",
+	"seed": 1392,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.2,
+		"belt": true,
+		"cape": 0.8,
+		"tatter": 0.73
+	},
+	"palette": {
+		"accent": "#574e6c"
+	}
+}

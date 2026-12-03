@@ -1,0 +1,15 @@
+{
+	"name": "abismo_chefe_v3",
+	"label": "Abismo: O Sem-Rosto (chefe) — Robusto",
+	"body": "humanoide",
+	"base": "abismo_chefe",
+	"seed": 1403,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 1.76,
+		"head_size": 1.07,
+		"hand_size": 2.38,
+		"leg_w": 1.88
+	},
+	"palette": {}
+}

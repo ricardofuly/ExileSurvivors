@@ -1,0 +1,15 @@
+{
+	"name": "abismo_atirador_v3",
+	"label": "Abismo: Atirador — Robusto",
+	"body": "humanoide",
+	"base": "abismo_atirador",
+	"seed": 1353,
+	"clip": "walk_a",
+	"params": {
+		"torso_w": 0.66,
+		"head_size": 1.2,
+		"hand_size": 0.85,
+		"leg_w": 1.04
+	},
+	"palette": {}
+}

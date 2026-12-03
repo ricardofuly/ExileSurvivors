@@ -1,0 +1,17 @@
+{
+	"name": "pantano_explosivo_v2",
+	"label": "Pântano: Explosivo — Veterano",
+	"body": "humanoide",
+	"base": "pantano_explosivo",
+	"seed": 1132,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 0.98,
+		"belt": true,
+		"cape": 0.66,
+		"tatter": 0.78
+	},
+	"palette": {
+		"accent": "#8e7a46"
+	}
+}

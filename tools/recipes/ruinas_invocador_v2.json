@@ -1,0 +1,17 @@
+{
+	"name": "ruinas_invocador_v2",
+	"label": "Ruínas: Invocador — Veterano",
+	"body": "humanoide",
+	"base": "ruinas_invocador",
+	"seed": 1062,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.19,
+		"belt": true,
+		"cape": 0.9,
+		"tatter": 0.6
+	},
+	"palette": {
+		"accent": "#959faa"
+	}
+}

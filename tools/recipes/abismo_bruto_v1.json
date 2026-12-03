@@ -1,0 +1,16 @@
+{
+	"name": "abismo_bruto_v1",
+	"label": "Abismo: Brutamontes — Tingido",
+	"body": "humanoide",
+	"base": "abismo_bruto",
+	"seed": 1341,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#43224b",
+		"secondary": "#451434",
+		"accent": "#584867",
+		"skin": "#48325c",
+		"glow": "#796bff"
+	}
+}

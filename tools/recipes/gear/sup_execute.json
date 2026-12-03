@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Execução",
+	"name": "sup_execute",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "losango",
+		"pips": 1,
+		"motif": "execute"
+	},
+	"ref": {
+		"id": "execute",
+		"type": "support"
+	},
+	"seed": 5776
+}

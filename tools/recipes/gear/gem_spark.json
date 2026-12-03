@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Faísca",
+	"name": "gem_spark",
+	"palette": {
+		"glow": "#fff07a",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "pontuda",
+		"facets": 7,
+		"height": 1.1,
+		"motif": "spark"
+	},
+	"ref": {
+		"id": "spark",
+		"type": "gem"
+	},
+	"seed": 1198
+}

@@ -23,3 +23,29 @@ mono_crash.*.json
 *.exe
 # Uncomment if your project does not version PCK files as runtime dependencies.
 # *.pck
+
+# Builds, mídias de produção e dependências locais de assets
+/Build/
+/assets/characters/
+/assets/baked/
+/assets/generated/*.scn
+!/assets/generated/tico.scn
+/assets/generated/anims_humanoid.res
+/assets/effects/
+/assets/BinbunVFX/
+/assets/props/
+/assets/vfx_tornado/
+/assets/shaders/grass/
+/assets/shaders/*Source/
+/addons/edgeflux_fx/
+/addons/emberset/
+/addons/glacilux_fx/
+/addons/pd_move_vfx/
+/addons/pd_nature_vfx/
+/addons/pd_vfx_tools/
+/assets/sounds/cozy-ui-sfx-lite-12/
+/assets/sounds/Free Sounds Pack/
+/marketing/out/
+/marketing/*/assets/audio/
+.env
+.env.*

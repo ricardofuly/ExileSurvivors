@@ -1,0 +1,17 @@
+{
+	"name": "ruinas_bruto_v2",
+	"label": "Ruínas: Brutamontes — Veterano",
+	"body": "humanoide",
+	"base": "ruinas_bruto",
+	"seed": 1022,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.05,
+		"belt": true,
+		"cape": 0.72,
+		"tatter": 0.61
+	},
+	"palette": {
+		"accent": "#959faa"
+	}
+}

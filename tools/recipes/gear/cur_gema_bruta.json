@@ -1,0 +1,17 @@
+{
+	"kind": "gema",
+	"label": "Gema Bruta",
+	"name": "cur_gema_bruta",
+	"palette": {
+		"glow": "#ffd0e6",
+		"stone": "#c9558a"
+	},
+	"params": {
+		"cut": "bruta"
+	},
+	"ref": {
+		"id": "gema_bruta",
+		"type": "currency"
+	},
+	"seed": 41
+}

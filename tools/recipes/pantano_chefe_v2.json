@@ -1,0 +1,17 @@
+{
+	"name": "pantano_chefe_v2",
+	"label": "Pântano: Mãe do Lodo (chefe) — Veterano",
+	"body": "humanoide",
+	"base": "pantano_chefe",
+	"seed": 1162,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 0.89,
+		"belt": true,
+		"cape": 0.6,
+		"tatter": 0.82
+	},
+	"palette": {
+		"accent": "#a28951"
+	}
+}

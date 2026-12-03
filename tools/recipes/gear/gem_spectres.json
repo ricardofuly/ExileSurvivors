@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Espectros",
+	"name": "gem_spectres",
+	"palette": {
+		"glow": "#d07bff",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "bruta",
+		"facets": 7,
+		"height": 1.1,
+		"motif": "spectres"
+	},
+	"ref": {
+		"id": "spectres",
+		"type": "gem"
+	},
+	"seed": 7498
+}

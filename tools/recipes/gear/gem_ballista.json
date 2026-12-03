@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Balista",
+	"name": "gem_ballista",
+	"palette": {
+		"glow": "#ffb04a",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "bruta",
+		"facets": 7,
+		"height": 0.96,
+		"motif": "ballista"
+	},
+	"ref": {
+		"id": "ballista",
+		"type": "gem"
+	},
+	"seed": 8330
+}

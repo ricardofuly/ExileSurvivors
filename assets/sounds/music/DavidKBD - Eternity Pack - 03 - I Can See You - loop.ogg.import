@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b2jv2ihs17t6h"
+path="res://.godot/imported/DavidKBD - Eternity Pack - 03 - I Can See You - loop.ogg-9cfa0c99bdae716055554707a6447d5d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/music/DavidKBD - Eternity Pack - 03 - I Can See You - loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Eternity Pack - 03 - I Can See You - loop.ogg-9cfa0c99bdae716055554707a6447d5d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

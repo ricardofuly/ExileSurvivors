@@ -1,0 +1,20 @@
+{
+	"name": "abismo_invocador_v5",
+	"label": "Abismo: Invocador — Corrompido",
+	"body": "humanoide",
+	"base": "abismo_invocador",
+	"seed": 1385,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.98,
+		"jitter": 0.75
+	},
+	"palette": {
+		"skin": "#281f36",
+		"primary": "#1a1424",
+		"secondary": "#46214a",
+		"dark": "#08060b",
+		"glow": "#ff45f3"
+	}
+}

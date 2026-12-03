@@ -1,0 +1,32 @@
+{
+	"name": "ruinas_xama",
+	"label": "Ruínas: Xamã",
+	"body": "humanoide",
+	"base": "",
+	"seed": 104,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "redonda",
+		"face": "mascara",
+		"headgear": "capuz",
+		"leg_style": "botas",
+		"hand_style": "luva",
+		"jitter": 0.4,
+		"head_size": 1.05,
+		"skirt": 1.1,
+		"tatter": 0.5,
+		"belt": true,
+		"hand_size": 1.1,
+		"horns": 0.5
+	},
+	"palette": {
+		"skin": "#6e7378",
+		"hair": "#4a4c52",
+		"primary": "#4a4f5c",
+		"secondary": "#7d8088",
+		"accent": "#8b9096",
+		"dark": "#26282d",
+		"bone": "#b9b3a3",
+		"glow": "#a8d8ff"
+	}
+}

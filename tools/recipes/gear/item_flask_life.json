@@ -1,0 +1,23 @@
+{
+	"kind": "frasco",
+	"label": "Frasco de Vida",
+	"name": "item_flask_life",
+	"palette": {
+		"cloth": "#e2d2a4",
+		"glow": "#ff8a7a",
+		"gold": "#d4b45e",
+		"stone": "#c8323a"
+	},
+	"params": {
+		"collar": "ouro",
+		"fill": 0.72,
+		"glow_top": true,
+		"label_band": true,
+		"shape": "redondo"
+	},
+	"ref": {
+		"id": "flask_life",
+		"type": "base"
+	},
+	"seed": 2469
+}

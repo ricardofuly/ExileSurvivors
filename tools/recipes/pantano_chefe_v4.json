@@ -1,0 +1,13 @@
+{
+	"name": "pantano_chefe_v4",
+	"label": "Pântano: Mãe do Lodo (chefe) — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_chefe",
+	"seed": 1164,
+	"clip": "walk_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "elmo"
+	},
+	"palette": {}
+}

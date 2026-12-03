@@ -1,0 +1,33 @@
+{
+	"name": "lacaio_golem",
+	"label": "Lacaio: Golem de Pedra",
+	"seed": 310,
+	"clip": "walk_a",
+	"params": {
+		"head_shape": "quadrada",
+		"head_size": 0.78,
+		"face": "brilho",
+		"headgear": "nenhum",
+		"torso_w": 1.7,
+		"torso_style": "armadura",
+		"pauldrons": 1.1,
+		"belt": false,
+		"leg_style": "grossas",
+		"leg_w": 1.15,
+		"hand_style": "luva",
+		"hand_size": 2.2,
+		"jitter": 0.8
+	},
+	"palette": {
+		"skin": "#7d786e",
+		"hair": "#4a463f",
+		"primary": "#5d5952",
+		"secondary": "#8a857a",
+		"accent": "#6b665d",
+		"dark": "#3d3a35",
+		"bone": "#b9b3a3",
+		"glow": "#e8e2d0"
+	},
+	"body": "humanoide",
+	"base": ""
+}

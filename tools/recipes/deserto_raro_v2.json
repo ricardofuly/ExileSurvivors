@@ -1,0 +1,17 @@
+{
+	"name": "deserto_raro_v2",
+	"label": "Deserto: Raro — Veterano",
+	"body": "humanoide",
+	"base": "deserto_raro",
+	"seed": 1312,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.2,
+		"belt": true,
+		"cape": 0.8,
+		"tatter": 0.75
+	},
+	"palette": {
+		"accent": "#c7a95d"
+	}
+}

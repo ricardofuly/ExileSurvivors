@@ -1,0 +1,21 @@
+{
+	"name": "uniq_faceless_steps",
+	"label": "Passos do Sem-Rosto",
+	"kind": "botas",
+	"ref": {
+		"type": "unique",
+		"id": "faceless_steps"
+	},
+	"seed": 65,
+	"params": {
+		"style": "grevas",
+		"height": 0.85,
+		"cuff": true,
+		"spikes": 0.9
+	},
+	"palette": {
+		"metal": "#3d3549",
+		"metal_dark": "#1d1924",
+		"leather": "#2f2838"
+	}
+}

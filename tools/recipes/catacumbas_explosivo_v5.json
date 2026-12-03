@@ -1,0 +1,20 @@
+{
+	"name": "catacumbas_explosivo_v5",
+	"label": "Catacumbas: Explosivo — Corrompido",
+	"body": "humanoide",
+	"base": "catacumbas_explosivo",
+	"seed": 1215,
+	"clip": "run_a",
+	"params": {
+		"hand_style": "osso",
+		"tatter": 0.95,
+		"jitter": 0.6
+	},
+	"palette": {
+		"skin": "#a99f8c",
+		"primary": "#27212c",
+		"secondary": "#453b4c",
+		"dark": "#161318",
+		"glow": "#ffe6d9"
+	}
+}

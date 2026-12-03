@@ -1,0 +1,16 @@
+{
+	"name": "deserto_xama_v1",
+	"label": "Deserto: Xamã — Tingido",
+	"body": "humanoide",
+	"base": "deserto_xama",
+	"seed": 1281,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#7b9142",
+		"secondary": "#727027",
+		"accent": "#bdc254",
+		"skin": "#705b3a",
+		"glow": "#ff674a"
+	}
+}

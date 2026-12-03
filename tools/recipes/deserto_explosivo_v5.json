@@ -1,0 +1,21 @@
+{
+	"name": "deserto_explosivo_v5",
+	"label": "Deserto: Explosivo — Corrompido",
+	"body": "humanoide",
+	"base": "deserto_explosivo",
+	"seed": 1295,
+	"clip": "run_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.78,
+		"jitter": 0.65,
+		"face": "brilho"
+	},
+	"palette": {
+		"skin": "#765c43",
+		"primary": "#8c7654",
+		"secondary": "#5a392b",
+		"dark": "#1a1411",
+		"glow": "#ffa024"
+	}
+}

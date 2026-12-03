@@ -1,0 +1,17 @@
+{
+	"name": "pantano_bruto_v2",
+	"label": "Pântano: Brutamontes — Veterano",
+	"body": "humanoide",
+	"base": "pantano_bruto",
+	"seed": 1102,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.04,
+		"belt": true,
+		"cape": 0.7,
+		"tatter": 0.84
+	},
+	"palette": {
+		"accent": "#8e7a46"
+	}
+}

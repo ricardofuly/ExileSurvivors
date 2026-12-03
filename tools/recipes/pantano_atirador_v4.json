@@ -1,0 +1,13 @@
+{
+	"name": "pantano_atirador_v4",
+	"label": "Pântano: Atirador — Outro rosto",
+	"body": "humanoide",
+	"base": "pantano_atirador",
+	"seed": 1114,
+	"clip": "walk_a",
+	"params": {
+		"face": "brilho",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

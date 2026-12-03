@@ -1,0 +1,14 @@
+{
+	"name": "deserto_xama_v4",
+	"label": "Deserto: Xamã — Outro rosto",
+	"body": "humanoide",
+	"base": "deserto_xama",
+	"seed": 1284,
+	"clip": "walk_a",
+	"params": {
+		"face": "visor",
+		"headgear": "elmo",
+		"horn_style": "frente"
+	},
+	"palette": {}
+}

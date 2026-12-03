@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Presença Ardente",
+	"name": "gem_burning_presence",
+	"palette": {
+		"glow": "#ffb04a",
+		"stone": "#c8423a"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 7,
+		"height": 0.96,
+		"motif": "burning_presence"
+	},
+	"ref": {
+		"id": "burning_presence",
+		"type": "gem"
+	},
+	"seed": 3458
+}

@@ -1,0 +1,241 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://fx/shared/fx.gd" id="fx"]
+[ext_resource type="AudioStream" path="res://fx/ground_slam/sfx/ground_slam_01.wav" id="s1"]
+[ext_resource type="AudioStream" path="res://fx/ground_slam/sfx/ground_slam_02.wav" id="s2"]
+[ext_resource type="AudioStream" path="res://fx/ground_slam/sfx/ground_slam_03.wav" id="s3"]
+[ext_resource type="AudioStream" path="res://fx/ground_slam/sfx/ground_slam_04.wav" id="s4"]
+[ext_resource type="AudioStream" path="res://fx/ground_slam/sfx/ground_slam_05.wav" id="s5"]
+[ext_resource type="Shader" path="res://fx/shared/chunk.gdshader" id="sh_chunk"]
+[ext_resource type="Shader" path="res://fx/shared/flash.gdshader" id="sh_flash"]
+[ext_resource type="Shader" path="res://fx/shared/ground_cracks.gdshader" id="sh_ground_cracks"]
+[ext_resource type="Shader" path="res://fx/shared/ground_ring.gdshader" id="sh_ground_ring"]
+[ext_resource type="Shader" path="res://fx/shared/puff.gdshader" id="sh_puff"]
+[ext_resource type="Shader" path="res://fx/shared/spark.gdshader" id="sh_spark"]
+[ext_resource type="Shader" path="res://fx/shared/star.gdshader" id="sh_star"]
+
+[sub_resource type="ShaderMaterial" id="mat_cracks"]
+render_priority = -2
+shader = ExtResource("sh_ground_cracks")
+shader_parameter/soft_distance = null
+shader_parameter/hot = null
+shader_parameter/cold = null
+shader_parameter/count = null
+shader_parameter/width = null
+
+[sub_resource type="PlaneMesh" id="mesh_cracks"]
+material = SubResource("mat_cracks")
+size = Vector2(4.2, 4.2)
+
+[sub_resource type="ShaderMaterial" id="mat_shockwave"]
+render_priority = -1
+shader = ExtResource("sh_ground_ring")
+shader_parameter/soft_distance = null
+shader_parameter/color = null
+shader_parameter/hot = null
+shader_parameter/thickness = null
+shader_parameter/ragged = null
+
+[sub_resource type="PlaneMesh" id="mesh_shockwave"]
+material = SubResource("mat_shockwave")
+size = Vector2(5, 5)
+
+[sub_resource type="ShaderMaterial" id="mat_debris"]
+render_priority = 0
+shader = ExtResource("sh_chunk")
+shader_parameter/light = null
+shader_parameter/mid = null
+shader_parameter/dark = null
+
+[sub_resource type="SphereMesh" id="mesh_debris"]
+material = SubResource("mat_debris")
+radius = 0.11
+height = 0.17
+radial_segments = 5
+rings = 2
+
+[sub_resource type="ShaderMaterial" id="mat_dust"]
+render_priority = 0
+shader = ExtResource("sh_puff")
+shader_parameter/soft_distance = null
+shader_parameter/light = null
+shader_parameter/dark = null
+shader_parameter/opacity = null
+
+[sub_resource type="QuadMesh" id="mesh_dust"]
+material = SubResource("mat_dust")
+size = Vector2(1.25, 1.25)
+
+[sub_resource type="ShaderMaterial" id="mat_sparks"]
+render_priority = 1
+shader = ExtResource("sh_spark")
+shader_parameter/soft_distance = null
+shader_parameter/hot = Color(1, 0.95, 0.75, 1)
+shader_parameter/cool = Color(1, 0.4, 0.08, 1)
+shader_parameter/appear_at = null
+
+[sub_resource type="QuadMesh" id="mesh_sparks"]
+material = SubResource("mat_sparks")
+size = Vector2(0.04, 0.4)
+
+[sub_resource type="ShaderMaterial" id="mat_flash"]
+render_priority = 2
+shader = ExtResource("sh_flash")
+shader_parameter/soft_distance = null
+shader_parameter/color = Color(1, 0.7, 0.3, 1)
+shader_parameter/ray_count = 0.0
+shader_parameter/core_size = 0.5
+
+[sub_resource type="QuadMesh" id="mesh_flash"]
+material = SubResource("mat_flash")
+size = Vector2(3, 3)
+
+[sub_resource type="ShaderMaterial" id="mat_burst"]
+render_priority = 3
+shader = ExtResource("sh_star")
+shader_parameter/soft_distance = null
+shader_parameter/core = null
+shader_parameter/body = Color(1, 0.62, 0.18, 1)
+shader_parameter/rim = Color(0.85, 0.25, 0.05, 1)
+shader_parameter/points = 6.0
+shader_parameter/short_points = 0.7
+
+[sub_resource type="QuadMesh" id="mesh_burst"]
+material = SubResource("mat_burst")
+size = Vector2(2.6, 3.2)
+
+[sub_resource type="AudioStreamRandomizer" id="snd"]
+random_pitch = 1.06
+random_volume_offset_db = 1.0
+streams_count = 5
+stream_0/stream = ExtResource("s1")
+stream_1/stream = ExtResource("s2")
+stream_2/stream = ExtResource("s3")
+stream_3/stream = ExtResource("s4")
+stream_4/stream = ExtResource("s5")
+
+[node name="GroundSlam" type="Node3D"]
+script = ExtResource("fx")
+metadata/stage_height = 0.0
+
+[node name="Cracks" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+emitting = false
+amount = 1
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_cracks")
+gravity = Vector3(0, 0, 0)
+angle_max = 360.0
+
+[node name="Shockwave" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+emitting = false
+amount = 1
+lifetime = 0.45
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_shockwave")
+gravity = Vector3(0, 0, 0)
+angle_max = 360.0
+
+[node name="Debris" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0)
+emitting = false
+amount = 18
+lifetime = 0.95
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_debris")
+emission_shape = 1
+emission_sphere_radius = 0.35
+direction = Vector3(0, 1, 0)
+spread = 55.0
+gravity = Vector3(0, -16, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 8.5
+angular_velocity_min = -720.0
+angular_velocity_max = 720.0
+angle_max = 360.0
+scale_amount_min = 0.5
+scale_amount_max = 1.6
+
+[node name="Dust" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0)
+emitting = false
+amount = 20
+lifetime = 0.95
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+lifetime_randomness = 0.3
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_dust")
+emission_shape = 1
+emission_sphere_radius = 0.25
+spread = 180.0
+flatness = 1.0
+gravity = Vector3(0, 1.2, 0)
+initial_velocity_min = 4.0
+initial_velocity_max = 9.0
+damping_min = 5.0
+damping_max = 8.0
+angle_max = 360.0
+scale_amount_min = 0.6
+scale_amount_max = 1.2
+
+[node name="Sparks" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+emitting = false
+amount = 22
+lifetime = 0.45
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_sparks")
+particle_flag_align_y = true
+direction = Vector3(0, 1, 0)
+spread = 75.0
+gravity = Vector3(0, -12, 0)
+initial_velocity_min = 5.0
+initial_velocity_max = 12.0
+damping_min = 3.0
+damping_max = 6.0
+scale_amount_min = 0.6
+scale_amount_max = 1.3
+
+[node name="Flash" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+emitting = false
+amount = 1
+lifetime = 0.16
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_flash")
+gravity = Vector3(0, 0, 0)
+
+[node name="Burst" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+emitting = false
+amount = 1
+lifetime = 0.2
+one_shot = true
+preprocess = 0.016666666666666666
+explosiveness = 1.0
+visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
+mesh = SubResource("mesh_burst")
+gravity = Vector3(0, 0, 0)
+angle_min = 85.0
+angle_max = 95.0
+
+[node name="Sound" type="AudioStreamPlayer3D" parent="."]
+stream = SubResource("snd")

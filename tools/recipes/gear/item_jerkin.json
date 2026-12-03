@@ -1,0 +1,15 @@
+{
+	"kind": "peitoral",
+	"label": "Gibão de Couro",
+	"name": "item_jerkin",
+	"palette": {},
+	"params": {
+		"pauldrons": 0.6,
+		"style": "couro"
+	},
+	"ref": {
+		"id": "jerkin",
+		"type": "base"
+	},
+	"seed": 1832
+}

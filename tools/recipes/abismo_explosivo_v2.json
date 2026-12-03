@@ -1,0 +1,17 @@
+{
+	"name": "abismo_explosivo_v2",
+	"label": "Abismo: Explosivo — Veterano",
+	"body": "humanoide",
+	"base": "abismo_explosivo",
+	"seed": 1372,
+	"clip": "run_a",
+	"params": {
+		"pauldrons": 0.96,
+		"belt": true,
+		"cape": 0.77,
+		"tatter": 0.67
+	},
+	"palette": {
+		"accent": "#574e6c"
+	}
+}

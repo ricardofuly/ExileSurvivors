@@ -1,0 +1,16 @@
+{
+	"name": "pantano_explosivo_v1",
+	"label": "Pântano: Explosivo — Tingido",
+	"body": "humanoide",
+	"base": "pantano_explosivo",
+	"seed": 1131,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#5e582f",
+		"secondary": "#7c4148",
+		"accent": "#895a3f",
+		"skin": "#607c50",
+		"glow": "#e8c66a"
+	}
+}

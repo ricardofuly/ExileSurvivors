@@ -1,0 +1,17 @@
+{
+	"name": "catacumbas_chefe_v2",
+	"label": "Catacumbas: Arquivista Morto (chefe) — Veterano",
+	"body": "humanoide",
+	"base": "catacumbas_chefe",
+	"seed": 1242,
+	"clip": "walk_a",
+	"params": {
+		"pauldrons": 1.1,
+		"belt": true,
+		"cape": 1.1,
+		"tatter": 0.7
+	},
+	"palette": {
+		"accent": "#c7a95d"
+	}
+}

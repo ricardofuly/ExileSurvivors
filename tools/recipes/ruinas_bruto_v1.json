@@ -1,0 +1,16 @@
+{
+	"name": "ruinas_bruto_v1",
+	"label": "Ruínas: Brutamontes — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_bruto",
+	"seed": 1021,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#464165",
+		"secondary": "#65617a",
+		"accent": "#8c92a5",
+		"skin": "#707a8a",
+		"glow": "#a8d6ff"
+	}
+}

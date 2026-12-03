@@ -1,0 +1,16 @@
+{
+	"name": "ruinas_explosivo_v1",
+	"label": "Ruínas: Explosivo — Tingido",
+	"body": "humanoide",
+	"base": "ruinas_explosivo",
+	"seed": 1051,
+	"clip": "run_a",
+	"params": {},
+	"palette": {
+		"primary": "#413b61",
+		"secondary": "#65617b",
+		"accent": "#8c92a5",
+		"skin": "#4f555e",
+		"glow": "#a8caff"
+	}
+}

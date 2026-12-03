@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Recarga",
+	"name": "sup_cooldown",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 2,
+		"motif": "cooldown"
+	},
+	"ref": {
+		"id": "cooldown",
+		"type": "support"
+	},
+	"seed": 2037
+}

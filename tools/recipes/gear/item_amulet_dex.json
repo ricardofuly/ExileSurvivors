@@ -1,0 +1,16 @@
+{
+	"kind": "amuleto",
+	"label": "Amuleto de Jade",
+	"name": "item_amulet_dex",
+	"palette": {
+		"stone": "#3faa58"
+	},
+	"params": {
+		"stone_shape": "losango"
+	},
+	"ref": {
+		"id": "amulet_dex",
+		"type": "base"
+	},
+	"seed": 6231
+}

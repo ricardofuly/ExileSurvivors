@@ -1,0 +1,15 @@
+{
+	"kind": "elmo",
+	"label": "Elmo de Ferro",
+	"name": "item_iron_helm",
+	"palette": {},
+	"params": {
+		"crest": 0.6,
+		"style": "elmo"
+	},
+	"ref": {
+		"id": "iron_helm",
+		"type": "base"
+	},
+	"seed": 6495
+}

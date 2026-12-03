@@ -1,0 +1,21 @@
+{
+	"name": "ruinas_chefe_v5",
+	"label": "Ruínas: Guardião das Ruínas (chefe) — Corrompido",
+	"body": "humanoide",
+	"base": "ruinas_chefe",
+	"seed": 1085,
+	"clip": "walk_a",
+	"params": {
+		"hand_style": "garra",
+		"tatter": 0.88,
+		"jitter": 0.7,
+		"horns": 0.76
+	},
+	"palette": {
+		"skin": "#565d64",
+		"primary": "#363b48",
+		"secondary": "#2f4864",
+		"dark": "#141519",
+		"glow": "#8294ff"
+	}
+}

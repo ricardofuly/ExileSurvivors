@@ -1,0 +1,12 @@
+{
+	"name": "catacumbas_bruto_v4",
+	"label": "Catacumbas: Brutamontes — Outro rosto",
+	"body": "humanoide",
+	"base": "catacumbas_bruto",
+	"seed": 1184,
+	"clip": "walk_a",
+	"params": {
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

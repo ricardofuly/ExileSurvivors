@@ -1,0 +1,12 @@
+{
+	"name": "catacumbas_enxame_v4",
+	"label": "Catacumbas: Enxame — Outro rosto",
+	"body": "humanoide",
+	"base": "catacumbas_enxame",
+	"seed": 1174,
+	"clip": "run_a",
+	"params": {
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

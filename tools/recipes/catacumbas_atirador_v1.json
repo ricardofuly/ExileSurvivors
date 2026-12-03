@@ -1,0 +1,16 @@
+{
+	"name": "catacumbas_atirador_v1",
+	"label": "Catacumbas: Atirador — Tingido",
+	"body": "humanoide",
+	"base": "catacumbas_atirador",
+	"seed": 1191,
+	"clip": "walk_a",
+	"params": {},
+	"palette": {
+		"primary": "#1c1f2a",
+		"secondary": "#353751",
+		"accent": "#7a5149",
+		"skin": "#cfc6a8",
+		"glow": "#e7e7e7"
+	}
+}

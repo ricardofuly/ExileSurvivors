@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Gatilho em Morte",
+	"name": "sup_death_trigger",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 3,
+		"motif": "death_trigger"
+	},
+	"ref": {
+		"id": "death_trigger",
+		"type": "support"
+	},
+	"seed": 5454
+}

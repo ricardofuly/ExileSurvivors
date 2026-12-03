@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Definhar",
+	"name": "sup_wither",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 1,
+		"motif": "wither"
+	},
+	"ref": {
+		"id": "wither",
+		"type": "support"
+	},
+	"seed": 4496
+}

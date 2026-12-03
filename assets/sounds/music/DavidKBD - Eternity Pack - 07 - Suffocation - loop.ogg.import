@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dfnpumpqwmyro"
+path="res://.godot/imported/DavidKBD - Eternity Pack - 07 - Suffocation - loop.ogg-fea1c479f1bd29ca856c81c5b96bf9d6.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/sounds/music/DavidKBD - Eternity Pack - 07 - Suffocation - loop.ogg"
+dest_files=["res://.godot/imported/DavidKBD - Eternity Pack - 07 - Suffocation - loop.ogg-fea1c479f1bd29ca856c81c5b96bf9d6.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

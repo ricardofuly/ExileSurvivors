@@ -1,0 +1,16 @@
+{
+	"kind": "peitoral",
+	"label": "Couraça",
+	"name": "item_plate",
+	"palette": {},
+	"params": {
+		"pauldrons": 1.1,
+		"skirt": 0.35,
+		"style": "placas"
+	},
+	"ref": {
+		"id": "plate",
+		"type": "base"
+	},
+	"seed": 9703
+}

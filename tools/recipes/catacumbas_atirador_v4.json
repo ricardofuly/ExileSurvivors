@@ -1,0 +1,12 @@
+{
+	"name": "catacumbas_atirador_v4",
+	"label": "Catacumbas: Atirador — Outro rosto",
+	"body": "humanoide",
+	"base": "catacumbas_atirador",
+	"seed": 1194,
+	"clip": "walk_a",
+	"params": {
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

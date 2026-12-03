@@ -1,0 +1,13 @@
+{
+	"name": "deserto_explosivo_v4",
+	"label": "Deserto: Explosivo — Outro rosto",
+	"body": "humanoide",
+	"base": "deserto_explosivo",
+	"seed": 1294,
+	"clip": "run_a",
+	"params": {
+		"face": "mascara",
+		"headgear": "capuz"
+	},
+	"palette": {}
+}

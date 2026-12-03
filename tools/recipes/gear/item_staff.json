@@ -1,0 +1,17 @@
+{
+	"kind": "cajado",
+	"label": "Cajado",
+	"name": "item_staff",
+	"palette": {
+		"glow": "#ffb04a",
+		"stone": "#e0702f"
+	},
+	"params": {
+		"top": "orbe"
+	},
+	"ref": {
+		"id": "staff",
+		"type": "base"
+	},
+	"seed": 4923
+}

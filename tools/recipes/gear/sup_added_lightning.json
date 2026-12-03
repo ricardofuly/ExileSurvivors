@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Raio Adicionado",
+	"name": "sup_added_lightning",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "disco",
+		"pips": 2,
+		"motif": "added_lightning"
+	},
+	"ref": {
+		"id": "added_lightning",
+		"type": "support"
+	},
+	"seed": 6053
+}

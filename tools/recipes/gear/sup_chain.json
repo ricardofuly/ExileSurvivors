@@ -1,0 +1,19 @@
+{
+	"kind": "suporte",
+	"label": "Corrente",
+	"name": "sup_chain",
+	"palette": {
+		"glow": "#f2ede0",
+		"stone": "#3faa58"
+	},
+	"params": {
+		"cut": "hexagono",
+		"pips": 1,
+		"motif": "chain"
+	},
+	"ref": {
+		"id": "chain",
+		"type": "support"
+	},
+	"seed": 6508
+}

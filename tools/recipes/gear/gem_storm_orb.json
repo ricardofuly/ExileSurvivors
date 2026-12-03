@@ -1,0 +1,20 @@
+{
+	"kind": "gema",
+	"label": "Orbe de Tempestade",
+	"name": "gem_storm_orb",
+	"palette": {
+		"glow": "#fff07a",
+		"stone": "#4a74dc"
+	},
+	"params": {
+		"cut": "lapidada",
+		"facets": 8,
+		"height": 1.03,
+		"motif": "storm_orb"
+	},
+	"ref": {
+		"id": "storm_orb",
+		"type": "gem"
+	},
+	"seed": 6435
+}
