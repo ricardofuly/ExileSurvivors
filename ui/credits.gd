@@ -36,6 +36,7 @@ var speed_btn: Button
 var fast_toggle := false
 
 func _ready() -> void:
+	add_to_group(Gamepad.OVERLAY_GROUP)
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	var bg := Control.new()

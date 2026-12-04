@@ -187,7 +187,7 @@ static func make_theme() -> Theme:
 	t.set_stylebox("hover", "CheckButton", StyleBoxEmpty.new())
 	t.set_stylebox("pressed", "CheckButton", StyleBoxEmpty.new())
 	t.set_stylebox("hover_pressed", "CheckButton", StyleBoxEmpty.new())
-	t.set_stylebox("focus", "CheckButton", StyleBoxEmpty.new())
+	t.set_stylebox("focus", "CheckButton", focus)
 	t.set_stylebox("normal", "OptionButton", style_pad(PANEL_LIGHT, BORDER_STRONG, 1, 6, 12, 7))
 	t.set_stylebox("hover", "OptionButton", style_pad(PANEL_3, ACCENT, 1, 6, 12, 7))
 	t.set_stylebox("panel", "PopupMenu", style_card(PANEL, BORDER_STRONG, 8, 6, 10))
@@ -351,6 +351,7 @@ static func hbox(sep: int = 6) -> HBoxContainer:
 
 static func scroll(content: Control) -> ScrollContainer:
 	var s := ScrollContainer.new()
+	s.follow_focus = true
 	s.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	s.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	s.size_flags_horizontal = Control.SIZE_EXPAND_FILL

@@ -25,6 +25,24 @@ dotnet build ExileSurvivors.csproj
 
 WASD mover · Espaço esquiva · Q frasco de vida · E frasco utilitário · roda do mouse zoom · 1–4 escolher carta · Esc pausa · F1 guia · F3 overlay de debug · F4 velocidade ×1/×2/×4.
 
+### Gamepad
+
+| Ação | Xbox | PlayStation | Genérico |
+| --- | --- | --- | --- |
+| Mover na partida | Analógico esquerdo ou direcional | Analógico esquerdo ou direcional | Analógico esquerdo ou direcional |
+| Esquivar / confirmar nos menus | A | ✕ | Botão de baixo |
+| Usar frasco de vida / aba anterior no hub | LB | L1 | Ombro esquerdo |
+| Usar frasco utilitário / próxima aba no hub | RB | R1 | Ombro direito |
+| Pausar | Menu | Options | Start |
+| Abrir o guia | View | Share / Create | Select |
+| Voltar nos menus | B | ○ | Botão direito |
+| Ação secundária no cursor | X | □ | Botão esquerdo |
+
+Use o direcional para navegar pelos botões e escolher cartas. Mova um analógico no menu para usar o cursor, segure o botão de confirmar para arrastar e use os gatilhos para rolar listas ou dar zoom na árvore passiva.
+Na partida, os gatilhos ajustam o zoom da câmera. No treino, pressione o analógico direito (R3) para navegar pelos botões do boneco.
+
+No Windows, o Godot usa os mapeamentos SDL para reconhecer controles. Para um modelo genérico sem mapeamento, adicione uma linha de mapeamento SDL ao arquivo `gamepad_mappings.txt` na pasta de dados do jogo (`%APPDATA%/Godot/app_userdata/Exile Survivors`) e reinicie o jogo. O arquivo pode conter um mapeamento por linha.
+
 ## O que está implementado
 
 | GDD | Protótipo |
@@ -263,6 +281,7 @@ Defina `GODOT="F:/Dev/Godot_v4.7.2/Godot_v4.7.2-stable_mono_win64_console.exe"`.
 | `"$GODOT" --headless --path . res://tests/test_build.tscn` | Árvore, gemas, atlas, codex |
 | `"$GODOT" --headless --path . res://tests/test_chargen.tscn` | Personagens gerados (ver "Criador de personagens") |
 | `"$GODOT" --path . res://tests/test_flow.tscn [-- --flow-shots=PASTA]` | Fluxo de telas de ponta a ponta no jogo real (menu → seleção de personagem → hub e abas → boneco → run → resultados → menu), com Esc; precisa de janela. Em cada etapa confere que nenhum texto/botão sai da tela; rode com `--resolution LxA` (ex.: 1024x768, 1280x1024, 1680x720, 1920x540) para testar outras proporções |
+| `"$GODOT" --path . res://tests/test_gamepad.tscn -- --nodemo` | Gamepad simulado no menu, criação de personagem, hub, cursor, combate, cartas, pausa e treino |
 | `"$GODOT" --headless --path . res://tests/test_gear.tscn` | Equipamento gerado: malhas, ícones, armaduras vestíveis |
 | `"$GODOT" --headless --path . res://tests/test_item_skills.tscn` | Únicos de Habilidade: dados, engastes, limite, tela de Gemas, visual |
 | `"$GODOT" --headless --path . -- --autorun` | Um bot joga uma run inteira (~25 s) e imprime `RUN_RESULT` |

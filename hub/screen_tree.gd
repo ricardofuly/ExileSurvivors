@@ -965,6 +965,7 @@ class AscPanel extends Control:
 			screen.close_asc_panel()
 
 	func _ready() -> void:
+		add_to_group(Gamepad.OVERLAY_GROUP)
 		set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 		mouse_filter = Control.MOUSE_FILTER_STOP
 		var dim := ColorRect.new()

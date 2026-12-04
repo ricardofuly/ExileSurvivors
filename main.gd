@@ -15,6 +15,7 @@ const DEMO_BIOMES := ["pantano", "ruinas", "deserto", "catacumbas"]   ## os que 
 var demo_biome_i := -1
 
 func _ready() -> void:
+	Gamepad.screen_source = _gamepad_screen
 	theme = UIKit.make_theme()
 	# a UI é desenhada em 1600×900 e escala com a janela (stretch canvas_items + expand); abaixo disso
 	# o texto fica pequeno demais para ler
@@ -284,6 +285,20 @@ func _menu_shots() -> void:
 func _snap(dir: String, name_: String) -> void:
 	await RenderingServer.frame_post_draw
 	get_viewport().get_texture().get_image().save_png(dir.path_join(name_ + ".png"))
+
+func _gamepad_screen() -> Control:
+	if is_instance_valid(run_node):
+		var hud = run_node.hud
+		var coach = run_node.coach
+		if is_instance_valid(coach) and is_instance_valid(coach.confirm) and not coach.confirm.is_queued_for_deletion():
+			return coach.confirm
+		if is_instance_valid(hud) and (is_instance_valid(hud.modal_root) or is_instance_valid(hud.guide)):
+			return hud.root
+		if is_instance_valid(hud) and hud.dummy_navigation:
+			return hud.dummy_panel
+		return null
+	var layer := hub_layer if is_instance_valid(hub_layer) else menu_layer
+	return layer.get_child(0) as Control if is_instance_valid(layer) and layer.get_child_count() > 0 else null
 
 func _show_hub() -> void:
 	_clear_menu()

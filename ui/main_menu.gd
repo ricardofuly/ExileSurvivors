@@ -12,9 +12,12 @@ var chooser: Control
 var root_v: VBoxContainer
 var marker: ColorRect
 var bg_node: Control
+var keyboard_hint: HBoxContainer
+var pad_hint: Label
 var demo_bg := false    ## main.gd liga quando há gameplay simulada atrás
 
 func _ready() -> void:
+	set_meta("gamepad_keyboard", true)
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	if not demo_bg:
 		Sound.set_ambience("menu")   # com a demo atrás, o ambiente é o do bioma dela
@@ -97,11 +100,15 @@ func _ready() -> void:
 	var push := Control.new()
 	push.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	root_v.add_child(push)
-	var hint := UIKit.hbox(8)
-	root_v.add_child(hint)
+	keyboard_hint = UIKit.hbox(8)
+	root_v.add_child(keyboard_hint)
 	for part in [["↑", true], ["↓", true], ["navegar", false], ["Enter", true], ["confirmar", false]]:
-		hint.add_child(_key(part[0]) if part[1] else UIKit.label(part[0], 13, UIKit.TEXT_DIM))
-	UIFx.rise_in(hint, 1.6)
+		keyboard_hint.add_child(_key(part[0]) if part[1] else UIKit.label(part[0], 13, UIKit.TEXT_DIM))
+	pad_hint = UIKit.label("", 13, UIKit.TEXT_DIM)
+	root_v.add_child(pad_hint)
+	Gamepad.input_device_changed.connect(_update_input_hint)
+	_update_input_hint()
+	UIFx.rise_in(keyboard_hint, 1.6)
 
 	var ver := UIKit.caps("Protótipo · v0.2", UIKit.TEXT_DIM, 14)
 	ver.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
@@ -114,6 +121,11 @@ func _ready() -> void:
 	_build_last_run()
 	refresh()
 	_set_focus(0, false)
+
+func _update_input_hint() -> void:
+	keyboard_hint.visible = Gamepad.device < 0
+	pad_hint.visible = not keyboard_hint.visible
+	pad_hint.text = "Direcional navegar · %s confirmar · analógico cursor" % Gamepad.confirm_label()
 
 func _title_line(text: String, size: int, col: Color, delay: float) -> Control:
 	var h := UIKit.hbox(int(size * 0.04))

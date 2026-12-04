@@ -20,6 +20,9 @@ static func sections() -> Array:
 		"[b]F1[/b] — abre/fecha este guia (funciona até na tela de level-up)",
 		"[b]F3[/b] — overlay de debug (FPS, inimigos vivos, DPS)",
 		"[b]F4[/b] — acelera o tempo (para testar)",
+		"[b]Controle na run[/b] — analógico esquerdo ou direcional para mover. A / ✕ para esquivar, LB / L1 e RB / R1 para os frascos, Menu / Options para pausar, View / Create para o guia.",
+		"[b]Controle nos menus[/b] — direcional para navegar, A / ✕ para confirmar e B / ○ para voltar. LB / L1 e RB / R1 trocam a aba do hub.",
+		"[b]Cursor do controle[/b] — mova um analógico. Segure A / ✕ para arrastar, use X / □ para ações secundárias e os gatilhos para rolar ou aplicar zoom.",
 		"[color=%s]No hub: na Árvore Passiva, arraste para mover, scroll para zoom, clique para alocar e clique direito para reembolsar.[/color]" % d,
 	])])
 	out.append(["Linha do tempo de uma run", "\n".join([
@@ -113,6 +116,8 @@ static func build_overlay(on_close: Callable) -> Control:
 	root.theme = UIKit.make_theme()
 	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.mouse_filter = Control.MOUSE_FILTER_STOP
+	root.add_to_group(Gamepad.OVERLAY_GROUP)
+	root.set_meta("gamepad_guide", true)
 	root.z_index = 50
 
 	var dim := ColorRect.new()

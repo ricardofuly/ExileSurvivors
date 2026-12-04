@@ -62,6 +62,7 @@ Se pular, ele fica marcado como concluído. Dá para refazer em Opções › Jog
 ## Aviso antes de pular (modal sobre `parent`). on_skip roda se o jogador confirmar; on_close sempre.
 static func confirm_skip(parent: Node, on_skip: Callable, on_close: Callable = Callable()) -> Control:
 	var root := Control.new()
+	root.add_to_group(Gamepad.OVERLAY_GROUP)
 	root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.mouse_filter = Control.MOUSE_FILTER_STOP
 	root.process_mode = Node.PROCESS_MODE_ALWAYS
@@ -95,6 +96,7 @@ static func confirm_skip(parent: Node, on_skip: Callable, on_close: Callable = C
 		if on_close.is_valid():
 			on_close.call()
 	var keep := UIKit.button_primary("Continuar o tutorial", close)
+	root.set_meta("gamepad_back", close)
 	keep.name = "Continuar"
 	row.add_child(keep)
 	row.add_child(UIKit.spacer())

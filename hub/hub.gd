@@ -203,6 +203,10 @@ func _select_tab(i: int) -> void:
 		return
 	tabs.current_tab = i
 
+func gamepad_switch_tab(step: int) -> void:
+	_select_tab(tabs.current_tab + step)
+	nav_buttons[tabs.current_tab].grab_focus()
+
 func _on_tab_changed(_i: int) -> void:
 	_refresh_screen()
 	_style_nav(true)

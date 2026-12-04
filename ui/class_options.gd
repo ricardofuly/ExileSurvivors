@@ -42,6 +42,7 @@ var busy := false
 var frame: Control
 
 func _ready() -> void:
+	add_to_group(Gamepad.OVERLAY_GROUP)
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	var bg := ColorRect.new()
@@ -486,6 +487,7 @@ func _build_footer() -> void:
 	back_b.add_theme_font_size_override("font_size", 18)
 	row.add_child(back_b)
 	var go := UIKit.button_primary("COMEÇAR JORNADA", _confirm, 300)
+	set_meta("gamepad_default", go)
 	go.add_theme_font_override("font", UIKit.font("caps"))
 	go.add_theme_font_size_override("font_size", 22)
 	go.set_meta("sfx", "none")

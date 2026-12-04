@@ -57,6 +57,7 @@ var help_text: Label
 var help_def: Label
 
 func _ready() -> void:
+	add_to_group(Gamepad.OVERLAY_GROUP)
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	process_mode = Node.PROCESS_MODE_ALWAYS

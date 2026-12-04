@@ -43,6 +43,8 @@ var busy := false
 var frame: Control      ## quadro central 1600×900 (ver class_options.gd)
 
 func _ready() -> void:
+	add_to_group(Gamepad.OVERLAY_GROUP)
+	set_meta("gamepad_keyboard", true)
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	mouse_filter = Control.MOUSE_FILTER_STOP
 	ids = DB.CLASSES.keys()

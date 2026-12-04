@@ -390,7 +390,7 @@ func _process(delta: float) -> void:
 	if over:
 		hud.update(delta)
 		return
-	if modal or paused:
+	if modal or paused or hud.dummy_navigation or is_instance_valid(hud.guide):
 		hud.update(delta)
 		return
 	if pending_levels > 0:
@@ -580,9 +580,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		return   # o menu por cima é quem recebe as teclas
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			cam_zoom = maxf(0.65, cam_zoom - 0.07)
+			_change_zoom(-0.07)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			cam_zoom = minf(1.4, cam_zoom + 0.07)
+			_change_zoom(0.07)
 		return
 	if not (event is InputEventKey) or not event.pressed or event.echo:
 		return
@@ -594,12 +594,22 @@ func _unhandled_input(event: InputEvent) -> void:
 				hud.toggle_pause()
 		KEY_F1:
 			hud.toggle_guide()
+		KEY_F2:
+			if mode == "dummy" and not modal and not paused and not is_instance_valid(hud.guide):
+				hud.dummy_navigation = not hud.dummy_navigation
+		KEY_PAGEUP:
+			_change_zoom(-0.07)
+		KEY_PAGEDOWN:
+			_change_zoom(0.07)
 		KEY_F3:
 			hud.debug_on = not hud.debug_on
 		KEY_F4:
 			time_scale_idx = (time_scale_idx + 1) % 3
 			Engine.time_scale = [1.0, 2.0, 4.0][time_scale_idx]
 			toast("Velocidade ×%d" % int(Engine.time_scale), UIKit.TEXT_DIM)
+
+func _change_zoom(amount: float) -> void:
+	cam_zoom = clampf(cam_zoom + amount, 0.65, 1.4)
 
 # ================================================================== eventos da simulação
 func _process_events() -> void:

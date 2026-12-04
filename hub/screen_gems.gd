@@ -60,6 +60,8 @@ func _ready() -> void:
 
 	# --- seletor modal (dentro da própria tela; sem janelas)
 	picker = Control.new()
+	picker.add_to_group(Gamepad.OVERLAY_GROUP)
+	picker.set_meta("gamepad_back", close_picker)
 	picker.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	picker.visible = false
 	add_child(picker)

@@ -41,6 +41,7 @@ var banner_dur := 1.0
 var toast_box: VBoxContainer
 var toasts: Array = []
 var debug_lbl: Label
+var input_hint: Label
 var vignette: Control
 var hurt_a := 0.0
 var t_acc := 0.0
@@ -49,6 +50,8 @@ var modal_kind := ""
 var modal_cards: Array = []
 var guide: Control
 var dummy_lbl: Label
+var dummy_panel: Control
+var dummy_navigation := false
 var font: Font
 var font_cond: Font
 var fps_acc := 0.0
@@ -212,19 +215,26 @@ func setup(run_ref, theme: Theme) -> void:
 	debug_lbl.visible = false
 	root.add_child(debug_lbl)
 
-	var hint := UIKit.label("WASD mover · Espaço esquiva · Q frasco · E utilitário · Esc pausa · F1 guia · F3 debug · F4 velocidade", 12, UIKit.TEXT_DIM)
-	hint.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
-	hint.offset_left = -680
-	hint.offset_top = -26
-	hint.offset_right = -18
-	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-	hint.modulate.a = 0.75
-	root.add_child(hint)
+	input_hint = UIKit.label("", 12, UIKit.TEXT_DIM)
+	input_hint.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
+	input_hint.offset_left = -680
+	input_hint.offset_top = -26
+	input_hint.offset_right = -18
+	input_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	input_hint.modulate.a = 0.75
+	root.add_child(input_hint)
+	Gamepad.input_device_changed.connect(_update_input_hint)
+	_update_input_hint()
 
 	if run.mode == "dummy":
 		_build_dummy_panel()
 	for c in [level_box, top, stats, globe, skill_bar]:
 		UIFx.fade_in(c, 0.5, 0.3)
+
+func _update_input_hint() -> void:
+	input_hint.text = ("Analógico mover · %s esquiva · %s vida · %s utilitário · Menu pausa · View/Create guia" % [Gamepad.confirm_label(), Gamepad.shoulder_label(false), Gamepad.shoulder_label(true)]
+		if Gamepad.device >= 0 else "WASD mover · Espaço esquiva · Q frasco · E utilitário · Esc pausa · F1 guia · F3 debug · F4 velocidade")
+	globe.queue_redraw()
 
 func _outline(l: Control, w: int) -> void:
 	l.add_theme_constant_override("outline_size", w)
@@ -318,7 +328,7 @@ func _draw_globe() -> void:
 		globe.draw_arc(fr[0], 27.0, 0.0, TAU, 40, Color(cc.r, cc.g, cc.b, 0.85 if on else 0.25), 2.0 if on else 1.0, true)
 	var cnt := "%d/%d" % [p.flask_charges, p.flask_max]
 	globe.draw_string(font_cond, Vector2(58, y + 14), cnt, HORIZONTAL_ALIGNMENT_LEFT, -1, 16, UIKit.LIFE.lightened(0.25) if p.flask_charges > 0 else UIKit.TEXT_DIM)
-	_key(Vector2(58, y + 22), "Q")
+	_key(Vector2(58, y + 22), Gamepad.shoulder_label(false) if Gamepad.device >= 0 else "Q")
 	var oasis: bool = run.sb.has_flag("ks_oasis")
 	var ut := ""
 	var ucol := UIKit.TEXT_2
@@ -335,7 +345,7 @@ func _draw_globe() -> void:
 		ut = "pronto"
 		ucol = ES
 	globe.draw_string(font_cond, Vector2(164, y + 14), ut, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, ucol)
-	_key(Vector2(164, y + 22), "E")
+	_key(Vector2(164, y + 22), Gamepad.shoulder_label(true) if Gamepad.device >= 0 else "E")
 	var dx := 228.0
 	# esquiva: barra que enche + tecla Espaço
 	var df: float = 1.0 - clampf(p.dodge_cd / maxf(0.01, p.dodge_cd_max), 0.0, 1.0)
@@ -344,7 +354,7 @@ func _draw_globe() -> void:
 	globe.draw_rect(Rect2(dx, y + 10, 100 * df, 4), Color(0.35, 0.35, 0.38) if locked else (Color.WHITE if df >= 1.0 else Color(0.7, 0.7, 0.74)))
 	var kr := Rect2(dx + 108, y + 1, 58, 22)
 	globe.draw_style_box(UIKit.style(Color(0.1, 0.11, 0.13, 0.9), Color(1, 1, 1, 0.25), 1, 3, 0), kr)
-	globe.draw_string(font_cond, kr.position + Vector2(0, 16), "Espaço", HORIZONTAL_ALIGNMENT_CENTER, kr.size.x, 14, UIKit.TEXT_2)
+	globe.draw_string(font_cond, kr.position + Vector2(0, 16), Gamepad.confirm_label() if Gamepad.device >= 0 else "Espaço", HORIZONTAL_ALIGNMENT_CENTER, kr.size.x, 14, UIKit.TEXT_2)
 
 const ES := Color("6cb6ff")
 
@@ -567,6 +577,8 @@ func _open_modal(kind: String, title: String, title_color: Color, width: float, 
 	close_modal()
 	modal_kind = kind
 	modal_root = Control.new()
+	modal_root.add_to_group(Gamepad.OVERLAY_GROUP)
+	modal_root.set_meta("gamepad_guide", true)
 	modal_root.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	root.add_child(modal_root)
 	var dim := ColorRect.new()
@@ -605,6 +617,7 @@ func _panel_modal(kind: String, title: String, title_color: Color, width: float,
 func close_modal() -> void:
 	if modal_root != null and is_instance_valid(modal_root):
 		var m := modal_root
+		m.remove_from_group(Gamepad.OVERLAY_GROUP)
 		if UIFx.motion_on() and m.is_inside_tree():
 			m.mouse_filter = Control.MOUSE_FILTER_IGNORE
 			for c in m.get_children():
@@ -638,7 +651,7 @@ func _card_panel(card: Dictionary, index: int, total: int, on_pick: Callable, wi
 	var b := Button.new()
 	b.set_meta("no_juice", true)
 	b.custom_minimum_size = Vector2(320, 452)
-	b.focus_mode = Control.FOCUS_NONE
+	b.focus_mode = Control.FOCUS_ALL
 	# carta que mexe na receita de evolução: moldura dourada (dica de receita)
 	var recipe_card: bool = card.get("recipe", false) or str(card.get("desc", "")).contains("receita montada")
 	var base := UIKit.style_card(UIKit.PANEL, Color(0.95, 0.8, 0.35, 0.85) if recipe_card else UIKit.BORDER, 4, 0, 14)
@@ -654,7 +667,6 @@ func _card_panel(card: Dictionary, index: int, total: int, on_pick: Callable, wi
 	hov.shadow_color = Color(col.r, col.g, col.b, 0.22)
 	b.add_theme_stylebox_override("hover", hov)
 	b.add_theme_stylebox_override("pressed", hov)
-	b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
 	var v := UIKit.vbox(12)
 	v.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	v.offset_left = 24
@@ -1068,6 +1080,9 @@ func _input(event: InputEvent) -> void:
 # ================================================================== boneco de treino
 func _build_dummy_panel() -> void:
 	var p := UIKit.card(Color(0.05, 0.055, 0.07, 0.92), UIKit.BORDER_STRONG, 16)
+	dummy_panel = p
+	p.set_meta("gamepad_training", true)
+	p.set_meta("gamepad_back", func(): dummy_navigation = false)
 	p.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
 	p.offset_left = -350
 	p.offset_top = 90
@@ -1076,6 +1091,7 @@ func _build_dummy_panel() -> void:
 	var v := UIKit.vbox(6)
 	p.add_child(v)
 	v.add_child(UIKit.caps("Boneco de treino", UIKit.ACCENT, 15))
+	v.add_child(UIKit.label("R3 / F2 · Controles do boneco", 12, UIKit.TEXT_DIM))
 	dummy_lbl = UIKit.label("", 14, UIKit.TEXT)
 	v.add_child(dummy_lbl)
 	v.add_child(UIKit.button("Zerar medidor", run.dummy_reset))
